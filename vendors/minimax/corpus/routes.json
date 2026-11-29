@@ -345,6 +345,14 @@
   },
   {
     "group": "Blog",
+    "title": "minimax h3 image",
+    "md_url": "https://www.minimax.io/blog/minimax-h3-image",
+    "html_url": "https://www.minimax.io/blog/minimax-h3-image",
+    "route": "blog/minimax-h3-image",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "minimax speech 28",
     "md_url": "https://www.minimax.io/news/minimax-speech-28",
     "html_url": "https://www.minimax.io/news/minimax-speech-28",
@@ -357,14 +365,6 @@
     "md_url": "https://www.minimax.io/blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model",
     "html_url": "https://www.minimax.io/blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model",
     "route": "blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "minimax h3 image",
-    "md_url": "https://www.minimax.io/blog/minimax-h3-image",
-    "html_url": "https://www.minimax.io/blog/minimax-h3-image",
-    "route": "blog/minimax-h3-image",
     "kind": "blog"
   },
   {

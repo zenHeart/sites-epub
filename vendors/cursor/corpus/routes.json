@@ -1384,6 +1384,14 @@
     "kind": "doc"
   },
   {
+    "group": "Cursor: security",
+    "title": "trusted issuers",
+    "md_url": "https://cursor.com/docs/security/trusted-issuers.md",
+    "html_url": "https://cursor.com/docs/security/trusted-issuers",
+    "route": "docs/security/trusted-issuers",
+    "kind": "doc"
+  },
+  {
     "group": "Cursor: Account",
     "title": "setup",
     "md_url": "https://cursor.com/docs/account/teams/setup.md",

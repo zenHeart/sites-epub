@@ -297,6 +297,8 @@
 - [活动与公告/活动/关于扣子个人进阶版优惠活动调整的通知](https://docs.coze.cn/coze-premium-activity-adjustment.md): 扣子 Coze 团队发布通知，个人进阶版优惠活动于 2026 年 7 月 31 日 00:00 起调整，仅活动优惠价变动，套餐刊例价、内容及权益不变。介绍了连续包月、包年优惠价调整情况，说明影响范围及存量用户、重新订阅等相关事项，并解答常见问题。
 - [活动与公告/活动/618 限时活动积分发放通知](https://docs.coze.cn/guides_618_bonus_points_event.md)
 - [活动与公告/活动/扣子个人版 3 倍积分膨胀限时活动细则](https://docs.coze.cn/guides_limited_time_3x_points_event.md)
+- [活动与公告/公告/扣子企业版套餐调整补充公告](https://docs.coze.cn/enterprise-plan-adjustment-notice.md)
+- [活动与公告/公告/扣子团队版套餐调整公告](https://docs.coze.cn/team-plan-adjustment-notice.md)
 - [活动与公告/公告/扣子账号体系融合升级](https://docs.coze.cn/coze-account-upgrade-and-integration.md): 本公告告知扣子用户自2026年12月2日起账号将统一升级为豆包飞书账号，涵盖升级方案、权益保障、换绑操作、不升级处理方式等关键注意事项，保障用户顺利完成账号融合。
 - [活动与公告/公告/积分单位调整公告](https://docs.coze.cn/credits-unit-update.md): 这是扣子平台发布的积分单位调整公告，明确2026年11月5日起执行25旧积分折算1新积分的规则，说明各类积分换算方案、实际购买力不变，同时解答用户常见疑问。
 - [活动与公告/公告/扣子个人版套餐价格调整公告](https://docs.coze.cn/subscription-plan-adjustment-20261112.md): 本公告说明扣子个人版4档套餐将于2026年11月12日起调整订阅价格与月度积分额度，功能权益保持不变，明确新购、续订用户执行规则及常见问题解答。

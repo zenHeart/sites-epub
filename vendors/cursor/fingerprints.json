@@ -413,6 +413,7 @@
   "docs/security/network-controls": "393874afd2cf4236a7b6629c71226d1f8c0dfd4a59dc174fc25ac8faed672f18",
   "docs/security/oauth-applications": "349c55dc708544e84f35c7e67f3689998c1485dc05527a61fb7b1d8d160e3a1d",
   "docs/security/sessions": "6f0a97b7007bdf5232f557a804592082e0b320058657ab8cbe78905d1be12c1c",
+  "docs/security/trusted-issuers": "1d38039ded207c5dd85b60826f4280e2f1f55cfaeaa25c72f685a47826730031",
   "docs/skills": "5ccb25304f16e82a7f58c0241a0a16a072adb33f7697e43c5704c46738e002ac",
   "docs/subagents": "e1be8a37fe4244e970469fbe5e69555d1c56b6503fc0b1e662f68373157a65c8",
   "docs/vulnerability-remediation": "c94e8caaf5760765d0822dea1675e2a1c07c13b1577f675d5d171d94d76eeaff",
