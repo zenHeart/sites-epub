@@ -10,9 +10,9 @@
     "chapters": 537
   },
   "cursor": {
-    "sha256": "718825ff31c6023404eb2fb873cc290b6eedeeb3a03cc08a6df1bfc469130a41",
-    "packed_at": "2026-11-28T00:46:40Z",
-    "chapters": 537
+    "sha256": "321e9db797e2428fd4c9b064cbcafed7869d2d8fba3ed5296b34f6f7e7924272",
+    "packed_at": "2026-11-29T22:00:00Z",
+    "chapters": 538
   },
   "grok": {
     "sha256": "65586bc3d47c130d497b0acd2efaacc3c7f0beeba29ef02d00afb1c8b09d1a84",
@@ -30,8 +30,8 @@
     "chapters": 208
   },
   "minimax": {
-    "sha256": "5f81d5b39128f8b375e995c235229789fed80aed3f179a99e4c99a449ba92c1a",
-    "packed_at": "2026-11-28T00:57:02Z",
+    "sha256": "5cb69d0b39ccc725159ee2ab206245d7a26497d97872c900434781befc45b5bd",
+    "packed_at": "2026-11-29T22:02:50Z",
     "chapters": 59
   },
   "kimi": {
@@ -55,9 +55,9 @@
     "chapters": 21
   },
   "coze": {
-    "sha256": "638a7f46b640e14480798170f97ff5f9fbb09d13464b2e53985b15a0db81e4fc",
-    "packed_at": "2026-11-28T00:56:00Z",
-    "chapters": 963
+    "sha256": "f5e64bf55242203be38d650c3365559826252c2aeed6d881fe042fbc142d3d54",
+    "packed_at": "2026-11-29T22:02:35Z",
+    "chapters": 965
   },
   "hailuo": {
     "sha256": "632b808626f0dfae8ffdd9a3d665634eb8792d1d64cdb82636983208427eecea",
