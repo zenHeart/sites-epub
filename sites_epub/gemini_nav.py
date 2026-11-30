@@ -46,8 +46,16 @@ BLOG_SECTIONS = (
 # at ai.google.dev/gemini-api/docs stopped listing the AI Studio product pages,
 # which silently dropped six live chapters from the book (lessons §17/§20: a
 # single enumeration face collapsing loses pages while `fetch` still reports ok).
+#
+# The llms.txt reshaped itself a second time (2026-12-01): the AI Studio pages
+# moved out of the "## Optional" section into their own "## Google AI Studio"
+# section and the "Google AI Studio — " title prefix disappeared. The old
+# title-prefix filter then matched nothing and 11 live chapters fell out of the
+# book. The section heading decides now; the legacy prefix is still accepted so
+# an older snapshot of the file keeps working.
 AISTUDIO_LLMS = "https://aistudio.google.com/llms.txt"
 AISTUDIO_TITLE_PREFIX = "Google AI Studio"
+AISTUDIO_SECTION = "Google AI Studio"
 
 BLOG_SITEMAP = "https://blog.google/en-us/sitemap.xml"
 
@@ -219,8 +227,14 @@ def ai_studio_llms_entries(fetch_text_fn) -> list[IndexEntry]:
 
     Scope rule (SKILL.md 范围铁律): that llms.txt also lists the whole Gemini
     API surface (keys, endpoints, pricing, rate limits, API reference) which is
-    OUT of scope for this product-book series. Only the "Google AI Studio — ..."
-    product pages are kept; the API rows are dropped.
+    OUT of scope for this product-book series. Only the rows that belong to the
+    AI Studio section are kept; the API rows live in sibling sections and are
+    dropped.
+
+    Two upstream layouts are accepted (see the constants above):
+      * "## Google AI Studio" section with plain titles (current, since
+        2026-12-01),
+      * "## Optional" section with "Google AI Studio — " titles (2026-11-04).
 
     Routes stay under the historical "gemini-api/docs/<slug>" namespace so the
     chapters keep their corpus file identity across the site's move (only the
@@ -229,9 +243,19 @@ def ai_studio_llms_entries(fetch_text_fn) -> list[IndexEntry]:
     text = fetch_text_fn(AISTUDIO_LLMS)
     out: list[IndexEntry] = []
     seen: set[str] = set()
-    for title, href in LLMS_LINK.findall(text):
-        title = title.strip()
-        if not title.startswith(AISTUDIO_TITLE_PREFIX):
+    section = ""
+    for line in text.splitlines():
+        heading = re.match(r"^##\s+(.*\S)\s*$", line)
+        if heading:
+            section = heading.group(1).strip()
+            continue
+        link = LLMS_LINK.match(line)
+        if not link:
+            continue
+        title = link.group(1).strip()
+        href = link.group(2)
+        legacy = title.startswith(AISTUDIO_TITLE_PREFIX)
+        if not legacy and section.casefold() != AISTUDIO_SECTION.casefold():
             continue
         clean = _clean_href(href, AISTUDIO_LLMS)
         if not clean:
@@ -243,10 +267,12 @@ def ai_studio_llms_entries(fetch_text_fn) -> list[IndexEntry]:
         if not slug or slug in seen:
             continue
         seen.add(slug)
+        if legacy:
+            title = title[len(AISTUDIO_TITLE_PREFIX):].lstrip("—- ").strip()
         out.append(
             IndexEntry(
                 group="AI Studio",
-                title=title[len(AISTUDIO_TITLE_PREFIX):].lstrip("—- ").strip() or slug,
+                title=title or slug,
                 md_url=clean,
                 html_url=re.sub(r"\.md$", "", clean),
                 route="gemini-api/docs/" + slug,

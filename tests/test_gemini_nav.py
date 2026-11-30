@@ -115,5 +115,101 @@ class HelpCenterTitlePriorityTest(unittest.TestCase):
             )
 
 
+class AiStudioSectionLayoutTest(unittest.TestCase):
+    """The AI Studio enumeration must survive the upstream llms.txt reshuffle.
+
+    Regression (2026-12-01): aistudio.google.com/llms.txt used to list the AI
+    Studio product pages under "## Optional" with the product name folded into
+    the title ("Google AI Studio — Playground quickstart").  Upstream moved them
+    into their own "## Google AI Studio" section and dropped the prefix, so the
+    title-prefix filter matched nothing: 11 live chapters fell out of the book
+    while `fetch` still reported ok (lessons §17/§20).
+
+    The devsite nav could not make up for it either -- ai.google.dev/gemini-api/docs
+    now links only to aistudio.google.com/docs, not to the individual pages -- so
+    the llms.txt section is now the only enumeration face for these chapters.
+
+    The fixture reproduces the live shape verbatim (section list checked against
+    the real file on 2026-12-01: the API rows sit in sibling sections and must
+    stay out of the book, 范围铁律).
+    """
+
+    AISTUDIO_LLMS_URL = "https://aistudio.google.com/llms.txt"
+
+    NEW_LAYOUT = """# Gemini API & AI Studio Documentation
+
+## Get started
+- [Get started](https://aistudio.google.com/docs/get-started.md): Get started with the Gemini API for Developers.
+- [Pricing](https://aistudio.google.com/docs/pricing.md): Gemini Developer API Pricing.
+
+## Google AI Studio
+- [Overview](https://aistudio.google.com/docs/ai-studio.md): Prototype prompts and agents in Google AI Studio.
+- [Playground quickstart](https://aistudio.google.com/docs/ai-studio-quickstart.md): Get started with prompt engineering.
+- [Agents in AI Studio](https://aistudio.google.com/docs/aistudio-agents.md): Learn how to use Agents in AI Studio.
+
+## API reference
+- [Generate content](https://aistudio.google.com/docs/api-reference.md): API reference for generateContent.
+"""
+
+    LEGACY_LAYOUT = """# Gemini API & AI Studio Documentation
+
+## Optional
+- [Full documentation corpus (llms-full.txt)](https://aistudio.google.com/llms-full.txt): Complete concatenated documentation.
+- [Google AI Studio — Overview](https://aistudio.google.com/docs/ai-studio.md): Prototype prompts and agents.
+- [Google AI Studio — Playground quickstart](https://aistudio.google.com/docs/ai-studio-quickstart.md): Prompt engineering.
+"""
+
+    def _entries(self, body: str):
+        """Drive the enumeration with an llms.txt fixture.
+
+        The module-level fetch_text is patched and the *existing* call shape is
+        used, so this test also runs against the pre-fix implementation and
+        fails on a real assertion instead of a signature mismatch.
+        """
+
+        def _fake_fetch(url: str) -> str:
+            if url == self.AISTUDIO_LLMS_URL:
+                return body
+            raise AssertionError(f"unexpected fetch: {url}")
+
+        with unittest.mock.patch.object(gemini_nav, "fetch_text", _fake_fetch):
+            return gemini_nav.ai_studio_llms_entries(gemini_nav.fetch_text)
+
+    def test_section_rows_are_kept(self):
+        """The pages inside "## Google AI Studio" must become chapters."""
+        routes = {e.route for e in self._entries(self.NEW_LAYOUT)}
+        self.assertIn("gemini-api/docs/ai-studio", routes)
+        self.assertIn("gemini-api/docs/ai-studio-quickstart", routes)
+        self.assertIn("gemini-api/docs/aistudio-agents", routes)
+
+    def test_api_rows_outside_the_section_stay_out(self):
+        """范围铁律: the Gemini API surface in sibling sections is not in the book."""
+        routes = {e.route for e in self._entries(self.NEW_LAYOUT)}
+        self.assertNotIn("gemini-api/docs/get-started", routes)
+        self.assertNotIn("gemini-api/docs/pricing", routes)
+        self.assertNotIn("gemini-api/docs/api-reference", routes)
+
+    def test_chapter_group_and_original_link(self):
+        """Chapters stay in the AI Studio group and link to the original page."""
+        by_route = {e.route: e for e in self._entries(self.NEW_LAYOUT)}
+        entry = by_route["gemini-api/docs/ai-studio-quickstart"]
+        self.assertEqual(entry.group, "AI Studio")
+        self.assertEqual(
+            entry.html_url, "https://aistudio.google.com/docs/ai-studio-quickstart"
+        )
+
+    def test_legacy_title_prefix_layout_still_works(self):
+        """An older llms.txt snapshot (prefix in the title) keeps working."""
+        entries = {e.route: e for e in self._entries(self.LEGACY_LAYOUT)}
+        self.assertIn("gemini-api/docs/ai-studio-quickstart", entries)
+        self.assertEqual(
+            entries["gemini-api/docs/ai-studio-quickstart"].title,
+            "Playground quickstart",
+        )
+        # The corpus pointer row is not a /docs/ page and must not become a chapter.
+        self.assertNotIn("gemini-api/docs/llms-full", entries)
+        self.assertEqual(len(entries), 2)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1769,10 +1769,18 @@
   },
   {
     "group": "Blog",
-    "title": "interactive connectors full tool",
-    "md_url": "https://claude.com/resources/articles/interactive-connectors-full-tool.md",
-    "html_url": "https://claude.com/resources/articles/interactive-connectors-full-tool",
-    "route": "blog/interactive-connectors-full-tool",
+    "title": "zero data retention with enterprise frontier safeguards",
+    "md_url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards.md",
+    "html_url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+    "route": "blog/zero-data-retention-with-enterprise-frontier-safeguards",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "claude mythos 5 2 in aws govcloud",
+    "md_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud.md",
+    "html_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+    "route": "blog/claude-mythos-5-2-in-aws-govcloud",
     "kind": "blog"
   },
   {
@@ -1797,14 +1805,6 @@
     "md_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data.md",
     "html_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
     "route": "blog/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "zero data retention with enterprise frontier safeguards",
-    "md_url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards.md",
-    "html_url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
-    "route": "blog/zero-data-retention-with-enterprise-frontier-safeguards",
     "kind": "blog"
   },
   {
@@ -1845,14 +1845,6 @@
     "md_url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
     "html_url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
     "route": "blog/how-the-claude-code-team-thinks-about-verification",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "building always on agents",
-    "md_url": "https://claude.com/resources/articles/building-always-on-agents.md",
-    "html_url": "https://claude.com/resources/articles/building-always-on-agents",
-    "route": "blog/building-always-on-agents",
     "kind": "blog"
   },
   {
@@ -2189,6 +2181,14 @@
     "md_url": "https://claude.com/resources/articles/building-ai-agents-in-healthcare-and-life-sciences.md",
     "html_url": "https://claude.com/resources/articles/building-ai-agents-in-healthcare-and-life-sciences",
     "route": "blog/building-ai-agents-in-healthcare-and-life-sciences",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "building always on agents",
+    "md_url": "https://claude.com/resources/articles/building-always-on-agents.md",
+    "html_url": "https://claude.com/resources/articles/building-always-on-agents",
+    "route": "blog/building-always-on-agents",
     "kind": "blog"
   },
   {
@@ -3153,10 +3153,10 @@
   },
   {
     "group": "Blog",
-    "title": "how anthropics marketing operations team uses claude cowork to automate reporting and campaign builds",
-    "md_url": "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds.md",
-    "html_url": "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds",
-    "route": "blog/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds",
+    "title": "how anthropics marketing operations team uses claude to automate reporting and campaign builds",
+    "md_url": "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds.md",
+    "html_url": "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds",
+    "route": "blog/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds",
     "kind": "blog"
   },
   {
@@ -3405,6 +3405,14 @@
     "md_url": "https://claude.com/resources/articles/integrations.md",
     "html_url": "https://claude.com/resources/articles/integrations",
     "route": "blog/integrations",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "interactive connectors full tool",
+    "md_url": "https://claude.com/resources/articles/interactive-connectors-full-tool.md",
+    "html_url": "https://claude.com/resources/articles/interactive-connectors-full-tool",
+    "route": "blog/interactive-connectors-full-tool",
     "kind": "blog"
   },
   {

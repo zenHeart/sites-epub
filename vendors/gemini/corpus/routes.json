@@ -9,58 +9,18 @@
   },
   {
     "group": "AI Studio",
-    "title": "Quickstart",
+    "title": "Overview",
+    "md_url": "https://aistudio.google.com/docs/ai-studio.md",
+    "html_url": "https://aistudio.google.com/docs/ai-studio",
+    "route": "gemini-api/docs/ai-studio",
+    "kind": "doc"
+  },
+  {
+    "group": "AI Studio",
+    "title": "Playground quickstart",
     "md_url": "https://aistudio.google.com/docs/ai-studio-quickstart.md",
     "html_url": "https://aistudio.google.com/docs/ai-studio-quickstart",
     "route": "gemini-api/docs/ai-studio-quickstart",
-    "kind": "doc"
-  },
-  {
-    "group": "AI Studio",
-    "title": "Google AI plans",
-    "md_url": "https://aistudio.google.com/docs/google-ai-plans.md",
-    "html_url": "https://aistudio.google.com/docs/google-ai-plans",
-    "route": "gemini-api/docs/google-ai-plans",
-    "kind": "doc"
-  },
-  {
-    "group": "AI Studio",
-    "title": "Vibe code in Build",
-    "md_url": "https://aistudio.google.com/docs/aistudio-build-mode.md",
-    "html_url": "https://aistudio.google.com/docs/aistudio-build-mode",
-    "route": "gemini-api/docs/aistudio-build-mode",
-    "kind": "doc"
-  },
-  {
-    "group": "AI Studio",
-    "title": "Full-stack apps",
-    "md_url": "https://aistudio.google.com/docs/aistudio-fullstack.md",
-    "html_url": "https://aistudio.google.com/docs/aistudio-fullstack",
-    "route": "gemini-api/docs/aistudio-fullstack",
-    "kind": "doc"
-  },
-  {
-    "group": "AI Studio",
-    "title": "Build Android apps",
-    "md_url": "https://aistudio.google.com/docs/aistudio-android.md",
-    "html_url": "https://aistudio.google.com/docs/aistudio-android",
-    "route": "gemini-api/docs/aistudio-android",
-    "kind": "doc"
-  },
-  {
-    "group": "AI Studio",
-    "title": "Publish your app",
-    "md_url": "https://aistudio.google.com/docs/aistudio-deploying.md",
-    "html_url": "https://aistudio.google.com/docs/aistudio-deploying",
-    "route": "gemini-api/docs/aistudio-deploying",
-    "kind": "doc"
-  },
-  {
-    "group": "AI Studio",
-    "title": "Custom domains",
-    "md_url": "https://aistudio.google.com/docs/aistudio-custom-domains.md",
-    "html_url": "https://aistudio.google.com/docs/aistudio-custom-domains",
-    "route": "gemini-api/docs/aistudio-custom-domains",
     "kind": "doc"
   },
   {
@@ -73,15 +33,63 @@
   },
   {
     "group": "AI Studio",
-    "title": "Try out LearnLM",
-    "md_url": "https://aistudio.google.com/docs/learnlm.md",
-    "html_url": "https://aistudio.google.com/docs/learnlm",
-    "route": "gemini-api/docs/learnlm",
+    "title": "Build apps \u2014 Overview",
+    "md_url": "https://aistudio.google.com/docs/aistudio-build-mode.md",
+    "html_url": "https://aistudio.google.com/docs/aistudio-build-mode",
+    "route": "gemini-api/docs/aistudio-build-mode",
     "kind": "doc"
   },
   {
     "group": "AI Studio",
-    "title": "Troubleshooting",
+    "title": "Build apps \u2014 Full-stack web apps",
+    "md_url": "https://aistudio.google.com/docs/aistudio-fullstack.md",
+    "html_url": "https://aistudio.google.com/docs/aistudio-fullstack",
+    "route": "gemini-api/docs/aistudio-fullstack",
+    "kind": "doc"
+  },
+  {
+    "group": "AI Studio",
+    "title": "Build apps \u2014 Android apps",
+    "md_url": "https://aistudio.google.com/docs/aistudio-android.md",
+    "html_url": "https://aistudio.google.com/docs/aistudio-android",
+    "route": "gemini-api/docs/aistudio-android",
+    "kind": "doc"
+  },
+  {
+    "group": "AI Studio",
+    "title": "Build apps \u2014 Publish your app",
+    "md_url": "https://aistudio.google.com/docs/aistudio-deploying.md",
+    "html_url": "https://aistudio.google.com/docs/aistudio-deploying",
+    "route": "gemini-api/docs/aistudio-deploying",
+    "kind": "doc"
+  },
+  {
+    "group": "AI Studio",
+    "title": "Build apps \u2014 Custom domains",
+    "md_url": "https://aistudio.google.com/docs/aistudio-custom-domains.md",
+    "html_url": "https://aistudio.google.com/docs/aistudio-custom-domains",
+    "route": "gemini-api/docs/aistudio-custom-domains",
+    "kind": "doc"
+  },
+  {
+    "group": "AI Studio",
+    "title": "Plans and access \u2014 Google AI plans",
+    "md_url": "https://aistudio.google.com/docs/google-ai-plans.md",
+    "html_url": "https://aistudio.google.com/docs/google-ai-plans",
+    "route": "gemini-api/docs/google-ai-plans",
+    "kind": "doc"
+  },
+  {
+    "group": "AI Studio",
+    "title": "Plans and access \u2014 Google Workspace access",
+    "md_url": "https://aistudio.google.com/docs/workspace.md",
+    "html_url": "https://aistudio.google.com/docs/workspace",
+    "route": "gemini-api/docs/workspace",
+    "kind": "doc"
+  },
+  {
+    "group": "AI Studio",
+    "title": "Troubleshoot AI Studio",
     "md_url": "https://aistudio.google.com/docs/troubleshoot-ai-studio.md",
     "html_url": "https://aistudio.google.com/docs/troubleshoot-ai-studio",
     "route": "gemini-api/docs/troubleshoot-ai-studio",
@@ -89,10 +97,10 @@
   },
   {
     "group": "AI Studio",
-    "title": "Google Workspace access",
-    "md_url": "https://aistudio.google.com/docs/workspace.md",
-    "html_url": "https://aistudio.google.com/docs/workspace",
-    "route": "gemini-api/docs/workspace",
+    "title": "Try out LearnLM",
+    "md_url": "https://aistudio.google.com/docs/learnlm.md",
+    "html_url": "https://aistudio.google.com/docs/learnlm",
+    "route": "gemini-api/docs/learnlm",
     "kind": "doc"
   },
   {
@@ -2717,6 +2725,14 @@
     "md_url": "https://support.google.com/gemini/answer/18891937",
     "html_url": "https://support.google.com/gemini/answer/18891937",
     "route": "gemini-app/18891937",
+    "kind": "doc"
+  },
+  {
+    "group": "Gemini App Help",
+    "title": "Manage Memory in Gemini tasks",
+    "md_url": "https://support.google.com/gemini/answer/18920874",
+    "html_url": "https://support.google.com/gemini/answer/18920874",
+    "route": "gemini-app/18920874",
     "kind": "doc"
   },
   {

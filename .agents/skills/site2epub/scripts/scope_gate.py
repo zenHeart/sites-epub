@@ -60,6 +60,17 @@ REVIEWED_REMOVALS: dict[str, dict[str, str]] = {
         # replacement. zcode-workflow and zcode-computer-use replaced it.
         "zcode-repo-wiki": "unlinked from the ZCode docs nav; unreachable upstream (soft-404 SPA)",
     },
+    "claude": {
+        # https://claude.com/blog/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds
+        # — upstream renamed the post and moved the whole blog under
+        # /resources/articles/. The old URL still answers 308 and lands on the
+        # SAME article at its new slug (verified 2026-12-01:
+        # claude.com/blog/<old> -> 308 -> claude.com/resources/articles/
+        # how-anthropics-marketing-operations-team-uses-claude-to-automate-
+        # reporting-and-campaign-builds, 200). The chapter is not lost, it is
+        # the same post under the new slug, so the book keeps one route for it.
+        "blog/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds": "upstream renamed the post and moved the blog under /resources/articles/; old URL 308s to the same article at its new slug",
+    },
     "gemini": {
         # https://support.google.com/gemini/answer/16802014 — "Create & manage AI
         # mini-apps or custom workflows as Gems from Google Labs". Google retired

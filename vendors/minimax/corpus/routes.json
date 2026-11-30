@@ -361,14 +361,6 @@
   },
   {
     "group": "Blog",
-    "title": "minimax music 3 0 next generation open weights production ready versatile music model",
-    "md_url": "https://www.minimax.io/blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model",
-    "html_url": "https://www.minimax.io/blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model",
-    "route": "blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
     "title": "minimax h3 family",
     "md_url": "https://www.minimax.io/blog/minimax-h3-family",
     "html_url": "https://www.minimax.io/blog/minimax-h3-family",
@@ -389,6 +381,14 @@
     "md_url": "https://www.minimax.io/blog/minimax-code-mini-app-1792650729",
     "html_url": "https://www.minimax.io/blog/minimax-code-mini-app-1792650729",
     "route": "blog/minimax-code-mini-app-1792650729",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "minimax music 3 0 next generation open weights production ready versatile music model",
+    "md_url": "https://www.minimax.io/blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model",
+    "html_url": "https://www.minimax.io/blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model",
+    "route": "blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model",
     "kind": "blog"
   },
   {

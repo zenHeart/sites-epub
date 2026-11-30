@@ -1470,5 +1470,13 @@
   "https://assets.claude.com/a30243fe61e4cc224ebfdcdb8d693b69c125b060.png": "6f5f72d9ea7f_a30243fe61e4cc224ebfdcdb8d693b69c125b060.jpg",
   "https://assets.claude.com/6beae6085c1dc6bb43a62e6acf1f5563a14f4238.png": "4030842045e4_6beae6085c1dc6bb43a62e6acf1f5563a14f4238.png",
   "https://assets.claude.com/635a1675ea125007f1d5f686db25959d8485d5fc.png": "e1dcdf172ce0_635a1675ea125007f1d5f686db25959d8485d5fc.jpg",
-  "https://assets.claude.com/c6832086d36407567641b1b4de4d705f79ef3fca.png": "0ae5e1bef5a2_c6832086d36407567641b1b4de4d705f79ef3fca.jpg"
+  "https://assets.claude.com/c6832086d36407567641b1b4de4d705f79ef3fca.png": "0ae5e1bef5a2_c6832086d36407567641b1b4de4d705f79ef3fca.jpg",
+  "https://mintcdn.com/claude-code/sMH7RDpTvyWlAkrg/images/claude-ship-overview.svg?fit=max&auto=format&n=sMH7RDpTvyWlAkrg&q=85&s=6c972cdcb9dfc1c7a9a54e421bcf35a5": "0ff98082e563_claude-ship-overview.svg",
+  "https://mintcdn.com/claude-code/sMH7RDpTvyWlAkrg/images/pr-steward-flow.svg?fit=max&auto=format&n=sMH7RDpTvyWlAkrg&q=85&s=4a1de46fbee43c2a00ef78c3dca36e59": "50329c0003e3_pr-steward-flow.svg",
+  "https://mintcdn.com/claude-code/sMH7RDpTvyWlAkrg/images/pr-steward-pull-request.svg?fit=max&auto=format&n=sMH7RDpTvyWlAkrg&q=85&s=2c76cf9593743c0a05718e7a90c45796": "44f45b44fd46_pr-steward-pull-request.svg",
+  "https://mintcdn.com/claude-code/cMjxXVBUSLLh9iVu/images/pr-steward-setup-edit-options-light.png?fit=max&auto=format&n=cMjxXVBUSLLh9iVu&q=85&s=6dd7aaf84aa00b6893b9e7533b1089d7": "a60f39109ab3_pr-steward-setup-edit-options-light.png",
+  "https://mintcdn.com/claude-code/cMjxXVBUSLLh9iVu/images/pr-steward-setup-repositories.png?fit=max&auto=format&n=cMjxXVBUSLLh9iVu&q=85&s=a76bbd05275c5a96053cbbe7e6f1a547": "07b9bb8dafd9_pr-steward-setup-repositories.png",
+  "https://mintcdn.com/claude-code/sMH7RDpTvyWlAkrg/images/pr-steward-customize.png?fit=max&auto=format&n=sMH7RDpTvyWlAkrg&q=85&s=10695821d6e7766ee94cdb5706c1319f": "f3e9493dd5ee_pr-steward-customize.png",
+  "https://mintcdn.com/claude-code/sMH7RDpTvyWlAkrg/images/approvals-flow.svg?fit=max&auto=format&n=sMH7RDpTvyWlAkrg&q=85&s=29bc7cd0a0a49c1986cab5afdf57ca3b": "cd27d0f75b32_approvals-flow.svg",
+  "https://mintcdn.com/claude-code/sMH7RDpTvyWlAkrg/images/ship-flow.svg?fit=max&auto=format&n=sMH7RDpTvyWlAkrg&q=85&s=ccfa7e5848711d691b8cdf65ac22b26e": "eecec69f6983_ship-flow.svg"
 }

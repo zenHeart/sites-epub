@@ -1,64 +1,79 @@
 > ## AI Agent Context
-> Get the complete documentation index at: https://aistudio.google.com/llms.txt
-> Use this file to discover all available pages.
-> For the full documentation in a single file, fetch: https://aistudio.google.com/llms-full.txt
+> - Full documentation index: https://aistudio.google.com/llms.txt
+> - Gemini Docs MCP server (consistent live info): https://gemini-api-docs-mcp.dev
+> - Coding agent skills & setup guide: https://aistudio.google.com/docs/coding-agents.md
 
 # Google AI plans
 
-Use your Google AI subscription plan in AI Studio.
+Use your Google AI subscription plan in Google AI Studio and claim monthly Gemini API credits without leaving the app.
 
-Google AI Pro and Ultra subscription plans provide greater model access and
-increased rate limits for prototyping and development in AI Studio.
+Google AI Pro and Ultra plans give you higher daily usage limits, access to more models, and monthly Google Cloud credits for the Gemini API. To sign up or upgrade in Google AI Studio, click **Upgrade** in the left menu, or visit the [Google AI Plans page](https://one.google.com/about/google-ai-plans/).
 
-To sign up for a Google AI plan, you can upgrade directly from within Google AI Studio by clicking the **Upgrade** button in the left navigation menu. Alternatively, you can sign up by visiting the [Google AI Plans page](https://one.google.com/about/google-ai-plans/).
+## Plan benefits  {% id="overview" %}
 
-## Overview  {% id="overview" %}
+Google AI Pro and Ultra subscriptions unlock paid models and higher daily rate limits across the [Playground](https://aistudio.google.com/prompts/new_chat) and [Build](https://aistudio.google.com/apps) interfaces, including the Code Assistant in [Build mode](/docs/aistudio-build-mode). Daily allowances reset each day rather than using rolling windows.
 
-Google AI Pro and Ultra subscriptions enable developers to unlock paid
-models and higher rate limits in the Playground and features like the
-Code Assistant in [Build mode](/docs/aistudio-build-mode)
-for vibe coding. Subscribers receive baseline daily quota allowances
-higher than the free tier for use across the
-[Playground](https://aistudio.google.com/prompts/new_chat) and
-[Build](https://aistudio.google.com/apps) interfaces. Daily limits are
-enforced using resets rather than rolling time windows, ensuring a smooth
-development experience before transitioning to production-scale
-development with Cloud Billing.
+Both plans also include monthly promotional Google Cloud credits from the [Google Developer Program](https://developers.google.com/program). You can claim these credits in AI Studio and apply them to any paid Gemini API key.
 
-| Plan | AI Studio usage | Model access and benefits |
-| :--- | :--- | :--- |
-| **Free** | Modest quota | Basic limits and access, with the option to upgrade for more. |
-| **AI Pro** | Higher quota | Access to premium models like [Gemini 4 Argon](/docs/models/gemini-4-argon), Gemini Pro, Nano Banana, and Lyria. |
-| **AI Ultra** | Highest quota | Highest limits for prototyping, development, and advanced frontier models like [Gemini 4 Argon](/docs/models/gemini-4-argon). |
+| Plan | AI Studio daily quota | Model access | Monthly API credits |
+| :--- | :--- | :--- | :--- |
+| **Free** | Modest quota | Basic access, including [Gemini 4 Hydrogen](/docs/models/gemini-4-hydrogen). | None |
+| **AI Pro** | Higher quota | Access to [Gemini 4 Neon](/docs/models/gemini-4-neon), [Gemini Nano Banana 2.1](/docs/models/gemini-nano-banana-2.1), and [Lyria 3.5](/docs/models/lyria-3.5). | $10/month |
+| **AI Ultra** | Highest quota | Highest limits and frontier models, including [Gemini 4 Carbon](/docs/models/gemini-4-carbon) and [Gemini 4 Neon](/docs/models/gemini-4-neon). | $40/month (Ultra 5x) or $100/month (Ultra 20x) |
 
-## Gemini API usage  {% id="gemini-api-usage" %}
+## Claim monthly API credits in AI Studio  {% id="claim-api-credits" %}
 
-When daily baseline subscription quotas are exhausted in AI Studio,
-you can continue your workflows using a Gemini API key with Cloud
-Billing enabled for pay-per-request usage of the Gemini API directly.
-Gemini API usage for projects and API keys can be observed in the
-[AI Studio Dashboard](https://aistudio.google.com/projects).
+Google AI Pro and Ultra subscribers can claim monthly Google Cloud credits through a guided flow inside AI Studio. Each monthly grant lasts 12 months and works with your paid Gemini API keys in Playground, Build mode, external applications, and other Google Cloud services.
 
-Subscribers with Google Cloud Platform (GCP) projects and Cloud Billing
-enabled are eligible to receive monthly Cloud credits from the
-[Google Developer Program](https://developers.google.com/program)
-for Cloud services, including the Gemini API. Prepay and postpay
-usage and billing remain unchanged. For users on prepay billing, a
-paid balance above $0 is required in AI Studio to activate promotional
-credits. Eligible GCP credits, if any, are applied first.
-[Learn more](/docs/billing#billing-plans).
+Before you start, make sure you have:
 
-Google AI subscription integration lowers the barrier to entry for
-advanced experimentation and development. However, for production
-deployments at scale, Google Cloud projects, the
-[Google Cloud Starter Tier](https://cloud.google.com/blog/topics/developers-practitioners/the-starter-tier-for-google-ai-studio-explained),
-and Gemini API keys are the recommended path.
+* An active Google AI Pro or Google AI Ultra plan on the primary subscriber account.
+* The same `@gmail.com` Google Account signed in to [Google AI Studio](https://aistudio.google.com/).
+* A payment method for the $5 minimum [Prepay](/docs/billing#prepay) deposit if you are setting up a new Prepay Cloud Billing account.
 
-## Limitations and compatibility  {% id="limitations" %}
+{% section class="center-content" %}
+![The Claim Google Cloud Credits dialog in Google AI Studio showing the Claim credits step](https://www.gstatic.com/cloud-cms/4290d23d482411fbc878465380262ca1.png){% /section %}
 
-*   **AI Studio UI only:** Google AI plan benefits for developer usage apply only within the Google AI Studio web interface. Direct use of the Gemini API (such as using API keys or external applications) is billed and managed separately. You can, however, use your subscription across other Google products (see [Google AI Plans](https://one.google.com/about/google-ai-plans/)).
-*   **Different from API billing:** Google AI plans for AI Studio are separate from [Gemini API usage tiers](/docs/billing), which cover development and production API usage.
-*   **Google One credits:** [Google One AI credits](https://support.google.com/googleone/answer/16287445) are a separate credit system that isn't supported within AI Studio and don't overlap with Google Cloud credits.
-*   **Gemini 4 Argon access:** [Gemini 4 Argon](/docs/models/gemini-4-argon) is not available on the Free plan.
-*   **Agent access:** Access to agents (Deep Research and Antigravity Preview) within AI Studio is not currently included in Google AI plans and requires a [paid API key](/docs/billing#setup-billing).
+To claim and start using your credits:
+
+1. In [Google AI Studio](https://aistudio.google.com/), click **Claim free API credits** (or the **Redeem** credits card if you already have a developer profile and billing account) in the left menu.
+2. Choose an existing Google Cloud project and API key, or keep the auto-created **Default Gemini Project** and key.
+3. Click **Set up billing** to link or create a Cloud Billing account. For Prepay accounts, purchase at least $5 in credits to activate your paid balance.
+4. Review the Google Developer Program Terms of Service and click **Redeem and Continue** (or **Redeem** / **Redeem all**). Leave **Auto-apply future Google Developer Program credits to this billing account** checked so future monthly grants apply automatically.
+5. Click **Select key** to link your paid API key in AI Studio. In Playground, the key icon in the prompt box confirms your paid key is active. In Build mode, link the key when prompted or set `GEMINI_API_KEY` in your app's **Secrets** tab.
+
+{% callout type="note" %}
+  Prepay billing accounts require a paid balance greater than $0 before promotional Google Cloud credits can apply. Google draws from your eligible promotional credits before using your $5 paid balance. If your Prepay paid balance reaches $0, promotional credits pause until you add funds. See [Billing plans](/docs/billing#billing-plans) for details.
+
+{% /callout %}
+
+You can also view the [step-by-step visual guide to claiming Google AI plan credits](https://aistudio.google.com/learn/claim-google-ai-plan-credits-in-ai-studio).
+
+## Gemini API usage and spend controls  {% id="gemini-api-usage" %}
+
+Once you link a paid API key, you can switch between your subscription allowance and pay-as-you-go API usage at any time. Use your paid key when you reach your daily AI Studio subscription limit, build external applications, or need models and [agents](/docs/agents) that require API billing.
+
+* **Check credit balances:** View your remaining promotional credits, expiration dates, and paid balance on the [AI Studio Billing](https://aistudio.google.com/billing) page, in the AI Studio account menu, or on your [Google Developer Program](https://me.developers.google.com/) profile.
+* **Monitor usage:** Track request volume and costs per project or API key on the [AI Studio Usage](https://aistudio.google.com/usage) and [Projects](https://aistudio.google.com/projects) pages.
+* **Set spend caps:** Add a [monthly project spend cap](/docs/billing#project-spend-caps) on the [AI Studio Spend](https://aistudio.google.com/spend) page to stop paid API requests after reaching a budget you choose.
+
+If you want to build and deploy full-stack apps without setting up Cloud Billing first, check whether you are eligible for a [Starter Tier project](https://docs.cloud.google.com/docs/starter-tier).
+
+## Limitations  {% id="limitations" %}
+
+* **Personal Google Accounts only:** The plans on this page apply to personal Google Accounts. AI Pro and AI Ultra benefits in AI Studio are [not included in Google Workspace](https://one.google.com/about/google-ai-plans/#:~:text=I%E2%80%99m%20a%20Google%20Workspace%20customer%2C%20can%20I%20sign%20up%20for%20Google%20AI%20plans%3F) plans and those associated with them. For higher rate limits and access to all models, a [Gemini API key](https://aistudio.google.com/apikey) is the recommended alternative.
+* **Subscription quota vs. API credits:** Your Google AI plan daily quota applies only within the Google AI Studio web interface. Claimed Google Cloud credits apply to Gemini API requests made with a paid API key, both in AI Studio and in external applications.
+* **Different from API billing:** Google AI plans for AI Studio are separate from [Gemini API usage tiers](/docs/billing), which govern API rate limits and spend caps.
+* **Primary subscriber only:** Monthly API credits are issued only to the primary subscriber's Google Account and can be applied to a single Cloud Billing account. Family plan members and Google AI Plus plans are not eligible for Google Developer Program API credits.
+* **Google One AI credits:** [Google One AI credits](https://support.google.com/googleone/answer/16287445) are a separate consumer credit system. They do not work in AI Studio and do not overlap with Google Cloud credits.
+* **Gemini 4 access:** [Gemini 4 Hydrogen](/docs/models/gemini-4-hydrogen) is available on all plans, including Free. [Gemini 4 Neon](/docs/models/gemini-4-neon) is available on AI Pro and AI Ultra. [Gemini 4 Carbon](/docs/models/gemini-4-carbon) requires AI Ultra in AI Studio, or a [paid API key](/docs/billing#setup-billing).
+* **Agent access:** Google AI plans do not include subscription quota for agents like Deep Research or Antigravity Preview. These features require a [paid API key](/docs/billing#setup-billing), which can draw from your claimed API credits.
+
+## What's next  {% id="whats-next" %}
+
+* Follow the visual guide to [claim Google AI plan credits in AI Studio](https://aistudio.google.com/learn/claim-google-ai-plan-credits-in-ai-studio).
+* Understand [Gemini API billing, Prepay, and spend caps](/docs/billing).
+* Learn more about [AI Studio Build mode](/docs/aistudio-build-mode).
+* Learn more about [Starter Tier](https://docs.cloud.google.com/docs/starter-tier).
+* Explore available [Gemini models](/docs/models).
 
