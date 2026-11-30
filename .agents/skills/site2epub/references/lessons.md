@@ -1122,3 +1122,62 @@ $ git config --get-all remote.origin.fetch
 再判断是真失败还是环境失败——**先看报错是断言不符还是工具找不到**。
 
 ---
+
+## 43. 上游换段落写法会静默吃掉章节；验收时两个「假通过/假失败」（2026-12-01）
+
+### 43.1 枚举面按「标题前缀」判归属 → 上游一换写法就整段失效
+
+**现象**：gemini 一天内掉了 11 个 AI Studio 章节，`fetch` 仍报 ok，
+`scope_gate` 只在提交前才拦下。
+
+**根因（两层叠加）**：`aistudio.google.com/llms.txt` 原来把 AI Studio 产品页
+放在 `## Optional` 段、标题带 `Google AI Studio — ` 前缀，
+`ai_studio_llms_entries` 就按**标题前缀**过滤。2026-12-01 上游把它们搬进
+新的 `## Google AI Studio` 段、**前缀取消** → 前缀过滤一条都不匹配。
+更糟的是**第二个枚举面也塌了**：`ai.google.dev/gemini-api/docs` 现在
+**301 到 `aistudio.google.com/docs`**，devsite 导航不再列这些产品页，
+两套枚举面同时失效，`fetch` 却一句没吭。
+
+**做法**：llms.txt 里的归属判据用**段落标题**（`## X`）而不是标题前缀，
+旧写法同时保留（老快照仍能解析）；产品页来自哪个站点域名也要双写——
+**一个域名倒到另一个域名，等于换了一整个枚举面**（§29 的同款陷阱，只是
+方向是「文档站整体搬家」）。回归测试要打**模块级** `fetch_text`、
+用**旧签名**调用，让旧实现以**真实断言差异**失败（§41），
+而不是签名不兼容导致的 TypeError。
+
+### 43.2 本机 DNS 全是 fake-IP 时，urllib 会走 macOS 系统代理
+
+**现象**：抓取 Google 系域名全部 `SSL: UNEXPECTED_EOF_WHILE_READING`，
+但 `curl` 走同一个代理却能通 example.com / cursor.com。
+
+**根因**：两件事叠加——① Clash 的 fake-ip 把所有域名解析到 `198.18.0.0/15`，
+直连必然失败；② **macOS 的系统代理设置会被 urllib 读取**
+（`urllib.request.getproxies()` 在 macOS 上走 SystemConfiguration），
+所以 fetch 实际是「经代理」，而此刻代理到 Google 的链路是断的。
+
+**做法**：抓 Google 系域名时 `no_proxy='*'`（**必须设**——urllib 的
+`getproxies()` 每次重算，`no_proxy='*'` 会让 `getproxies_environment()`
+返回非空，系统代理配置就整体不生效了），再把 fake-ip 换成真实地址：
+用 DoH（`https://cloudflare-dns.com/dns-query?name=<host>&type=A`，
+经**还能用的那个代理**发）拿 A 记录，patch `socket.getaddrinfo`。
+本机 shim 放 `/tmp` 即可，**不要进仓库**。
+
+### 43.3 线上验收的两个陷阱：文件名决定「期望章节数」；CDN 可能还在发旧对象
+
+**坑一：`check_epub.py` 按 EPUB 的**文件名**去找语料。**
+`_expected_routes()` 读的是 `vendors/<epub.stem>/corpus/routes.json`。
+下载时若把文件存成 `/tmp/verify_claude.epub`（多了前缀），
+`vendors/verify_claude/...` 不存在 → `expected=None` →
+**章节数比对被静默跳过**，而 `check_epub` 依然返回 0（假通过）。
+**做法**：验收文件必须存成 `/tmp/<vendor>.epub`。
+
+**坑二：部署完成后几分钟内，CDN 仍可能返回旧对象。**
+2026-12-01 实测：CI 22:51 部署成功、站点 `pack-hashes.json` 已是
+`claude chapters=538`，但第一次下载拿到的是**上一版**（还含旧 slug、
+537 页）→ 看起来像「少了一章」的部署缺陷。
+**做法**：验收时带 `Cache-Control: no-cache` 头 + 随机查询串重取，
+并用站点自己的 `pack-hashes.json`（字段 `chapters`）交叉核对。
+注意 `pack-hashes.json` 里的 `sha256` 是**打包键**（输入指纹），
+**不是 EPUB 文件哈希**，拿它比文件 sha256 必然不等，别当失败信号。
+
+---
