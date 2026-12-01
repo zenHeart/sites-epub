@@ -5,9 +5,9 @@
     "chapters": 243
   },
   "claude": {
-    "sha256": "0b9091fadf9fcd0c00a480df5027ae2280b0dbb099fd0bdafccf5bb9c7106f01",
-    "packed_at": "2026-11-30T22:41:11Z",
-    "chapters": 538
+    "sha256": "6f9967fa7b5b063aedc91ea40a136364d7d9a5f3557a4f943f907b0d26bf07cb",
+    "packed_at": "2026-12-01T21:55:43Z",
+    "chapters": 539
   },
   "cursor": {
     "sha256": "321e9db797e2428fd4c9b064cbcafed7869d2d8fba3ed5296b34f6f7e7924272",
@@ -20,9 +20,9 @@
     "chapters": 389
   },
   "gemini": {
-    "sha256": "3d4327edfce744ebb060ebdc8c97014e71987cfc524074b012c47ba38f75b9bb",
-    "packed_at": "2026-11-30T22:42:35Z",
-    "chapters": 576
+    "sha256": "7b71cccdecc20ac0c9b240fe124b651f224f938c258b05598cc5599804080c4f",
+    "packed_at": "2026-12-01T21:57:07Z",
+    "chapters": 579
   },
   "manus": {
     "sha256": "4625f50bf9d5e1d65c925d031f1fbd909a186307c97a0c58529027b5086a4d69",
