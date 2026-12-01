@@ -91,6 +91,7 @@ KIMI_OUT_PREFIXES = (
     "/zh",  # i18n mirror
     "/blog",  # enumerated separately into the Blog group
     "/news",  # press-release hub
+    "/contact-sales",  # 销售联系页（联系表单），与其它厂商 DENY 的 /contact-sales 同类
 )
 #: Suffixes that are never pages.
 KIMI_OUT_SUFFIXES = (".md", ".xml", ".txt", ".json", ".js", ".css", ".png", ".jpg", ".jpeg", ".svg", ".ico", ".webmanifest", ".woff2")
