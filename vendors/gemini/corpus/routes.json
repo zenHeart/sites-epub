@@ -1033,6 +1033,30 @@
   },
   {
     "group": "Antigravity",
+    "title": "Migrate from Claude Code",
+    "md_url": "https://antigravity.google/docs/migration/claude-code.md",
+    "html_url": "https://antigravity.google/docs/migration/claude-code",
+    "route": "antigravity/migration/claude-code",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Migrate from Codex",
+    "md_url": "https://antigravity.google/docs/migration/codex.md",
+    "html_url": "https://antigravity.google/docs/migration/codex",
+    "route": "antigravity/migration/codex",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Migrate from Cursor",
+    "md_url": "https://antigravity.google/docs/migration/cursor.md",
+    "html_url": "https://antigravity.google/docs/migration/cursor",
+    "route": "antigravity/migration/cursor",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
     "title": "Firebase Studio migration",
     "md_url": "https://antigravity.google/docs/firebase-studio-migration.md",
     "html_url": "https://antigravity.google/docs/firebase-studio-migration",

@@ -1777,6 +1777,14 @@
   },
   {
     "group": "Blog",
+    "title": "claude projects beta on team and enterprise",
+    "md_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise.md",
+    "html_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+    "route": "blog/claude-projects-beta-on-team-and-enterprise",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "claude mythos 5 2 in aws govcloud",
     "md_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud.md",
     "html_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
@@ -1837,14 +1845,6 @@
     "md_url": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
     "html_url": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
     "route": "blog/chaos-loop-claude-docs-launch",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "how the claude code team thinks about verification",
-    "md_url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
-    "html_url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
-    "route": "blog/how-the-claude-code-team-thinks-about-verification",
     "kind": "blog"
   },
   {
@@ -4157,6 +4157,14 @@
     "md_url": "https://claude.dev/blog/the-work-after-you-open-a-pr",
     "html_url": "https://claude.dev/blog/the-work-after-you-open-a-pr",
     "route": "blog/the-work-after-you-open-a-pr",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "how the claude code team thinks about verification",
+    "md_url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
+    "html_url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
+    "route": "blog/how-the-claude-code-team-thinks-about-verification",
     "kind": "blog"
   },
   {
