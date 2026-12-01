@@ -1181,3 +1181,51 @@ $ git config --get-all remote.origin.fetch
 **不是 EPUB 文件哈希**，拿它比文件 sha256 必然不等，别当失败信号。
 
 ---
+
+## 44. xAI 收购 Cursor：文档站合并导致**两个**厂商的枚举面同时失效（2026-12-02）
+
+**症状**：`fetch --id cursor` 报 `ok:true, fetched=0, skipped=149, entries=149`
+——路由数从 **538 掉到 149**，`fetch` 一声没吭；而 `fetch --id grok` 报
+`entries=417`，**把 337 页 Cursor 文档吸进了 grok 书**（`Grok Product` 组从 7 涨到 382）。
+
+**根因**：xAI（现 "SpaceXSI"）收购了 Cursor，并把文档基础设施并进自家文档站：
+
+| 旧入口 | 现在的行为 |
+|---|---|
+| `docs.x.ai/*` | 301 → `docs.grok.com/*` |
+| `cursor.com/docs` | 308 → `docs.grok.com/build`（**Cursor 的导航页没了**） |
+| `cursor.com/docs/<slug>` | 308 → `docs.grok.com/build/agents-window/<slug>`（旧路由大多仍可达） |
+
+- Cursor 自己的文档现在位于 **`docs.grok.com/build/agents-window/**`（317 页）**；
+  `cursor.com` 本身仍是 Cursor 的产品站（标题仍是 "AI Coding Agent for Building Ambitious Software | Cursor"），
+  只有**文档**搬了家。旧路由 `cursor.com/docs/...` 大多由服务端重写到新位置，所以
+  **内容还在，坏的只是「枚举」**。
+- `docs.grok.com/llms.txt` 的**段落标题**给出了现成的归属判据：
+  `## Grok Build — Agents Window` / `— Terminal UI` / `— Cloud Agents` / `— Code review` /
+  `— Origin` / `— SDK and API` / `— Admin & Ent` / `— Models & pricing` / `— Learn` / `— Help`
+  是 Cursor 的文档；`## Grok Bot` / `## Grok` / `## The X Subscription` 是 Grok 的；
+  `## API` / `## API Reference` / `## Cookbook` 是开放平台 API（范围铁律出局）。
+
+**怎么发现**：抓取**报 ok 但路由数暴降**时，不要先怀疑网络——先 `git diff HEAD -- vendors/<id>/corpus/routes.json`
+看**少了哪几个 group**。本例 cursor 少了全部 `docs/*` 组，只剩 Blog/Changelog/Guides/Workflows。
+再用 `curl -I` 看老入口的 `Location`：`308 → docs.grok.com/build` 一眼就知道导航页被搬走了。
+
+**怎么修（待人工决策，本轮未落地）**：两本书的归属要人定——
+① 保持两本书：cursor 改枚举 `build/agents-window/**`（按 tail 静态规则保 route 名稳定：
+`help/`→`help/`、`learn/`→`learn/`、其余→`docs/`，410 条旧路由里 **290 条 route 名可原样保住**，
+指纹命中即免重抓），grok 排除该子树并按新段落重建分组；
+② 合并成一本 SpaceXSI 书（技能规则「同公司已有书则并入」），撤下 cursor.epub。
+**两条路都能只改 `gap_fill.py`**（它不在 `PACKER_FILES` 里）→ 只有 cursor/grok 两本重打，不会全库重打。
+
+**怎么防止复发**：
+- **滚回语料要同步滚回 `catalog.json`**：本轮把 cursor/grok 的语料 `git checkout HEAD --` 之后，
+  `catalog.json` 里的 `chapters` 仍留着坏抓取留下的 `149`，与 `routes.json` 的 538 对不上。
+  提交前必须逐本核对 `catalog.chapters == len(routes.json)`。
+- **「抓取报 ok」不等于「枚举面没变」**：§17/§20/§29 的老教训再加一条——
+  这次是**上游把整个文档站并进另一家的文档站**，两个厂商的枚举面**同时**失效，
+  而且一个厂商的坏枚举会把另一个厂商的内容**吸进自己的书**。
+- **线上验收先比字节数**：CI 产物大小 vs 下载大小不等 = CDN 还在发旧对象（§43.3 坑二）。
+  本轮首次下载拿到的 claude/gemini 字节数与**上一版**逐字节相同（68,094,324 / 34,514,841），
+  换个随机查询串重取才拿到新版（68,328,242 / 34,522,067）→ 章节数才与语料一致。
+
+---
