@@ -1229,3 +1229,48 @@ $ git config --get-all remote.origin.fetch
   换个随机查询串重取才拿到新版（68,328,242 / 34,522,067）→ 章节数才与语料一致。
 
 ---
+
+## 45. 噪声还原器认不出的构建指纹：每天白重打 3 本书（2026-12-03）
+
+**症状**：2026-12-03 那一轮只有 claude（539→541）和 gemini（579→581）真变了，
+但 `restore_corpus_noise.py` 跑完还有 5 个 corpus 文件带着差异：
+`codex/corpus/{blog.html,docs.html,llms.txt}`、`kimi/corpus/llms.txt`、`minimax/corpus/llms.txt`。
+由于 `vendor_pack_key` 哈希 `corpus/` 下**每一个文件**（§30），这 3 本书会被**白重打**。
+
+**根因**：还原器的保守设计是对的（归一化后逐字节相同才还原），但它的噪声模式表有盲区，
+三种上游指纹一个都没盖到：
+
+| 文件 | 漏掉的指纹 | 证据（2026-12-03 实测 diff） |
+|---|---|---|
+| `codex/corpus/{docs,blog}.html` | Astro 资产 hash **9 位** + React `prefix="r134"` + Vercel `dpl=` | `PageLayout.nK_Fvd_S.css` → `PageLayout.BIDt6ong.css`（旧 hash 9 位，新 hash 8 位 → 两边都匹配不上 8 位的模式）；`prefix="r134"` → `prefix="r132"` |
+| `codex/corpus/llms.txt` | 上游**改写了一条路由描述** | `- [Daybreak notifications](...): Send Daybreak scan events to a workspace webhook.` → `+ ...: Connect a webhook to Daybreak, choose scan events, ...`。条目数 218→218，路由集未变 |
+| `kimi/corpus/llms.txt` | `kimi-release-version` 的 7 位 hex + `kimi-release-date` + 13 位资源 hash | `content="e4bf094"` → `content="7208d74"`；`statics.moonshot.cn/kimi-web/assets/c4be4d7aca4b6-C4XCztEp.js` |
+| `minimax/corpus/llms.txt` | Next.js 资产 hash | `_next/image?url=...` 段整体换 hash |
+
+**为什么 codex 的 `docs.html`/`blog.html` 漏得最冤**：`NOISE_PATTERNS` 里 `docs.html`/`blog.html`
+用的是 `(?<=[\./])[A-Za-z0-9_\-]{8}(?=\.(?:js|css))`——**恰好 8 位**；
+而 `llms.txt` 那条已经写成 `{8,10}`。同一个仓库里两个模式宽度不一致，
+Astro 随机生成 9 位 hash 时就卡在中间。
+
+**怎么修（未落地，留给人工择时）**：
+1. `docs.html`/`blog.html` 的 hash 宽度改成 `{8,10}`（与 `llms.txt` 对齐）；
+2. `llms.txt` 补一条锚定到标签名的版本号模式，例如
+   `(?<=kimi-release-version\" content=\")[0-9a-f]{6,10}` ——**锚定标签名**而不是泛化地匹配
+   任意 hex，泛化会把真实内容变化一起归一化掉（还原器就会误还原、丢数据）；
+3. `llms.txt` 的资源 hash 宽度从 8~10 放宽到 8~13，并允许 `-` 作前导边界
+   （`c4be4d7aca4b6-C4XCztEp.js` 里 hash 前是 `-` 不是 `.`/`/`）。
+
+**怎么防止复发**：
+- **判断「哪几本会重打」要看 `corpus/` 下的 diff，不是看 fetch 了几个厂商**（§23 同款）。
+  2026-12-03 实测：13 家全部 fetch 成功，但只有 2 家的 corpus 真变了。
+- **还原器「kept_changed」里的每一项都要人工看一眼再决定**：本轮 8 项被自动还原、
+  5 项被保留，其中 4 项是真噪声（只是模式没盖到）、1 项（codex 的描述改写）是真内容变化
+  但同样不进打包内容。判断标准是**「这个文件进不进打包内容」**，不是「这个 diff 像不像噪声」。
+- **`llms.txt`/`docs.html`/`blog.html` 每次 fetch 都会被重新下载**（`compile.py` 的
+  `fetch_text` → 写盘），**路由发现用的是内存里那份，不是磁盘上那份**。
+  所以把这些文件还原成 HEAD **不会**影响下一轮的路由枚举——还原是安全的。
+- **codex 的描述改写是个会自我复发的点**：它每天都会重新出现（本轮是「已还原」，
+  下一轮又会被抓回来），除非修还原器或把它排除在还原范围外，否则每天都会让 codex 重打一次。
+  这条要么修脚本，要么在还原器里显式承认「llms.txt 的描述字段不进打包内容」。
+
+---
