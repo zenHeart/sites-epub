@@ -70,6 +70,20 @@ REVIEWED_REMOVALS: dict[str, dict[str, str]] = {
         # reporting-and-campaign-builds, 200). The chapter is not lost, it is
         # the same post under the new slug, so the book keeps one route for it.
         "blog/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds": "upstream renamed the post and moved the blog under /resources/articles/; old URL 308s to the same article at its new slug",
+        # https://code.claude.com/docs/en/slack — "Claude Code in Slack". The page
+        # still answers 200 (probed 2026-12-03, both /docs/en/slack and
+        # /docs/en/slack.md), so this is NOT a dead link and NOT an enumeration
+        # break -- but the product itself was retired: the page body now opens
+        # with "The earlier Claude Code in Slack is retired. In a workspace that
+        # isn't connected to Claude Tag, @Claude replies that the CMI isn't set
+        # up for Claude Tag", and upstream dropped the entry from its own index.
+        # In code.claude.com/docs/llms.txt line 41 was
+        # "[Claude Code in Slack](.../slack.md)" and is now
+        # "[Claude Tag](.../claude-tag.md)". The successor is already in the book
+        # as route "claude-tag" (its .md twin 307s to claude.com/docs/claude-tag),
+        # so the topic keeps its chapter and the retired notice does not need a
+        # second one.
+        "slack": "product retired upstream and dropped from the docs index; page still 200 but is now only a migration notice pointing at Claude Tag, which is already in the book",
     },
     "gemini": {
         # https://support.google.com/gemini/answer/16802014 — "Create & manage AI
