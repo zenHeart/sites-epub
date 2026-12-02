@@ -169,14 +169,6 @@
   },
   {
     "group": "Getting started",
-    "title": "Claude Code in Slack",
-    "md_url": "https://code.claude.com/docs/en/slack.md",
-    "html_url": "https://code.claude.com/docs/en/slack",
-    "route": "slack",
-    "kind": "doc"
-  },
-  {
-    "group": "Getting started",
     "title": "Claude Tag",
     "md_url": "https://code.claude.com/docs/en/claude-tag.md",
     "html_url": "https://code.claude.com/docs/en/claude-tag",
@@ -1777,6 +1769,30 @@
   },
   {
     "group": "Blog",
+    "title": "new ways to build with claude on aws",
+    "md_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws.md",
+    "html_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+    "route": "blog/new-ways-to-build-with-claude-on-aws",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "claude managed agents for amazon bedrock",
+    "md_url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock.md",
+    "html_url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+    "route": "blog/claude-managed-agents-for-amazon-bedrock",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "run claude on premises via AWS AI factories",
+    "md_url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories.md",
+    "html_url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+    "route": "blog/run-claude-on-premises-via-AWS-AI-factories",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "claude projects beta on team and enterprise",
     "md_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise.md",
     "html_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
@@ -1821,30 +1837,6 @@
     "md_url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents.md",
     "html_url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
     "route": "blog/enterprise-guide-to-securing-coding-agents",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "introducing claude ship",
-    "md_url": "https://claude.com/resources/articles/introducing-claude-ship.md",
-    "html_url": "https://claude.com/resources/articles/introducing-claude-ship",
-    "route": "blog/introducing-claude-ship",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "linked billing on claude platform",
-    "md_url": "https://claude.com/resources/articles/linked-billing-on-claude-platform.md",
-    "html_url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
-    "route": "blog/linked-billing-on-claude-platform",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "chaos loop claude docs launch",
-    "md_url": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
-    "html_url": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
-    "route": "blog/chaos-loop-claude-docs-launch",
     "kind": "blog"
   },
   {
@@ -3441,6 +3433,14 @@
   },
   {
     "group": "Blog",
+    "title": "introducing claude ship",
+    "md_url": "https://claude.com/resources/articles/introducing-claude-ship.md",
+    "html_url": "https://claude.com/resources/articles/introducing-claude-ship",
+    "route": "blog/introducing-claude-ship",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "introducing dynamic workflows in claude code",
     "md_url": "https://claude.com/resources/articles/introducing-dynamic-workflows-in-claude-code.md",
     "html_url": "https://claude.com/resources/articles/introducing-dynamic-workflows-in-claude-code",
@@ -3501,6 +3501,14 @@
     "md_url": "https://claude.com/resources/articles/key-benefits-transitioning-agentic-coding.md",
     "html_url": "https://claude.com/resources/articles/key-benefits-transitioning-agentic-coding",
     "route": "blog/key-benefits-transitioning-agentic-coding",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "linked billing on claude platform",
+    "md_url": "https://claude.com/resources/articles/linked-billing-on-claude-platform.md",
+    "html_url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
+    "route": "blog/linked-billing-on-claude-platform",
     "kind": "blog"
   },
   {
@@ -4157,6 +4165,14 @@
     "md_url": "https://claude.dev/blog/the-work-after-you-open-a-pr",
     "html_url": "https://claude.dev/blog/the-work-after-you-open-a-pr",
     "route": "blog/the-work-after-you-open-a-pr",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "chaos loop claude docs launch",
+    "md_url": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
+    "html_url": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
+    "route": "blog/chaos-loop-claude-docs-launch",
     "kind": "blog"
   },
   {

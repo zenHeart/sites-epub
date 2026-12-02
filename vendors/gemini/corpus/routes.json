@@ -3745,6 +3745,22 @@
   },
   {
     "group": "Blog",
+    "title": "gemini 4 builders projects",
+    "md_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+    "html_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+    "route": "blog/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "gemini 4 live gemini 4 live translate",
+    "md_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "html_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "route": "blog/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "gemini",
     "md_url": "https://blog.google/products-and-platforms/products/gemini/",
     "html_url": "https://blog.google/products-and-platforms/products/gemini/",
