@@ -1769,6 +1769,14 @@
   },
   {
     "group": "Blog",
+    "title": "understanding the business value of claude code",
+    "md_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code.md",
+    "html_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+    "route": "blog/understanding-the-business-value-of-claude-code",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "new ways to build with claude on aws",
     "md_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws.md",
     "html_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
@@ -1829,14 +1837,6 @@
     "md_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data.md",
     "html_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
     "route": "blog/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "enterprise guide to securing coding agents",
-    "md_url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents.md",
-    "html_url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
-    "route": "blog/enterprise-guide-to-securing-coding-agents",
     "kind": "blog"
   },
   {
@@ -2917,6 +2917,14 @@
     "md_url": "https://claude.com/resources/articles/eight-trends-defining-how-software-gets-built-in-2026.md",
     "html_url": "https://claude.com/resources/articles/eight-trends-defining-how-software-gets-built-in-2026",
     "route": "blog/eight-trends-defining-how-software-gets-built-in-2026",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "enterprise guide to securing coding agents",
+    "md_url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents.md",
+    "html_url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
+    "route": "blog/enterprise-guide-to-securing-coding-agents",
     "kind": "blog"
   },
   {

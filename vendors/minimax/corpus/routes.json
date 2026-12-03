@@ -329,6 +329,14 @@
   },
   {
     "group": "Blog",
+    "title": "m4",
+    "md_url": "https://www.minimax.io/blog/m4",
+    "html_url": "https://www.minimax.io/blog/m4",
+    "route": "blog/m4",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "minimax m31f",
     "md_url": "https://www.minimax.io/blog/minimax-m31f",
     "html_url": "https://www.minimax.io/blog/minimax-m31f",
