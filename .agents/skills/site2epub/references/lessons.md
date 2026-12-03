@@ -1274,3 +1274,51 @@ Astro 随机生成 9 位 hash 时就卡在中间。
   这条要么修脚本，要么在还原器里显式承认「llms.txt 的描述字段不进打包内容」。
 
 ---
+
+## 46. 判断「哪个文件进不进打包内容」要先看 `pack_vendor` 读了什么（2026-12-04）
+
+**背景**：§45 的还原器盲区仍未修，所以 `kept_changed` 里的每一项仍要人工裁决。
+但「这个文件进不进打包内容」这条判据本身需要先落到代码上，否则每次裁决都靠回忆。
+
+**实测（2026-12-04）**：`sites_epub/compile.py` 的 `pack_vendor()` 只读这四样：
+
+| 读 | 不读 |
+|---|---|
+| `corpus/routes.json` | `corpus/llms.txt` |
+| `corpus/pages/<route>.md` | `corpus/docs.html` |
+| `corpus/image-map.json` + `corpus/images/` | `corpus/blog.html` |
+| `vendors/<id>/icon.png` / `covers/<id>.png` | |
+
+所以 `llms.txt` / `docs.html` / `blog.html` **改了也不会改变书的内容**，
+但 `vendor_pack_key` 哈希 `corpus/` 下每一个文件（§23）→ 它们一改就**白白重打**。
+
+**本轮的裁决与结果**：`restore_corpus_noise.py` 报 9 项 `kept_changed`。
+逐项取证（可见文本 + 文档路由 href 多重集）后：
+
+| 文件 | 归属厂商 | 书是否变 | 处置 |
+|---|---|---|---|
+| `codex/corpus/{docs,blog}.html` | codex | 否（243→243） | 还原 HEAD |
+| `codex/corpus/llms.txt` | codex | 否 | 还原 HEAD（只改了 Daybreak 描述） |
+| `kimi/corpus/llms.txt` | kimi | 否（116→116） | 还原 HEAD（release hash + 新脚本块） |
+| `claude/corpus/llms.txt` | claude | **是**（541→542） | 保留 |
+| `gemini/corpus/{llms.txt,image-map.json}` | gemini | **是**（581→582） | 保留 |
+| `minimax/corpus/{llms.txt,image-map.json}` | minimax | **是**（59→60） | 保留 |
+
+CI 实测印证了这个判据：**只有 claude / gemini / minimax 三本 `action: "packed"`，
+其余 10 本全部 `action: "skipped"`**（复用上次的 EPUB）——没有一本白重打。
+
+**判据（可以直接用）**：
+- 厂商的**书**变了（routes/pages/images 变了）→ 快照文件（llms.txt/docs.html/blog.html）
+  跟着留或还原都无所谓，反正要重打；
+- 厂商的**书**没变 → 快照文件一律还原 HEAD，否则白重打一轮。
+  还原是安全的：`llms.txt`/`docs.html`/`blog.html` 每轮 fetch 都会重新下载，
+  **路由枚举用的是内存里那份**，不是磁盘上那份（§45 同款）。
+
+**怎么发现**：`grep -n "corpus" sites_epub/compile.py` 看 `pack_vendor()` 读了哪些文件，
+别凭「这文件是不是语料」猜。
+
+**怎么防止复发**：还原器的盲区修好后（§45 的 3 条），本节的人工裁决可以省掉；
+在那之前，每天要人工看的只有「kept_changed 里、归属厂商书没变」的那些。
+
+
+---
