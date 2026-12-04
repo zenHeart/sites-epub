@@ -17,10 +17,10 @@
   },
   {
     "group": "Products",
-    "title": "kimi office",
-    "md_url": "https://www.kimi.com/products/kimi-office",
-    "html_url": "https://www.kimi.com/products/kimi-office",
-    "route": "products/kimi-office",
+    "title": "kimi for office",
+    "md_url": "https://www.kimi.com/products/kimi-for-office",
+    "html_url": "https://www.kimi.com/products/kimi-for-office",
+    "route": "products/kimi-for-office",
     "kind": "doc"
   },
   {

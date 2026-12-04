@@ -369,6 +369,14 @@
   },
   {
     "group": "Blog",
+    "title": "forge v2",
+    "md_url": "https://www.minimax.io/blog/forge-v2",
+    "html_url": "https://www.minimax.io/blog/forge-v2",
+    "route": "blog/forge-v2",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "minimax h3 family",
     "md_url": "https://www.minimax.io/blog/minimax-h3-family",
     "html_url": "https://www.minimax.io/blog/minimax-h3-family",

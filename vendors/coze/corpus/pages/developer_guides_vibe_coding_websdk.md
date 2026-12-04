@@ -124,7 +124,7 @@
     </span><span class="hljs-tag">&lt;/<span class="hljs-name">style</span>&gt;</span>
   <span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
   <span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
-    <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">"https://lf-cdn.coze.cn/obj/unpkg/latest/coze/web-sdk/dist/js-umd/index.min.js"</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">"https://lf-lite-trae.toscdn.com/obj/unpkg/latest/coze/web-sdk/dist/js-umd/index.min.js"</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
     <span class="hljs-tag">&lt;<span class="hljs-name">script</span>&gt;</span><span class="language-javascript">
       <span class="hljs-comment">// 初始化 Web SDK。</span>
       cozeWebSDK.<span class="hljs-title function_">init</span>({
@@ -150,7 +150,7 @@
     &lt;/style&gt;
   &lt;/head&gt;
   &lt;body&gt;
-    &lt;script src=&quot;https://lf-cdn.coze.cn/obj/unpkg/latest/coze/web-sdk/dist/js-umd/index.min.js&quot;&gt;&lt;/script&gt;
+    &lt;script src=&quot;https://lf-lite-trae.toscdn.com/obj/unpkg/latest/coze/web-sdk/dist/js-umd/index.min.js&quot;&gt;&lt;/script&gt;
     &lt;script&gt;
       // 初始化 Web SDK。
       cozeWebSDK.init({
@@ -265,9 +265,9 @@
 <li>
 <p><strong>方式二：引用 CDN</strong></p>
 <div style="position: relative">
-<pre><code class="hljs language-HTML"><span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">"https://lf-cdn.coze.cn/obj/unpkg/latest/coze/web-sdk/dist/js-umd/index.min.js"</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+<pre><code class="hljs language-HTML"><span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">"https://lf-lite-trae.toscdn.com/obj/unpkg/latest/coze/web-sdk/dist/js-umd/index.min.js"</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
 </code></pre>
-<button class="markdown-it-code-copy topic-code-block__copy markdown-it-code-copy--custom" data-clipboard-text='&lt;script src="https://lf-cdn.coze.cn/obj/unpkg/latest/coze/web-sdk/dist/js-umd/index.min.js"&gt;&lt;/script&gt;' style="position: absolute; top: 7.5px; right: 6px; cursor: pointer; outline: none;" title="Copy">
+<button class="markdown-it-code-copy topic-code-block__copy markdown-it-code-copy--custom" data-clipboard-text='&lt;script src="https://lf-lite-trae.toscdn.com/obj/unpkg/latest/coze/web-sdk/dist/js-umd/index.min.js"&gt;&lt;/script&gt;' style="position: absolute; top: 7.5px; right: 6px; cursor: pointer; outline: none;" title="Copy">
 <span class="topic-code-block__copy-icon" style="font-size: 21px; opacity: 0.4;"><svg aria-hidden="true" focusable="false" viewbox="0 0 16 16"><path d="M5.5 2A1.5 1.5 0 0 0 4 3.5v7A1.5 1.5 0 0 0 5.5 12h5A1.5 1.5 0 0 0 12 10.5v-7A1.5 1.5 0 0 0 10.5 2zM5 3.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 .5.5v7a.5.5 0 0 1-.5.5h-5a.5.5 0 0 1-.5-.5z"></path><path d="M2.5 5A1.5 1.5 0 0 0 1 6.5v6A1.5 1.5 0 0 0 2.5 14h5a1.5 1.5 0 0 0 1.5-1.5V12h-1v.5a.5.5 0 0 1-.5.5h-5a.5.5 0 0 1-.5-.5v-6a.5.5 0 0 1 .5-.5H3V5z"></path></svg></span>
 </button>
 </div>
