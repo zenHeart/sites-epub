@@ -1322,3 +1322,82 @@ CI 实测印证了这个判据：**只有 claude / gemini / minimax 三本 `acti
 
 
 ---
+
+## 47. `fetched=N` 不等于「有 N 页内容变了」：整页差异可能全在 script/style 里（coze，2026-12-06）
+
+**症状**：`fetch --id coze` 报 `fetched=5, skipped=963`，`git status` 里确实有 5 个
+`corpus/pages/*.md` 显示为已修改——看起来像 5 篇文档真的更新了。跑完
+`sanitize_corpus_html.py coze`（输出 `pages rewritten: 5`）之后，那 5 个文件
+**全部不再显示为已修改**，`git status` 里 coze 只剩 `fingerprints.json` 一处差异，
+而重算指纹后连它也回到 HEAD。**整轮 coze 零变化。**
+
+**根因**：`sanitize_corpus_html.py` 会剥掉 `<script>` / `<style>` / `<template>` 块
+（只对以 `<!` 开头的整页 HTML 生效）。上游这 5 页的差异**全部落在这些块里**
+（CDN/构建指纹、内联脚本），正文一个字没动。剥掉之后页面与 HEAD **逐字节相同**，
+于是 `fetch` 的「指纹不匹配 → 重抓」信号在维护脚本之后被完全抵消。
+
+**怎么发现（可复用的判据）**：`fetched=N` 只说明「抓下来的字节与缓存不同」，
+**不等于「正文变了」**。判据是把这三件事一起看：
+
+1. `sanitize(HEAD) == HEAD`（sanitize 在基线上是幂等的）；
+2. 维护脚本跑完后该页与 HEAD **逐字节相同**；
+3. `recompute_fingerprints` 后 `fingerprints.json` 也回到 HEAD。
+
+三者同时成立 ⇒ 差异只在 script/style/template 里，**没有内容丢失**。
+
+**怎么证明「没有丢内容」而不是「把更新抹掉了」**：sanitize 只做删除
+（script/style/template）+ 密钥替换，**不删正文**。若 `sanitize(F) == HEAD` 且
+`sanitize(HEAD) == HEAD`，则 F 与 H 只在被删除的区块内有别——因为 sanitize 是确定性
+的删除映射，两边归一化后相同就意味着差异全在被删区域。实测 coze 那 5 页
+（136KB / 88KB / 104KB / 65KB / 71KB）全部满足。
+
+**怎么防止复发**：
+- 看到 `fetched=N` 先别当成「N 篇更新」，**先跑 sanitize + shrink + 重算指纹**，
+  再看 `git status` 还剩什么；剩不下就是纯噪声。
+- `git diff` 里若整页差异集中在一行超长 HTML 上，先按「前 N 字节 / 后 N 字节」
+  找首个不同偏移，再取那一小段看是不是构建指纹——不要整页 diff 肉眼看。
+
+---
+
+## 48. xAI/Cursor 文档合并的第 5 天：grok 的坏枚举比 §44 记录的更狠（2026-12-06）
+
+**症状**：`fetch --id grok` 报 `fetched=351, skipped=75, entries=426`。§44（2026-12-02）
+记录的形态是「grok 吸入 337 页 Cursor 文档、自己的组还在」。**今天的形态更糟**：
+
+| 组 | HEAD | 今天 |
+|---|---|---|
+| Grok Product | 7 | **391**（7 + 384 页 Cursor 文档） |
+| News | 87 | **32** |
+| xAI News | 4 | **3** |
+| Bot Guides / Build / Cookbook / Developers / Grok / Grok Bot / Grok Bot Guides / Grok Voice / Overview / X Subscription / xAI Changelog | 28/24/29/105/15/32/24/4/1/27/2 | **全部 0（整组消失）** |
+
+净变化：**−314 / +351**。也就是说 grok 这轮抓取**不是「多收了 Cursor」，
+而是「把自己的书整个换成了 Cursor 的书」**——Bot Guides、Cookbook、Developers、
+Grok Bot 这些组连同 314 条 grok 自己的路由全部消失。
+
+cursor 侧同病：538 → 149，全部 `Cursor: *` 文档组消失。
+
+**根因（与 §44 同源，但性质更重）**：`cursor.com/docs/*` 现在 308 到
+`docs.grok.com/build/agents-window/*`，`cursor.com/docs` 本身 308 到
+`docs.grok.com/build`——**导航页搬到了 grok 的域下**。于是 grok 的枚举面把它当成
+自己的子树收走，而 grok 自己的 llms.txt 分组又整体失效。**坏的只是枚举，
+内容还在**（实测 `cursor.com/docs/get-started/quickstart` → 308 →
+`docs.grok.com/build/agents-window/get-started/quickstart` → 200，标题
+"Quickstart | SpaceXSI Docs"）。
+
+**怎么修（本轮处置）**：grok 与 cursor 语料**双双回滚到 HEAD**，
+`catalog.json` 同步回滚（cursor `chapters` 149→538、grok 426→389，
+`updated_at` 也回到 11-29），让两本线上书保持完整；坏抓取产生的 141 个未跟踪
+文件（128 张图 + `build/agents-window/` 页面树）走可恢复删除。
+**回滚 grok 不是保守——今天它是在保住 grok 这本书的真实内容**：
+照抓取结果提交，grok.epub 会变成一本「Cursor 文档 + 3 篇 Grok 内容」的书。
+
+**怎么防止复发**：
+- 判断「回滚还是提交」时，先看**差集的两侧各是什么**：一侧是「多收了别家的内容」
+  （保守起见回滚即可），另一侧是「**丢掉了自己的内容**」（回滚是必需的，不是可选项）。
+- `catalog.json` 必须与语料**一起**回滚（§44 已记），本轮再次验证：语料回滚了而
+  `catalog.chapters` 留着 149/426，站点目录就会显示错的章节数。
+- 12-02 / 12-03 / 12-04 / 12-05 / 12-06 **连续 5 天**同一处破损，每天都要人工回滚。
+  两本书的归属（保持两本 vs 合并成一本 SpaceXSI 书）需要人定，
+  两条路都只需改 `gap_fill.py`（不在 `PACKER_FILES` 里）→ 只重打 cursor/grok 两本。
+  **建议尽快择时落地**，否则每轮增量都要做这次人工回滚。
