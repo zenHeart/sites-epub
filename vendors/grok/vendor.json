@@ -1,15 +1,15 @@
 {
   "id": "grok",
   "name": "Grok",
-  "docs_url": "https://docs.x.ai/overview",
-  "blog_url": "https://x.ai/news",
+  "docs_url": "https://docs.grok.com/overview",
+  "blog_url": "https://grok.com/news",
   "icon": "vendors/grok/icon.png",
   "author": "",
   "adapter": "xai",
-  "updated_at": "",
+  "updated_at": "2026-12-06T22:54:04Z",
   "packed_at": "",
   "summary": "",
   "category": "docs",
-  "chapters": 242,
+  "chapters": 418,
   "cover": ""
 }

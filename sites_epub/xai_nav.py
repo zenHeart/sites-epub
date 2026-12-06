@@ -1,234 +1,327 @@
-"""Parse docs.x.ai/llms.txt (`===/path===` Mintlify format) and x.ai/news blog.
+"""Grok / xAI: the shared documentation host plus the product sites.
 
-docs.x.ai/llms.txt uses a custom section-per-page format instead of Mintlify's
-typical `[title](url)` index. We split on `===/route===` markers, take the
-first `# Title` after each marker as the page title, and group routes by URL
-prefix.
+xAI reorganised its web properties in December 2026 (lessons §44 / §48):
 
-x.ai/news uses `/news/<slug>` paths and Next.js server-rendered HTML.
+==========================================  ==========================================
+old                                        now
+==========================================  ==========================================
+``docs.x.ai/**``                           ``docs.grok.com/**`` (301)
+``cursor.com/docs/**``                    ``docs.grok.com/build/agents-window/**``
+``x.ai/news/<slug>``                      ``grok.com/news/<slug>`` or ``spacexsi.com/news/<slug>``
+``x.ai/guides/bot/<slug>``                ``grok.com/guides/bot/<slug>``
+``x.ai/product/...``                       ``grok.com/product/...``
+``x.ai/help/...``                          ``spacexsi.com/help/...``
+==========================================  ==========================================
+
+Two books now share the documentation host: ``build/agents-window/**`` is
+Cursor's and the cursor book collects it; everything else is xAI's own. The
+split is decided by **URL prefix**, never by the llms.txt section title —
+upstream renames those sections often enough that a title-based rule silently
+mis-files whole sub-trees (lessons §43.1). The section title is only used to
+name the TOC group.
+
+**范围铁律 (product book, not API book).** The open-platform trees are cut out
+of the book: ``developers/**`` (API quickstart, REST reference, model API),
+``cookbook/**`` (API recipes) and ``console/**`` (billing console). They used
+to reach the book through the primary llms index, which has no policy layer of
+its own — the policy lives in ``gap_fill.DENY`` and only ever guarded the
+second-source pass. Whatever is cut out is reported in the daily report.
 """
 
 from __future__ import annotations
 
 import re
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urlparse
 
 from bs4 import BeautifulSoup
 
+from .http import fetch_text
 from .models import IndexEntry
 
-SECTION_RE = re.compile(r"^===(/[^=]*)===\s*$")
-H1_RE = re.compile(r"^#\s+(.+)$")
+# ---------------------------------------------------------------- surfaces
 
-GROUP_BY_PREFIX = {
+#: The documentation index. Titles live here, so it is the primary surface.
+DOCS_LLMS = "https://docs.grok.com/llms.txt"
+
+#: The documentation sitemap — the second surface. It lists pages the llms
+#: index omits (lessons §17/§20: one surface is never enough).
+DOCS_SITEMAP = "https://docs.grok.com/sitemap.xml"
+
+#: The product site sitemap.
+GROK_SITEMAP = "https://grok.com/sitemap.xml"
+
+#: The corporate/news host. It carries the older half of the news archive.
+SPACEXSI_SITEMAP = "https://spacexsi.com/sitemap.xml"
+
+#: Listing pages that carry articles the sitemaps omit. grok.com's own
+#: sitemap lists 34 of the 39 bot guides — the other five (design, legal,
+#: product, recruiting, support) are only linked from the hub page.
+GROK_GUIDES_HUB = "https://grok.com/guides/bot"
+SPACEXSI_NEWS = "https://spacexsi.com/news"
+
+#: Cursor's subtree on the shared documentation host (the cursor book owns it).
+CURSOR_PREFIX = "build/agents-window/"
+
+# ------------------------------------------------------------------- policy
+
+#: docs.grok.com top-level page -> TOC group.
+DOC_EXACT_GROUPS = {
+    "overview": "Overview",
     "build": "Build",
-    "developers": "Developers",
-    "grok-bot": "Grok Bot",
     "grok": "Grok",
-    "console": "Console",
-    "integrations": "Integrations",
+    "grok-bot": "Grok Bot",
+    "x-subscription": "X Subscription",
 }
 
-
-def _title_from_slug(slug: str) -> str:
-    return slug.replace("-", " ").strip().title() or slug
-
-
-def _group_from_route(route: str) -> str:
-    parts = route.strip("/").split("/")
-    if not parts or parts == [""]:
-        return "Overview"
-    return GROUP_BY_PREFIX.get(parts[0], parts[0].replace("-", " ").title())
-
-
-def _route_url(origin: str, route: str) -> tuple[str, str]:
-    """Return (html_url, md_url) for a /route relative to docs origin."""
-    clean = route.strip("/")
-    if clean:
-        html_url = f"{origin}/{clean}"
-    else:
-        html_url = origin + "/"
-    return html_url, html_url + ".md"
-
-
-LINK_RE = re.compile(
-    r"^\s*-\s+\[([^\]]+)\]\((https?://docs\.x\.ai/([^)\s]+)|/([^)\s]+))\)",
+#: docs.grok.com subtree prefix -> TOC group. Longest match wins.
+DOC_GROUPS: tuple[tuple[str, str], ...] = (
+    ("grok-bot/", "Grok Bot"),
+    ("grok/", "Grok"),
+    ("x-subscription/", "X Subscription"),
+    ("build/", "Build"),
 )
 
+#: Open-platform and account trees — out of the book (范围铁律).
+DOC_DENY_EXACT = frozenset({
+    "developers",
+    "cookbook",
+    "console",
+    "api",
+    "integrations",
+    "openapi",
+})
+DOC_DENY_PREFIX = (
+    "developers/",
+    "cookbook/",
+    "console/",
+    "api/",
+    ".well-known/",
+)
 
-def parse_xai_llms(text: str, docs_url: str) -> list[IndexEntry]:
-    """Parse docs.x.ai/llms.txt into IndexEntry list.
+#: News announcements that are not product documentation.
+NEWS_DENY = frozenset({
+    "api",            # API 公测公告（调 API）
+    "government",     # xAI for Government 销售公告
+})
 
-    Supports both:
-    1. Legacy Mintlify `===/path===` section slices.
-    2. Standard markdown link index (`- [Title](url.md)`).
+LLMS_LINK = re.compile(r"^\s*-\s+\[([^\]]+)\]\(([^)]+)\)")
+LOC_RE = re.compile(r"<loc>([^<]+)</loc>")
+
+
+def _path_of(url: str) -> str | None:
+    """Path of ``url`` without the ``.md`` twin suffix."""
+    parsed = urlparse(url)
+    if parsed.scheme not in ("http", "https"):
+        return None
+    path = parsed.path.lstrip("/")
+    if path.endswith(".md"):
+        path = path[:-3]
+    return path or None
+
+
+def _doc_group(path: str) -> str | None:
+    """TOC group for a docs.grok.com path, or None when it is not ours.
+
+    Cursor's subtree returns None so the grok book never absorbs it, and the
+    open-platform trees return None because they are not product documentation.
     """
-    parsed = urlparse(docs_url)
-    origin = f"{parsed.scheme}://{parsed.netloc}"
+    if path.startswith(CURSOR_PREFIX):
+        return None
+    if path in DOC_DENY_EXACT or path.startswith(DOC_DENY_PREFIX):
+        return None
+    if path.endswith((".json", ".xml", ".txt", ".yaml", ".yml")):
+        return None
+    if path in DOC_EXACT_GROUPS:
+        return DOC_EXACT_GROUPS[path]
+    for prefix, group in DOC_GROUPS:
+        if path.startswith(prefix):
+            return group
+    return None
 
+
+def _site_route(path: str) -> tuple[str, str, str] | None:
+    """(group, route, kind) for a grok.com / spacexsi.com path.
+
+    The route names are the ones the book used before the move, so unchanged
+    pages keep their fingerprint entry and are not downloaded again.
+    """
+    if path.startswith("/news/"):
+        slug = path[len("/news/"):].strip("/")
+        if not slug or "/" in slug or slug in NEWS_DENY:
+            return None
+        return ("News", f"news/{slug}", "blog")
+    if path == "/guides/bot":
+        return ("Bot Guides", "bot/guides", "doc")
+    if path.startswith("/guides/bot/"):
+        slug = path[len("/guides/bot/"):].strip("/")
+        if not slug:
+            return None
+        return ("Bot Guides", f"bot-guides/{slug}", "doc")
+    if path.startswith("/product/"):
+        tail = path[len("/product/"):].strip("/")
+        if not tail:
+            return None
+        if tail == "api" or tail.startswith("api/"):
+            # grok.com/product/api/* is the open-platform API product page
+            # ("调这个厂商的 API"), which is out of the book per the scope rule.
+            return None
+        return ("Grok Product", f"product/{tail}", "doc")
+    if path.startswith("/help/"):
+        tail = path[len("/help/"):].strip("/")
+        if not tail:
+            return None
+        return ("Grok Help Center", f"help/{tail}", "doc")
+    return None
+
+
+def _title_from_path(path: str) -> str:
+    slug = path.rstrip("/").rsplit("/", 1)[-1]
+    return slug.replace("-", " ").replace("_", " ").strip() or slug
+
+
+# ------------------------------------------------------------------ parsing
+
+
+def parse_grok_docs_llms(text: str) -> list[IndexEntry]:
+    """xAI's own documentation pages, from the llms index."""
     out: list[IndexEntry] = []
     seen: set[str] = set()
-
-    if SECTION_RE.search(text):
-        route = ""
-        title = ""
-
-        def flush() -> None:
-            nonlocal route, title
-            if not route or route in seen:
-                route, title = "", ""
-                return
-            seen.add(route)
-            html_url, md_url = _route_url(origin, route)
-            slug = route.strip("/").rsplit("/", 1)[-1] or "index"
-            out.append(
-                IndexEntry(
-                    group=_group_from_route(route),
-                    title=title or _title_from_slug(slug),
-                    md_url=md_url,
-                    html_url=html_url,
-                    route=route.strip("/") or "index",
-                    kind="doc",
-                )
-            )
-            route, title = "", ""
-
-        for line in text.splitlines():
-            sm = SECTION_RE.match(line)
-            if sm:
-                flush()
-                route = sm.group(1)
-                continue
-            if not route or title:
-                continue
-            hm = H1_RE.match(line)
-            if hm:
-                title = hm.group(1).strip()
-        return out
-
-    current_heading = ""
     for line in text.splitlines():
-        if line.startswith("## "):
-            current_heading = line[3:].strip()
+        match = LLMS_LINK.match(line)
+        if not match:
             continue
-        if current_heading in ("Machine-readable resources", "Optional"):
+        title = match.group(1).strip()
+        url = match.group(2).strip()
+        path = _path_of(url)
+        if not path:
             continue
-        m = LINK_RE.match(line)
-        if not m:
+        group = _doc_group(path)
+        if not group or path in seen:
             continue
-        link_title = m.group(1).strip()
-        path = m.group(3) or m.group(4)
-        clean_path = path.split("#", 1)[0].split("?", 1)[0].rstrip("/")
-        if clean_path.endswith(".md"):
-            clean_path = clean_path[:-3]
-        if clean_path.endswith((".json", ".xml", ".txt", ".yaml", ".yml")):
-            continue
-        # gRPC API reference pages are JS-rendered SPAs: the .md twin is a bare
-        # heading, so they can only pack as empty stubs (walk gate fails).
-        if "grpc-api-reference" in clean_path:
-            continue
-        route = clean_path.strip("/")
-        if not route or route in seen:
-            continue
-        seen.add(route)
-        html_url, md_url = _route_url(origin, route)
-        slug = route.strip("/").rsplit("/", 1)[-1] or "index"
+        seen.add(path)
+        html_url = url[:-3] if url.endswith(".md") else url
         out.append(
             IndexEntry(
-                group=_group_from_route(route),
-                title=link_title or _title_from_slug(slug),
-                md_url=md_url,
+                group=group,
+                title=title or _title_from_path(path),
+                md_url=url if url.endswith(".md") else url + ".md",
                 html_url=html_url,
-                route=route,
+                route=path,
                 kind="doc",
             )
         )
     return out
 
 
-NEWS_SLUG = re.compile(r"^/news/([A-Za-z0-9][A-Za-z0-9\-_]*)/?$")
-NEWS_SKIP_SLUGS = {
-    "", "category", "tag", "author", "page", "topic", "api",
-    "grok", "imagine", "voice", "automations", "workflows", "government",
-}
-
-
-def parse_xai_blog(html: str, blog_url: str) -> list[IndexEntry]:
-    """Extract `/news/<slug>` article URLs from the news listing HTML."""
-    parsed = urlparse(blog_url)
-    origin = f"{parsed.scheme}://{parsed.netloc}"
-    soup = BeautifulSoup(html, "lxml")
-    seen: set[str] = set()
+def parse_grok_docs_sitemap(text: str) -> list[IndexEntry]:
+    """xAI's own documentation pages, from the sitemap (second surface)."""
     out: list[IndexEntry] = []
-    for a in soup.find_all("a", href=True):
-        href = a["href"]
-        absolute = urljoin(blog_url, href)
-        p = urlparse(absolute)
-        if p.netloc and p.netloc != parsed.netloc:
+    seen: set[str] = set()
+    for loc in LOC_RE.findall(text):
+        path = _path_of(loc)
+        if not path:
             continue
-        match = NEWS_SLUG.match(p.path or "")
-        if not match:
+        group = _doc_group(path)
+        if not group or path in seen:
             continue
-        slug = match.group(1)
-        if slug in NEWS_SKIP_SLUGS:
-            continue
-        route = f"news/{slug}"
-        if route in seen:
-            continue
-        seen.add(route)
-        link_text = " ".join(a.get_text(" ", strip=True).split())
-        title = link_text or _title_from_slug(slug)
-        html_url = f"{origin}/news/{slug}"
+        seen.add(path)
         out.append(
             IndexEntry(
-                group="News",
-                title=title,
-                md_url=html_url + ".md",
-                html_url=html_url,
-                route=route,
-                kind="blog",
-            )
-        )
-    return out
-
-
-BOT_GUIDE_SLUG = re.compile(r"^/bot/guides/([A-Za-z0-9][A-Za-z0-9\-_]*)/?$")
-
-
-def parse_xai_bot_guides(html: str, base_url: str) -> list[IndexEntry]:
-    """Extract `/bot/guides/<slug>` from the guides listing page."""
-    parsed = urlparse(base_url)
-    origin = f"{parsed.scheme}://{parsed.netloc}"
-    soup = BeautifulSoup(html, "lxml")
-    seen: set[str] = set()
-    out: list[IndexEntry] = []
-    for a in soup.find_all("a", href=True):
-        href = a["href"]
-        absolute = urljoin(base_url, href)
-        p = urlparse(absolute)
-        if p.netloc and p.netloc != parsed.netloc:
-            continue
-        match = BOT_GUIDE_SLUG.match(p.path or "")
-        if not match:
-            continue
-        slug = match.group(1)
-        if slug in {"", "category", "tag"}:
-            continue
-        route = f"bot-guides/{slug}"
-        if route in seen:
-            continue
-        seen.add(route)
-        link_text = " ".join(a.get_text(" ", strip=True).split())
-        title = link_text or _title_from_slug(slug)
-        html_url = f"{origin}/bot/guides/{slug}"
-        out.append(
-            IndexEntry(
-                group="Bot Guides",
-                title=title,
-                md_url=html_url + ".md",
-                html_url=html_url,
-                route=route,
+                group=group,
+                title=_title_from_path(path),
+                md_url=f"https://docs.grok.com/{path}.md",
+                html_url=f"https://docs.grok.com/{path}",
+                route=path,
                 kind="doc",
             )
         )
     return out
+
+
+def parse_grok_site(text: str, origin: str) -> list[IndexEntry]:
+    """Product-site pages from a sitemap body or a listing page.
+
+    ``origin`` is the host the URLs must belong to, so the news archive can be
+    read from both grok.com and spacexsi.com without mixing the two.
+    """
+    out: list[IndexEntry] = []
+    seen: set[str] = set()
+
+    def add(path: str) -> None:
+        mapped = _site_route(path)
+        if not mapped:
+            return
+        group, route, kind = mapped
+        if route in seen:
+            return
+        seen.add(route)
+        url = f"https://{origin}{path}"
+        out.append(
+            IndexEntry(
+                group=group,
+                title=_title_from_path(path),
+                # Neither host publishes a .md twin: the article lives in the
+                # rendered page, so the HTML page is both sources.
+                md_url=url,
+                html_url=url,
+                route=route,
+                kind=kind,
+            )
+        )
+
+    for loc in LOC_RE.findall(text):
+        parsed = urlparse(loc)
+        if parsed.netloc != origin:
+            continue
+        add(parsed.path)
+
+    # A listing page links articles the sitemap may not carry yet. A pure
+    # sitemap has no anchors, so it is skipped rather than parsed as HTML. The
+    # crawl pipeline hands over the listing *and* the sitemap in one blob, so
+    # only a document without any markup is treated as a pure sitemap.
+    if "<loc>" in text and "<html" not in text.lower():
+        return out
+    soup = BeautifulSoup(text, "lxml")
+    for anchor in soup.find_all("a", href=True):
+        absolute = urlparse(anchor["href"])
+        if absolute.netloc and absolute.netloc != origin:
+            continue
+        add(absolute.path)
+    return out
+
+
+# ----------------------------------------------------------------- assembly
+
+
+def grok_docs_entries() -> list[IndexEntry]:
+    """Every xAI documentation page that belongs in the grok book."""
+    entries = parse_grok_docs_llms(fetch_text(DOCS_LLMS))
+    known = {e.route for e in entries}
+    for entry in parse_grok_docs_sitemap(fetch_text(DOCS_SITEMAP)):
+        if entry.route in known:
+            continue
+        known.add(entry.route)
+        entries.append(entry)
+    return entries
+
+
+def grok_site_entries(blog_html: str = "") -> list[IndexEntry]:
+    """Every product-site page that belongs in the grok book.
+
+    The news archive is split across two hosts: the newer posts live on
+    grok.com, the older half on spacexsi.com. Both are read, and the route
+    (``news/<slug>``) is the same for both, so a post keeps its chapter.
+    """
+    entries = parse_grok_site(blog_html, "grok.com")
+    known = {e.route for e in entries}
+    for text, origin in (
+        (fetch_text(SPACEXSI_SITEMAP), "spacexsi.com"),
+        (fetch_text(SPACEXSI_NEWS), "spacexsi.com"),
+        (fetch_text(GROK_GUIDES_HUB), "grok.com"),
+    ):
+        for entry in parse_grok_site(text, origin):
+            if entry.route in known:
+                continue
+            known.add(entry.route)
+            entries.append(entry)
+    return entries

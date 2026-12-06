@@ -30,7 +30,12 @@ def _looks_missing(text: str) -> bool:
 
 #: Vendors whose primary adapter reads a single nav surface and therefore misses
 #: whole sub-trees; gap_fill re-enumerates them from sitemap/llms/product pages.
-GAP_FILL_VENDORS = frozenset({"codex", "cursor", "grok", "manus", "zencoder"})
+#:
+#: grok is deliberately absent: its pages live on two hosts (docs.grok.com for
+#: the documentation, grok.com / spacexsi.com for the product site) and the
+#: xai adapter reads all of them directly. The old gap_fill sources pointed at
+#: docs.x.ai, which now serves the merged index — including Cursor's tree.
+GAP_FILL_VENDORS = frozenset({"codex", "cursor", "manus", "zencoder"})
 
 
 def discover_entries(
@@ -56,11 +61,12 @@ def discover_entries(
             raise ValueError("claude adapter needs llms.txt")
         docs = parse_llms_txt(docs_llms)
     elif vendor.adapter == "xai":
-        from .xai_nav import parse_xai_llms
+        # xAI moved its docs to docs.grok.com and merged Cursor's tree into
+        # the same host (lessons §44/§48). The adapter reads the new host
+        # itself and keeps Cursor's subtree out of this book.
+        from .xai_nav import grok_docs_entries
 
-        if not docs_llms:
-            raise ValueError("xai adapter needs llms.txt")
-        docs = parse_xai_llms(docs_llms, vendor.docs_url)
+        docs = grok_docs_entries()
     elif vendor.adapter == "kimi":
         from .kimi_nav import parse_kimi_docs
 
@@ -93,6 +99,14 @@ def discover_entries(
         if not docs_html:
             raise ValueError("muse adapter needs docs HTML")
         docs = parse_muse_docs(docs_html, vendor.docs_url)
+    elif vendor.adapter == "cursor":
+        # xAI moved Cursor's docs onto docs.grok.com/build/agents-window/**
+        # (lessons §44/§48). cursor.com/docs now 308s there, so the old
+        # cursor.com llms.txt read the *merged* xAI index and Cursor's own
+        # routes disappeared from the book.
+        from .cursor_nav import cursor_entries
+
+        docs = cursor_entries()
     else:
         from .generic_nav import parse_docs_html, parse_llms_generic
 
@@ -126,15 +140,11 @@ def discover_entries(
 
             blog = parse_minimax_blog(blog_html, vendor.blog_url)
         elif vendor.adapter == "xai":
-            from .xai_nav import parse_xai_blog, parse_xai_bot_guides
+            # The product site moved from x.ai to grok.com, and the older half
+            # of the news archive to spacexsi.com (lessons §44/§48).
+            from .xai_nav import grok_site_entries
 
-            blog = parse_xai_blog(blog_html, vendor.blog_url)
-            try:
-                guides_html = fetch_text("https://x.ai/bot/guides")
-                extras = parse_xai_bot_guides(guides_html, "https://x.ai/bot/guides")
-                blog = extras + blog
-            except Exception:
-                pass
+            blog = grok_site_entries(blog_html)
         elif "claude.com/blog" in vendor.blog_url:
             from .blog_listing import (
                 ENGINEERING_BLOG_SITEMAP,
@@ -629,7 +639,7 @@ def fetch_vendor(
         _origin(vendor.docs_url) + "/llms.txt" if vendor.adapter == "generic_i18n" else "",
         "https://code.claude.com/docs/llms.txt" if vendor.adapter == "claude" else "",
         "https://learn.chatgpt.com/llms.txt" if vendor.adapter == "codex" else "",
-        "https://docs.x.ai/llms.txt" if vendor.adapter == "xai" else "",
+        "https://docs.grok.com/llms.txt" if vendor.adapter == "xai" else "",
     ):
         if not llms:
             continue

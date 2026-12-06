@@ -225,6 +225,14 @@ DENY: dict[str, tuple[tuple[str, str], ...]] = {
     ),
     "grok": (
         ("/bot/marketplace", "用户投稿的 Bot 市场目录，非官方产品文档"),
+        # xAI acquired Cursor and moved Cursor's documentation here
+        # (lessons §44/§48). The subtree belongs to the cursor book, so the
+        # grok book must not collect it — otherwise grok's "Grok Product"
+        # group absorbs 300+ Cursor pages and grok's own groups disappear.
+        # grok no longer runs through gap_fill at all (the xai adapter reads
+        # docs.grok.com / grok.com / spacexsi.com itself), so this entry is
+        # a guard in case grok is ever enumerated by gap_fill again.
+        ("/build/agents-window/", "Cursor 文档子树，已归 cursor 书（lessons §44）"),
         ("/grok/business", "xAI for Business 销售页"),
         ("/grok/government", "xAI for Government 销售页"),
         ("/grok/use-cases", "Grok 用例获客落地页"),

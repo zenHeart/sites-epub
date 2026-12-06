@@ -113,7 +113,7 @@
   },
   {
     "group": "Antigravity",
-    "title": "Antigravity Extensions",
+    "title": "Antigravity extensions",
     "md_url": "https://antigravity.google/docs/ide/extensions.md",
     "html_url": "https://antigravity.google/docs/ide/extensions",
     "route": "antigravity/ide/extensions",
@@ -197,6 +197,14 @@
     "md_url": "https://antigravity.google/docs/projects.md",
     "html_url": "https://antigravity.google/docs/projects",
     "route": "antigravity/projects",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Fork conversations",
+    "md_url": "https://antigravity.google/docs/fork.md",
+    "html_url": "https://antigravity.google/docs/fork",
+    "route": "antigravity/fork",
     "kind": "doc"
   },
   {
@@ -841,6 +849,30 @@
   },
   {
     "group": "Antigravity",
+    "title": "Quickstart",
+    "md_url": "https://antigravity.google/docs/sdk/quickstart.md",
+    "html_url": "https://antigravity.google/docs/sdk/quickstart",
+    "route": "antigravity/sdk/quickstart",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Authentication",
+    "md_url": "https://antigravity.google/docs/sdk/authentication.md",
+    "html_url": "https://antigravity.google/docs/sdk/authentication",
+    "route": "antigravity/sdk/authentication",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Models and configuration",
+    "md_url": "https://antigravity.google/docs/sdk/models.md",
+    "html_url": "https://antigravity.google/docs/sdk/models",
+    "route": "antigravity/sdk/models",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
     "title": "Local models",
     "md_url": "https://antigravity.google/docs/sdk/local-models.md",
     "html_url": "https://antigravity.google/docs/sdk/local-models",
@@ -849,10 +881,34 @@
   },
   {
     "group": "Antigravity",
-    "title": "Personas",
+    "title": "Personas and instructions",
     "md_url": "https://antigravity.google/docs/sdk/personas.md",
     "html_url": "https://antigravity.google/docs/sdk/personas",
     "route": "antigravity/sdk/personas",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Streaming and multimodal",
+    "md_url": "https://antigravity.google/docs/sdk/streaming.md",
+    "html_url": "https://antigravity.google/docs/sdk/streaming",
+    "route": "antigravity/sdk/streaming",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Structured output",
+    "md_url": "https://antigravity.google/docs/sdk/structured-output.md",
+    "html_url": "https://antigravity.google/docs/sdk/structured-output",
+    "route": "antigravity/sdk/structured-output",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Sessions and context",
+    "md_url": "https://antigravity.google/docs/sdk/sessions.md",
+    "html_url": "https://antigravity.google/docs/sdk/sessions",
+    "route": "antigravity/sdk/sessions",
     "kind": "doc"
   },
   {
@@ -873,14 +929,6 @@
   },
   {
     "group": "Antigravity",
-    "title": "Policies",
-    "md_url": "https://antigravity.google/docs/sdk/policies.md",
-    "html_url": "https://antigravity.google/docs/sdk/policies",
-    "route": "antigravity/sdk/policies",
-    "kind": "doc"
-  },
-  {
-    "group": "Antigravity",
     "title": "Subagents",
     "md_url": "https://antigravity.google/docs/sdk/subagents.md",
     "html_url": "https://antigravity.google/docs/sdk/subagents",
@@ -889,18 +937,50 @@
   },
   {
     "group": "Antigravity",
-    "title": "Structured output",
-    "md_url": "https://antigravity.google/docs/sdk/structured-output.md",
-    "html_url": "https://antigravity.google/docs/sdk/structured-output",
-    "route": "antigravity/sdk/structured-output",
+    "title": "Workflows",
+    "md_url": "https://antigravity.google/docs/sdk/workflows.md",
+    "html_url": "https://antigravity.google/docs/sdk/workflows",
+    "route": "antigravity/sdk/workflows",
     "kind": "doc"
   },
   {
     "group": "Antigravity",
-    "title": "Lifecycle and hooks",
+    "title": "Lifecycle hooks and triggers",
     "md_url": "https://antigravity.google/docs/sdk/lifecycle.md",
     "html_url": "https://antigravity.google/docs/sdk/lifecycle",
     "route": "antigravity/sdk/lifecycle",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Policies and sandboxing",
+    "md_url": "https://antigravity.google/docs/sdk/policies.md",
+    "html_url": "https://antigravity.google/docs/sdk/policies",
+    "route": "antigravity/sdk/policies",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Observability, evals, and errors",
+    "md_url": "https://antigravity.google/docs/sdk/observability.md",
+    "html_url": "https://antigravity.google/docs/sdk/observability",
+    "route": "antigravity/sdk/observability",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "API reference",
+    "md_url": "https://antigravity.google/docs/sdk/reference.md",
+    "html_url": "https://antigravity.google/docs/sdk/reference",
+    "route": "antigravity/sdk/reference",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Examples",
+    "md_url": "https://antigravity.google/docs/sdk/examples.md",
+    "html_url": "https://antigravity.google/docs/sdk/examples",
+    "route": "antigravity/sdk/examples",
     "kind": "doc"
   },
   {
@@ -1089,7 +1169,7 @@
   },
   {
     "group": "Antigravity",
-    "title": "Pay As You Go",
+    "title": "Pay as you go",
     "md_url": "https://antigravity.google/docs/pay-as-you-go.md",
     "html_url": "https://antigravity.google/docs/pay-as-you-go",
     "route": "antigravity/pay-as-you-go",

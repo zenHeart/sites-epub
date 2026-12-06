@@ -1,9 +1,9 @@
 {
   "id": "cursor",
   "name": "Cursor",
-  "docs_url": "https://cursor.com/docs",
+  "docs_url": "https://docs.grok.com/build/agents-window",
   "blog_url": "https://cursor.com/blog",
   "icon": "vendors/cursor/icon.png",
   "author": "Cursor",
-  "adapter": "generic"
+  "adapter": "cursor"
 }
