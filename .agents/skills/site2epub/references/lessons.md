@@ -1469,3 +1469,43 @@ cursor：语料 1330 张，正文引用 1157 张。
 `extract_article`，其余用 `extract_page`，再加 `collect_source_image_urls`）。
 **判断卡死用「文件写入数 + socket 状态」**，不要只看 `fetch` 有没有返回——
 它本来就不会返回。
+
+---
+
+## 50. 线上验收的两个口径坑：CDN 旧副本会伪装成「部署丢页」；`doc-page` 不能按字面量数（2026-12-08）
+
+### 50.1 「线上少一章」先怀疑 CDN，不要先怀疑打包器
+
+2026-12-08 验收时，线上 claude.epub 数出来 **542 章**，而语料 `routes.json` 是 **543**，
+唯一缺的是本轮新增的 `blog/how-anthropics-engineers-turn-ideas-into-ai-agents`。
+看起来像「打包器把新页丢了」。**实际是 CDN 发的旧副本**：
+重新下载后字节数从 68,329,783 变成 69,423,725，章节数变回 543，与 gh-pages 上的产物 size 完全相等。
+
+**判据（按顺序用，从便宜到贵）**：
+1. **比字节数**：`gh api repos/<owner>/<repo>/contents/<v>.epub?ref=gh-pages --jq '.size'`
+   与下载文件 `stat -f%z` 比。**不等就是 CDN 旧对象**（§43.3 坑二、§44 末尾都记过）。
+2. **比章节数三方**：`len(routes.json)` == 站点 `pack-hashes.json` 的 `chapters` == 线上 EPUB 实测章节数。
+   前两者相等而第三个偏小 ⇒ **是下载问题，不是打包问题**。
+3. 只有当「线上 EPUB 比 gh-pages 的新产物字节数**不等**，且站点 pack-hashes 也是旧章节数」时，
+   才是真的部署缺陷。
+
+**更省事的做法**：直接用仓库里现成的 `work/check_online_epubs.py`——
+它已经把这三层对账（下载 size / 站点 pack-hashes chapters / `check_epub.py` 门禁）串好了，
+`OK=13 FAIL=0` 就是验收通过，不要另写脚本。
+
+### 50.2 数 `doc-page` 不能 grep 字面量，class 属性有多种写法
+
+页单元在 EPUB 里是 `<div class="doc-page">` **或** `<section class="level2 page-title doc-page">`，
+**标签名和 class 组合都不唯一**。实测 claude 新包：
+`grep -o 'class="doc-page"'` 只数出 **518**，真实是 **543**（少 25）；
+按 `<div[^>]*>` 限定标签也只数出 518（那 25 个是 `<section>`）；
+写成 `id=` 与 `class=` 同时出现的正则、还要求固定顺序，同样会漏。
+
+**正确口径**：用解析器选类，而不是匹配字符串——
+`BeautifulSoup(html, "html.parser").select(".doc-page")`
+（仓库里的 `sites_epub/walk.py::_page_units` 就是这么做的，直接复用它最省事）。
+**判据**：计数结果应当同时满足「章节数 == routes 数」且「所有 `id` 唯一、无缺失」。
+若 count 与 `len(set(ids))` 不等，说明有重复 id，那才是真的打包缺陷。
+
+**顺带**：`pack-hashes.json` 里的 `sha256` 是**打包键**（输入指纹），不是 EPUB 文件哈希，
+拿它比文件 sha256 必然不等，别当失败信号（§43.3 已记，此处再确认一次）。
