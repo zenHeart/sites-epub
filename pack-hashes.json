@@ -5,29 +5,29 @@
     "chapters": 243
   },
   "claude": {
-    "sha256": "419923ed4f93a9d0fa61f46fb2f3d339413102c325329800959aa790834fcda8",
-    "packed_at": "2026-12-06T23:05:37Z",
-    "chapters": 542
+    "sha256": "2d57e8f3da39ae74447e75a240f55906f9935d0ad3168a7e4f0df7d15eb0688a",
+    "packed_at": "2026-12-07T22:18:17Z",
+    "chapters": 543
   },
   "cursor": {
-    "sha256": "70e598c145daa8401c43f2b297638c364827ee672340523ca37d2e26fcd4542e",
-    "packed_at": "2026-12-06T23:07:45Z",
-    "chapters": 505
+    "sha256": "3b90805724f56094a237798855a88479b9f9ab3ebe450056bc213404a0aa89f4",
+    "packed_at": "2026-12-07T22:19:50Z",
+    "chapters": 497
   },
   "grok": {
-    "sha256": "624507d459a53db496f566ae94c2eb59c61dc0b5557cf203616e32593ea16731",
-    "packed_at": "2026-12-06T23:08:45Z",
-    "chapters": 418
+    "sha256": "0516e478ceb0df2c4663e3559b3eab9bf75fe72917adb582ac45e8c3212bf4d3",
+    "packed_at": "2026-12-07T22:20:36Z",
+    "chapters": 419
   },
   "gemini": {
-    "sha256": "5afaa4bc9cb41e4925349405ca50512a3fecd577acd778b8251eb432b9825f31",
-    "packed_at": "2026-12-06T23:10:44Z",
-    "chapters": 592
+    "sha256": "bd8b497a84d773e46d743078fb93098ea5159d988ad42804e5ece60c5a503729",
+    "packed_at": "2026-12-07T22:22:03Z",
+    "chapters": 593
   },
   "manus": {
-    "sha256": "adad0ba199804d3f88b064e05979e6ed1feb61baf662c0968922fc9abce49451",
-    "packed_at": "2026-12-06T23:12:14Z",
-    "chapters": 208
+    "sha256": "e186ad6b2f56d9b25fcde70c6444befdd75d1ed000c7850acc4d632da722e35a",
+    "packed_at": "2026-12-07T22:23:12Z",
+    "chapters": 209
   },
   "minimax": {
     "sha256": "e6d291ee327a78c2649e4e1fc4f4cdacadb0fdb61916e417aef95ba51ec0ad12",
@@ -35,9 +35,9 @@
     "chapters": 62
   },
   "kimi": {
-    "sha256": "40c7cba16e616001d35a9a8bacf552d69f5716dd90b98e9f64e2605765ba024b",
-    "packed_at": "2026-12-06T23:17:02Z",
-    "chapters": 116
+    "sha256": "c34f6a35e6de475a3c237cb5f690d3d3ea775a3e35a8e1cb0f7454f573b79505",
+    "packed_at": "2026-12-07T22:26:32Z",
+    "chapters": 106
   },
   "zhipu": {
     "sha256": "22d9bac4f03136d9c962a7c5220631d2a4f55ace2c521ac89d0217708d930ab9",
@@ -55,8 +55,8 @@
     "chapters": 21
   },
   "coze": {
-    "sha256": "a635460a5103bc1301fce52915fa696c435c72528e7cf4f9269e934de1851516",
-    "packed_at": "2026-12-06T23:16:24Z",
+    "sha256": "b1a8b49df112419aa0fb94ea39692e75910c200e7526cb777ef6cb0cb73ceb6b",
+    "packed_at": "2026-12-07T22:26:11Z",
     "chapters": 968
   },
   "hailuo": {
