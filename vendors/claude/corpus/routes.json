@@ -1769,6 +1769,14 @@
   },
   {
     "group": "Blog",
+    "title": "how anthropics engineers turn ideas into ai agents",
+    "md_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents.md",
+    "html_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+    "route": "blog/how-anthropics-engineers-turn-ideas-into-ai-agents",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "understanding the business value of claude code",
     "md_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code.md",
     "html_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
@@ -1829,14 +1837,6 @@
     "md_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more.md",
     "html_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
     "route": "blog/skills-over-mcp-tasks-and-more",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "kpmg todd lohr on ai when your data is also your clients data",
-    "md_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data.md",
-    "html_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
-    "route": "blog/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
     "kind": "blog"
   },
   {
@@ -3509,6 +3509,14 @@
     "md_url": "https://claude.com/resources/articles/key-benefits-transitioning-agentic-coding.md",
     "html_url": "https://claude.com/resources/articles/key-benefits-transitioning-agentic-coding",
     "route": "blog/key-benefits-transitioning-agentic-coding",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "kpmg todd lohr on ai when your data is also your clients data",
+    "md_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data.md",
+    "html_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
+    "route": "blog/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
     "kind": "blog"
   },
   {

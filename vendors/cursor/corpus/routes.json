@@ -1400,7 +1400,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Teams",
     "md_url": "https://docs.grok.com/build/agents-window/account/teams/setup.md",
     "html_url": "https://docs.grok.com/build/agents-window/account/teams/setup",
@@ -1408,7 +1408,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Teams \u2014 Members, roles, and seat types",
     "md_url": "https://docs.grok.com/build/agents-window/account/teams/members.md",
     "html_url": "https://docs.grok.com/build/agents-window/account/teams/members",
@@ -1416,7 +1416,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Teams \u2014 SSO",
     "md_url": "https://docs.grok.com/build/agents-window/account/teams/sso.md",
     "html_url": "https://docs.grok.com/build/agents-window/account/teams/sso",
@@ -1424,7 +1424,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Teams \u2014 Dashboard",
     "md_url": "https://docs.grok.com/build/agents-window/account/teams/dashboard.md",
     "html_url": "https://docs.grok.com/build/agents-window/account/teams/dashboard",
@@ -1432,7 +1432,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Teams \u2014 Analytics",
     "md_url": "https://docs.grok.com/build/agents-window/account/teams/analytics.md",
     "html_url": "https://docs.grok.com/build/agents-window/account/teams/analytics",
@@ -1440,7 +1440,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise",
     "md_url": "https://docs.grok.com/build/agents-window/enterprise.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise",
@@ -1448,7 +1448,23 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
+    "title": "Enterprise \u2014 Teams vs Enterprise",
+    "md_url": "https://docs.grok.com/build/agents-window/enterprise/teams-vs-enterprise.md",
+    "html_url": "https://docs.grok.com/build/agents-window/enterprise/teams-vs-enterprise",
+    "route": "docs/enterprise/teams-vs-enterprise",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Enterprise \u2014 Controls by surface",
+    "md_url": "https://docs.grok.com/build/agents-window/enterprise/controls-by-surface.md",
+    "html_url": "https://docs.grok.com/build/agents-window/enterprise/controls-by-surface",
+    "route": "docs/enterprise/controls-by-surface",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 Admin setup guide",
     "md_url": "https://docs.grok.com/build/agents-window/enterprise/admin-setup-guide.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise/admin-setup-guide",
@@ -1456,7 +1472,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 Organizations",
     "md_url": "https://docs.grok.com/build/agents-window/enterprise/organizations.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise/organizations",
@@ -1464,7 +1480,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 Organization groups",
     "md_url": "https://docs.grok.com/build/agents-window/enterprise/organization-groups.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise/organization-groups",
@@ -1472,7 +1488,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 Identity & access",
     "md_url": "https://docs.grok.com/build/agents-window/enterprise/identity-and-access-management.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise/identity-and-access-management",
@@ -1480,7 +1496,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 Identity & access \u2014 SCIM",
     "md_url": "https://docs.grok.com/build/agents-window/account/teams/scim.md",
     "html_url": "https://docs.grok.com/build/agents-window/account/teams/scim",
@@ -1488,7 +1504,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 Privacy & data governance",
     "md_url": "https://docs.grok.com/build/agents-window/enterprise/privacy-and-data-governance.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise/privacy-and-data-governance",
@@ -1496,7 +1512,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 Network configuration",
     "md_url": "https://docs.grok.com/build/agents-window/enterprise/network-configuration.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise/network-configuration",
@@ -1504,7 +1520,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 Tenancy restriction",
     "md_url": "https://docs.grok.com/build/agents-window/enterprise/tenancy-restriction.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise/tenancy-restriction",
@@ -1512,7 +1528,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 Endpoint security",
     "md_url": "https://docs.grok.com/build/agents-window/enterprise/endpoint-security.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise/endpoint-security",
@@ -1520,7 +1536,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 LLM safety & controls",
     "md_url": "https://docs.grok.com/build/agents-window/enterprise/llm-safety-and-controls.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise/llm-safety-and-controls",
@@ -1528,7 +1544,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 Models & integrations",
     "md_url": "https://docs.grok.com/build/agents-window/enterprise/model-and-integration-management.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise/model-and-integration-management",
@@ -1536,7 +1552,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 Cyber safeguards",
     "md_url": "https://docs.grok.com/build/agents-window/account/enterprise/cyber-safeguards.md",
     "html_url": "https://docs.grok.com/build/agents-window/account/enterprise/cyber-safeguards",
@@ -1544,7 +1560,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 Compliance & monitoring",
     "md_url": "https://docs.grok.com/build/agents-window/enterprise/compliance-and-monitoring.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise/compliance-and-monitoring",
@@ -1552,7 +1568,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 OpenTelemetry export",
     "md_url": "https://docs.grok.com/build/agents-window/enterprise/opentelemetry-export.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise/opentelemetry-export",
@@ -1560,7 +1576,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 OpenTelemetry export \u2014 Wire reference",
     "md_url": "https://docs.grok.com/build/agents-window/enterprise/opentelemetry-export/wire.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise/opentelemetry-export/wire",
@@ -1568,7 +1584,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 HIPAA BAA",
     "md_url": "https://docs.grok.com/build/agents-window/enterprise/baa.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise/baa",
@@ -1576,7 +1592,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 Deployment patterns",
     "md_url": "https://docs.grok.com/build/agents-window/enterprise/deployment-patterns.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise/deployment-patterns",
@@ -1584,7 +1600,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 Service accounts",
     "md_url": "https://docs.grok.com/build/agents-window/account/enterprise/service-accounts.md",
     "html_url": "https://docs.grok.com/build/agents-window/account/enterprise/service-accounts",
@@ -1592,7 +1608,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 Billing groups",
     "md_url": "https://docs.grok.com/build/agents-window/account/enterprise/billing-groups.md",
     "html_url": "https://docs.grok.com/build/agents-window/account/enterprise/billing-groups",
@@ -1600,7 +1616,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 Security and privacy hardening",
     "md_url": "https://docs.grok.com/build/agents-window/enterprise/security-hardening.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise/security-hardening",
@@ -1608,7 +1624,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Enterprise \u2014 Grok Build Blame",
     "md_url": "https://docs.grok.com/build/agents-window/integrations/cursor-blame.md",
     "html_url": "https://docs.grok.com/build/agents-window/integrations/cursor-blame",
@@ -1616,7 +1632,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Security",
     "md_url": "https://docs.grok.com/build/agents-window/security.md",
     "html_url": "https://docs.grok.com/build/agents-window/security",
@@ -1624,7 +1640,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Security \u2014 API keys & service tokens",
     "md_url": "https://docs.grok.com/build/agents-window/security/api-keys.md",
     "html_url": "https://docs.grok.com/build/agents-window/security/api-keys",
@@ -1632,7 +1648,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Security \u2014 Session management",
     "md_url": "https://docs.grok.com/build/agents-window/security/sessions.md",
     "html_url": "https://docs.grok.com/build/agents-window/security/sessions",
@@ -1640,7 +1656,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Security \u2014 Network controls",
     "md_url": "https://docs.grok.com/build/agents-window/security/network-controls.md",
     "html_url": "https://docs.grok.com/build/agents-window/security/network-controls",
@@ -1648,7 +1664,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Security \u2014 OAuth applications",
     "md_url": "https://docs.grok.com/build/agents-window/security/oauth-applications.md",
     "html_url": "https://docs.grok.com/build/agents-window/security/oauth-applications",
@@ -1656,7 +1672,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Security \u2014 Trusted issuers",
     "md_url": "https://docs.grok.com/build/agents-window/security/trusted-issuers.md",
     "html_url": "https://docs.grok.com/build/agents-window/security/trusted-issuers",
@@ -1664,7 +1680,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Security \u2014 Trusted issuers \u2014 Token exchange",
     "md_url": "https://docs.grok.com/build/agents-window/security/trusted-issuers/token-exchange.md",
     "html_url": "https://docs.grok.com/build/agents-window/security/trusted-issuers/token-exchange",
@@ -1672,7 +1688,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Security \u2014 Trusted issuers \u2014 CLI sign-in",
     "md_url": "https://docs.grok.com/build/agents-window/security/trusted-issuers/cli.md",
     "html_url": "https://docs.grok.com/build/agents-window/security/trusted-issuers/cli",
@@ -1680,7 +1696,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Security \u2014 Workload identity",
     "md_url": "https://docs.grok.com/build/agents-window/security/workload-identity.md",
     "html_url": "https://docs.grok.com/build/agents-window/security/workload-identity",
@@ -1688,7 +1704,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Admin API",
     "md_url": "https://docs.grok.com/build/agents-window/account/teams/admin-api.md",
     "html_url": "https://docs.grok.com/build/agents-window/account/teams/admin-api",
@@ -1696,7 +1712,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Admin API \u2014 Organization API",
     "md_url": "https://docs.grok.com/build/agents-window/account/organizations/organization-admin-api.md",
     "html_url": "https://docs.grok.com/build/agents-window/account/organizations/organization-admin-api",
@@ -1704,7 +1720,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Admin API \u2014 Analytics API",
     "md_url": "https://docs.grok.com/build/agents-window/account/teams/analytics-api.md",
     "html_url": "https://docs.grok.com/build/agents-window/account/teams/analytics-api",
@@ -1712,7 +1728,7 @@
     "kind": "doc"
   },
   {
-    "group": "Cursor: Admin & Ent",
+    "group": "Cursor: Docs",
     "title": "Admin API \u2014 AI Code Tracking API",
     "md_url": "https://docs.grok.com/build/agents-window/account/teams/ai-code-tracking-api.md",
     "html_url": "https://docs.grok.com/build/agents-window/account/teams/ai-code-tracking-api",
@@ -2773,86 +2789,6 @@
     "md_url": "https://docs.grok.com/build/agents-window/models/muse-spark-1-3.md",
     "html_url": "https://docs.grok.com/build/agents-window/models/muse-spark-1-3",
     "route": "docs/models/muse-spark-1-3",
-    "kind": "doc"
-  },
-  {
-    "group": "Cursor: Release Notes",
-    "title": "Release notes",
-    "md_url": "https://cursor.comdocs/release-notes.md",
-    "html_url": "https://cursor.comdocs/release-notes",
-    "route": "docs/release-notes",
-    "kind": "doc"
-  },
-  {
-    "group": "Cursor: Release Notes",
-    "title": "Sdk",
-    "md_url": "https://cursor.comdocs/release-notes/sdk.md",
-    "html_url": "https://cursor.comdocs/release-notes/sdk",
-    "route": "docs/release-notes/sdk",
-    "kind": "doc"
-  },
-  {
-    "group": "Cursor: Release Notes",
-    "title": "Agents Window",
-    "md_url": "https://cursor.comdocs/release-notes/agents-window.md",
-    "html_url": "https://cursor.comdocs/release-notes/agents-window",
-    "route": "docs/release-notes/agents-window",
-    "kind": "doc"
-  },
-  {
-    "group": "Cursor: Release Notes",
-    "title": "Ide",
-    "md_url": "https://cursor.comdocs/release-notes/ide.md",
-    "html_url": "https://cursor.comdocs/release-notes/ide",
-    "route": "docs/release-notes/ide",
-    "kind": "doc"
-  },
-  {
-    "group": "Cursor: Release Notes",
-    "title": "Mobile",
-    "md_url": "https://cursor.comdocs/release-notes/mobile.md",
-    "html_url": "https://cursor.comdocs/release-notes/mobile",
-    "route": "docs/release-notes/mobile",
-    "kind": "doc"
-  },
-  {
-    "group": "Cursor: Release Notes",
-    "title": "Origin",
-    "md_url": "https://cursor.comdocs/release-notes/origin.md",
-    "html_url": "https://cursor.comdocs/release-notes/origin",
-    "route": "docs/release-notes/origin",
-    "kind": "doc"
-  },
-  {
-    "group": "Cursor: Release Notes",
-    "title": "Web",
-    "md_url": "https://cursor.comdocs/release-notes/web.md",
-    "html_url": "https://cursor.comdocs/release-notes/web",
-    "route": "docs/release-notes/web",
-    "kind": "doc"
-  },
-  {
-    "group": "Cursor: Release Notes",
-    "title": "Cloud Agents",
-    "md_url": "https://cursor.comdocs/release-notes/cloud-agents.md",
-    "html_url": "https://cursor.comdocs/release-notes/cloud-agents",
-    "route": "docs/release-notes/cloud-agents",
-    "kind": "doc"
-  },
-  {
-    "group": "Cursor: Release Notes",
-    "title": "Bugbot",
-    "md_url": "https://cursor.comdocs/release-notes/bugbot.md",
-    "html_url": "https://cursor.comdocs/release-notes/bugbot",
-    "route": "docs/release-notes/bugbot",
-    "kind": "doc"
-  },
-  {
-    "group": "Cursor: Release Notes",
-    "title": "Origin Cli",
-    "md_url": "https://cursor.comdocs/release-notes/origin-cli.md",
-    "html_url": "https://cursor.comdocs/release-notes/origin-cli",
-    "route": "docs/release-notes/origin-cli",
     "kind": "doc"
   },
   {

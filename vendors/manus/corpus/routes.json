@@ -593,6 +593,14 @@
   },
   {
     "group": "Blog",
+    "title": "manus design arena slides",
+    "md_url": "https://manus.im/blog/manus-design-arena-slides.md",
+    "html_url": "https://manus.im/blog/manus-design-arena-slides",
+    "route": "blog/manus-design-arena-slides",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "manus joins godot foundation",
     "md_url": "https://manus.im/blog/manus-joins-godot-foundation.md",
     "html_url": "https://manus.im/blog/manus-joins-godot-foundation",
@@ -693,14 +701,6 @@
     "md_url": "https://manus.im/blog/manus-supabase-connector.md",
     "html_url": "https://manus.im/blog/manus-supabase-connector",
     "route": "blog/manus-supabase-connector",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "manus plan mode",
-    "md_url": "https://manus.im/blog/manus-plan-mode.md",
-    "html_url": "https://manus.im/blog/manus-plan-mode",
-    "route": "blog/manus-plan-mode",
     "kind": "blog"
   },
   {
@@ -1661,6 +1661,14 @@
     "md_url": "https://manus.im/blog/product.md",
     "html_url": "https://manus.im/blog/product",
     "route": "blog/product",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "manus plan mode",
+    "md_url": "https://manus.im/blog/manus-plan-mode.md",
+    "html_url": "https://manus.im/blog/manus-plan-mode",
+    "route": "blog/manus-plan-mode",
     "kind": "blog"
   }
 ]

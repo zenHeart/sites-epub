@@ -161,6 +161,14 @@
   },
   {
     "group": "Antigravity",
+    "title": "Commands and keyboard shortcuts cheat sheet",
+    "md_url": "https://antigravity.google/docs/cheatsheet.md",
+    "html_url": "https://antigravity.google/docs/cheatsheet",
+    "route": "antigravity/cheatsheet",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
     "title": "Feature overview",
     "md_url": "https://antigravity.google/docs/features.md",
     "html_url": "https://antigravity.google/docs/features",

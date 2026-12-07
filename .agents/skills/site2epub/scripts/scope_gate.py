@@ -50,6 +50,37 @@ REVIEWED_REMOVALS: dict[str, dict[str, str]] = {
         # book loses two empty chapters, not two pages of documentation.
         "inspiration": "client-rendered shell, no body text (75 chars in HEAD corpus, 35 live); unlinked by the site",
         "make3d": "client-rendered shell, no body text (124 chars in HEAD corpus, 27 live); unlinked by the site",
+        # 11 /academy/* tutorials retired upstream on 2026-12-08. This is NOT an
+        # enumeration break: the /academy hub carries its own catalog in the
+        # embedded payload and it says "pagination":{"total":14,"pageSize":12,
+        # "page":1} — upstream now ships 14 academy entries, and its
+        # "featureIndex" map (the complete slug -> feature index) holds exactly
+        # those same 14 slugs. None of the 11 retired slugs appear in it.
+        # Live probes (2026-12-08): every retired URL still answers 200, but the
+        # response is byte-identical to the /academy hub itself (sha 5551fc8d… /
+        # 1cc0800d…, 266075b / 266118b) — i.e. a soft-404 that now serves the
+        # academy index, not the article. No hub links them anymore either:
+        # /products, /academy, /resources, /features, /help, /ai-models and the
+        # homepage were all searched for the slugs (0 hits each), the sitemap
+        # lists no /academy/ URL at all, and ?page=2 / ?pageSize=50 / ?all=1
+        # all return the same 14 entries. Probed alternate prefixes
+        # (/resources, /templates, /agent, /en/academy, /showcases, /use-cases,
+        # /capabilities) for the same slugs: every hit is the SPA fallback
+        # shell of that hub, not a moved copy of the article. So the content is
+        # genuinely gone and the book loses 11 chapters on purpose.
+        # One route was added in the same refresh: academy/kimi-code-remote-ssh
+        # ("Kimi Code 桌面端支持 Remote SSH"), which the hub now links.
+        "academy/discord-community-ops-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
+        "academy/domestic-investment-banking-legal-advice-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
+        "academy/financial-deep-research-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
+        "academy/financial-modeling-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
+        "academy/financial-morning-report-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
+        "academy/financial-portfolio-review-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
+        "academy/fund-reconciliation-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
+        "academy/game-advisor-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
+        "academy/hk-ipo-scan-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
+        "academy/mini-game-studio": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
+        "academy/regulatory-daily-report-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
     },
     "zhipu": {
         # https://zcode.z.ai/cn/docs/repo-wiki — dropped from the ZCode docs nav
@@ -135,6 +166,48 @@ REVIEWED_REMOVALS: dict[str, dict[str, str]] = {
         "docs/api/origin/llms-full.txt": "machine-readable exports, not pages (llms-full.txt / llms.txt / openapi.yaml)",
         "docs/api/origin/llms.txt": "machine-readable exports, not pages (llms-full.txt / llms.txt / openapi.yaml)",
         "docs/api/origin/openapi.yaml": "machine-readable exports, not pages (llms-full.txt / llms.txt / openapi.yaml)",
+        # ------------------------------------------------------------------
+        # 2026-12-08: upstream consolidated Cursor's per-product release-notes
+        # pages into ONE merged changelog (the same "Grok Build changelog" page
+        # the grok book already collects as product/build/changelog).
+        #
+        # Evidence (probed 2026-12-08):
+        # * https://cursor.com/docs/release-notes used to be an index whose
+        #   anchors pointed at one page per product (/docs/release-notes/ide,
+        #   /bugbot, /cloud-agents, /agents-window, /mobile, /origin,
+        #   /origin-cli, /sdk, /web). It now answers 200 with the title
+        #   "Grok Build changelog | Grok" and its embedded payload lists the
+        #   surfaces Terminal UI / Agents Window / Web / Origin / iOS instead
+        #   of linking to separate pages.
+        # * Every one of the ten old URLs still answers 200, but the response
+        #   is BYTE-IDENTICAL to the merged index (sha 5551fc8d… / 1cc0800d…,
+        #   266075b / 266118b) -- i.e. they are soft-redirects to the one
+        #   merged page. The old Cursor-specific text is gone from them:
+        #   probes for "Cursor IDE", "3.23", "Plan & Usage", "Bugbot",
+        #   "Cloud Agents" and the old bullets all come back absent.
+        # * cursor.com/docs/release-notes/rss.xml is now the merged feed
+        #   (215 titles: 213 "Grok Build <ver>", 1 "Agents Window 3.31",
+        #   1 "Origin, week of Nov 9") and no longer carries the per-product
+        #   Cursor history either.
+        # * The merged page is already in the grok book (product/build/changelog,
+        #   108KB corpus page, same title and same body). Keeping ten copies
+        #   of it under cursor.com/docs/release-notes/* would put the same
+        #   Grok changelog into the book ten times.
+        #
+        # So the ten release-notes routes leave the book on purpose: the
+        # per-product pages are retired and the one surviving page is already
+        # collected where it belongs (the grok book's Build changelog).
+        # ------------------------------------------------------------------
+        "docs/release-notes": "upstream consolidated Cursor's per-product release-notes pages into one merged 'Grok Build changelog' page (all old URLs now serve it byte-identically); that page is already in the grok book as product/build/changelog",
+        "docs/release-notes/agents-window": "upstream consolidated Cursor's per-product release-notes pages into one merged 'Grok Build changelog' page (all old URLs now serve it byte-identically); that page is already in the grok book as product/build/changelog",
+        "docs/release-notes/bugbot": "upstream consolidated Cursor's per-product release-notes pages into one merged 'Grok Build changelog' page (all old URLs now serve it byte-identically); that page is already in the grok book as product/build/changelog",
+        "docs/release-notes/cloud-agents": "upstream consolidated Cursor's per-product release-notes pages into one merged 'Grok Build changelog' page (all old URLs now serve it byte-identically); that page is already in the grok book as product/build/changelog",
+        "docs/release-notes/ide": "upstream consolidated Cursor's per-product release-notes pages into one merged 'Grok Build changelog' page (all old URLs now serve it byte-identically); that page is already in the grok book as product/build/changelog",
+        "docs/release-notes/mobile": "upstream consolidated Cursor's per-product release-notes pages into one merged 'Grok Build changelog' page (all old URLs now serve it byte-identically); that page is already in the grok book as product/build/changelog",
+        "docs/release-notes/origin": "upstream consolidated Cursor's per-product release-notes pages into one merged 'Grok Build changelog' page (all old URLs now serve it byte-identically); that page is already in the grok book as product/build/changelog",
+        "docs/release-notes/origin-cli": "upstream consolidated Cursor's per-product release-notes pages into one merged 'Grok Build changelog' page (all old URLs now serve it byte-identically); that page is already in the grok book as product/build/changelog",
+        "docs/release-notes/sdk": "upstream consolidated Cursor's per-product release-notes pages into one merged 'Grok Build changelog' page (all old URLs now serve it byte-identically); that page is already in the grok book as product/build/changelog",
+        "docs/release-notes/web": "upstream consolidated Cursor's per-product release-notes pages into one merged 'Grok Build changelog' page (all old URLs now serve it byte-identically); that page is already in the grok book as product/build/changelog",
         "docs/account/regions": "upstream removed the page; the account/enterprise content is covered by the Admin & Ent chapter",
         "docs/cli/mcp": "upstream removed the standalone Cursor CLI tree (cursor.com/docs/cli/overview now 308s to docs.grok.com/build/overview, the Grok Build Terminal UI docs); the page no longer exists",
         "docs/models/claude-4-5-sonnet": "upstream merged the per-model pages into one Models & pricing page (cursor.com/docs/models/<model> now 308s to docs.grok.com/build/agents-window/models-and-pricing); one chapter keeps the topic, 36 identical chapters would not",
