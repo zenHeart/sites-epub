@@ -369,6 +369,14 @@
   },
   {
     "group": "Blog",
+    "title": "mflashkv open",
+    "md_url": "https://www.minimax.io/blog/mflashkv-open",
+    "html_url": "https://www.minimax.io/blog/mflashkv-open",
+    "route": "blog/mflashkv-open",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "finance last exam",
     "md_url": "https://www.minimax.io/blog/finance-last-exam",
     "html_url": "https://www.minimax.io/blog/finance-last-exam",

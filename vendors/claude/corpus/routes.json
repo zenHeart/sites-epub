@@ -1769,6 +1769,30 @@
   },
   {
     "group": "Blog",
+    "title": "claude tag generally available in slack",
+    "md_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack.md",
+    "html_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+    "route": "blog/claude-tag-generally-available-in-slack",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "workload authorization grant",
+    "md_url": "https://claude.com/resources/articles/workload-authorization-grant.md",
+    "html_url": "https://claude.com/resources/articles/workload-authorization-grant",
+    "route": "blog/workload-authorization-grant",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "intuit quickbooks in claude",
+    "md_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude.md",
+    "html_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+    "route": "blog/intuit-quickbooks-in-claude",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "how anthropics engineers turn ideas into ai agents",
     "md_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents.md",
     "html_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
@@ -1821,22 +1845,6 @@
     "md_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud.md",
     "html_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
     "route": "blog/claude-mythos-5-2-in-aws-govcloud",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "install as app",
-    "md_url": "https://claude.com/resources/articles/install-as-app.md",
-    "html_url": "https://claude.com/resources/articles/install-as-app",
-    "route": "blog/install-as-app",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "skills over mcp tasks and more",
-    "md_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more.md",
-    "html_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-    "route": "blog/skills-over-mcp-tasks-and-more",
     "kind": "blog"
   },
   {
@@ -3393,6 +3401,14 @@
   },
   {
     "group": "Blog",
+    "title": "install as app",
+    "md_url": "https://claude.com/resources/articles/install-as-app.md",
+    "html_url": "https://claude.com/resources/articles/install-as-app",
+    "route": "blog/install-as-app",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "integrate apis seamlessly",
     "md_url": "https://claude.com/resources/articles/integrate-apis-seamlessly.md",
     "html_url": "https://claude.com/resources/articles/integrate-apis-seamlessly",
@@ -3841,6 +3857,14 @@
   },
   {
     "group": "Blog",
+    "title": "skills over mcp tasks and more",
+    "md_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more.md",
+    "html_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+    "route": "blog/skills-over-mcp-tasks-and-more",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "smart reports surveys pooled budgets",
     "md_url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets.md",
     "html_url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets",
@@ -4173,6 +4197,22 @@
     "md_url": "https://claude.com/resources/articles/zero-trust-for-ai-agents.md",
     "html_url": "https://claude.com/resources/articles/zero-trust-for-ai-agents",
     "route": "blog/zero-trust-for-ai-agents",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "unhobbling agent harnesses",
+    "md_url": "https://claude.dev/blog/unhobbling-agent-harnesses",
+    "html_url": "https://claude.dev/blog/unhobbling-agent-harnesses",
+    "route": "blog/unhobbling-agent-harnesses",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "our prs doubled every 45 days",
+    "md_url": "https://claude.dev/blog/our-prs-doubled-every-45-days",
+    "html_url": "https://claude.dev/blog/our-prs-doubled-every-45-days",
+    "route": "blog/our-prs-doubled-every-45-days",
     "kind": "blog"
   },
   {

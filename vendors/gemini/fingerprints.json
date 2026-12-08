@@ -57,6 +57,7 @@
   "antigravity/firebase-studio-migration": "b49b61f6a44d8ab73280acd95eef862c32bb6827cb67ca953b9400e85a0fd322",
   "antigravity/fork": "1887a406d79880f7898b2fb47381f243a970c293b1fb32456923074a4d19d32d",
   "antigravity/getting-started": "10393b64484644d1d44db56977ee274777a73a1ea595c4053c3f7f5ad8915a57",
+  "antigravity/getting-started.md": "c3f0f7d2f4c77f7d288063aaccf3847424ccfb622e2e1a3c880eaed5fcc63d92",
   "antigravity/hooks": "8b08cf1ea720762d27f89cfe2a4a4f9fa41f85530e10b83322eaed810bbc156c",
   "antigravity/ide/agent-side-panel": "0173874020e90ad07bd13fe6b8abd4a52a27907dcf0e929d8bbf8f5800597093",
   "antigravity/ide/allowlist-denylist": "591301cfb9181229c1910ec2b558806af1546505e3227edeb73c62f0760be5bb",
@@ -80,6 +81,7 @@
   "antigravity/jupyter-notebooks": "8fb37c5296592adb22dba151177a64c540e65ec3900e29e49ee1ca600890cbfb",
   "antigravity/learn": "b490612c61b4fd83fe8e0693fb12a31b9d46bd7151b17d1ac4a133971b12d904",
   "antigravity/learn/build-3d-browser-world": "257bb0243fb65ebf6afb2cb9bc15ac1afeb234978ae3f18d3f0b94fa12b8434e",
+  "antigravity/learn/build-live-bouncing-ball-odds-game": "1ac39dab9fbaae069184126b924c74ed76229b2ef4f74c55d2d086fb2a1eb855",
   "antigravity/learn/context-and-tokens": "4f4fa8186ec9551ebf461e4309161c549fc3bf0c38a1a6e29e365f060af2b82b",
   "antigravity/learn/how-agents-work": "63596ea3cc910fc9d1cbb47445a3d34f21ac24df237a98e900fc5fc523da1384",
   "antigravity/learn/prompting": "2c24656c73b6f9685411d631d8abec46d744559a517600d4ec7a4e35944353c9",
@@ -173,6 +175,7 @@
   "blog/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen": "0f865791f9989a04924ca6409bb4a374920fe4c1cee486410c8aeb81a903f68a",
   "blog/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon": "9416e34672bca40321f1817154154cb08d989dddaccedc0c28951b3dc6840746",
   "blog/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark": "394e8542c550ffd4c340be33ef13a2bcfa8ddd5d20e5d9ba8d4824a994ee26b5",
+  "blog/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": "43123a3f91e298cb32512dc349b215b913269e21f14a5851f1ee368efbb0a5cb",
   "blog/innovation-and-ai/models-and-research/gemini-models/next-generation-gemini-deep-research": "6df7a628591768d1c2896a62b49d28528174685d0ea209e07a7528f0b5e10349",
   "blog/innovation-and-ai/models-and-research/gemini-models/using-gemini-to-manage-farm": "4083f3742385eabdd32382eda9bd39cbe807313e1376ded58945b5501e9bd286",
   "blog/innovation-and-ai/models-and-research/gemini-models/what-full-stack-development-means": "7f695c163466777df054f31cc239c0693e76442d1b88caee34e15fb19575b523",
@@ -212,6 +215,7 @@
   "blog/innovation-and-ai/products/gemini-app/immersive-explorations-student-hub": "7cbee0c7bae9a967d920ba2b77230730a4f52f0c5a4aeab79d4ce24ebcda2574",
   "blog/innovation-and-ai/products/gemini-app/lyria-3": "1d9488e36d0a022fed37a9af4a371afda9bf00a9bf5c9df41d42112faea4f459",
   "blog/innovation-and-ai/products/gemini-app/lyria-3-year-of-the-fire-horse": "26549dc54d4b83a91364a33e763d52f25987fba461406faefaf17683fda66677",
+  "blog/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app": "c40afe63a83de499de1f453c011e581015511c0f9017e64a7d3241735bfc7126",
   "blog/innovation-and-ai/products/gemini-app/new-connected-apps-gemini": "c17d5195cab55824925a7ac39d962d8f8312ac0c16cf8e93b6afd6e4c4956c58",
   "blog/innovation-and-ai/products/gemini-app/new-connected-apps-services-gemini-august-2026": "a2dc2b08af0b8d60f5fa02339fb59140bd0c90965b71238f914a6dd7e58d992a",
   "blog/innovation-and-ai/products/gemini-app/new-tools-small-business-owners": "2b761296310a0f85b078e72a892a20f33867768dc360e3b83d69f1245a2e9d59",
@@ -497,6 +501,7 @@
   "gemini-app/18941404": "ccfeb8e0399807ac32fd5b7043015ab6e6a04d44c7219223d7fa9e3fb1ad40c3",
   "gemini-app/18961634": "43bfef00108f32c1f0846e3e05c9ed2fad5ec5a875fe117b3e3db3257dfa1adb",
   "gemini-app/18977944": "51bab340dce8ff600d770945ac1a72b1c15a5d3b7860a478e2cdfdbaff92514d",
+  "gemini-app/19038835": "9619c64fabb64bd27953760063adeaf098c69f34964d8b1b3b5e605eb1d208b8",
   "jules/api/reference": "f0cf5a6689c78b5232829945613a20414c341d033066d2ae413afc935bdc8ca3",
   "jules/api/reference/activities": "a496cb6ae9bb65636bc2f9da5208e2bd31640a1522870d563b64125b9c8abffc",
   "jules/api/reference/authentication": "5648bc537e04d1d6c4d9d3ae4ffd15927aa9af58f97d610eec447686a59955cb",
@@ -591,5 +596,6 @@
   "notebooklm/17670842": "9e7400d6faf9c6887b9226c2f230075f5b4effcf730db913e4ffbfe0364d535d",
   "notebooklm/18323649": "7b8afd05521bee37511a526d25fc6eeb0d9fd752cf817c8674f6d9d16a3a5941",
   "notebooklm/18784282": "a344cfea665295050c68e812e506bca13ab91d96f32a457c96d4b41d8ced700d",
-  "notebooklm/18945748": "9d75cc64c39248037a704bd6a6459250c6164acd35f9503239c924dd4d3c5053"
+  "notebooklm/18945748": "9d75cc64c39248037a704bd6a6459250c6164acd35f9503239c924dd4d3c5053",
+  "notebooklm/19048732": "dc2816d1605f2a00c990f276775e081597625a1a23966c4c5ccc9e9edc638c76"
 }

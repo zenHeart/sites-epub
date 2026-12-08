@@ -123,6 +123,7 @@ Use this as a compact map of ChatGPT docs for Codex. Each page has a Markdown tw
 ## Enterprise
 - [Access tokens](https://learn.chatgpt.com/docs/enterprise/access-tokens.md): Create and manage access tokens for Codex programmatic workflows
 - [Admin rollout guide](https://learn.chatgpt.com/docs/enterprise/admin-setup.md): Plan, configure, and verify a ChatGPT Enterprise rollout across workspace and developer surfaces
+- [Advanced deployments](https://learn.chatgpt.com/docs/enterprise/self-managed-overview.md): Choose how local Codex clients authenticate, where model requests go, and how to roll out the configuration to your team.
 - [Agent Security](https://learn.chatgpt.com/docs/enterprise/agent-security.md): Manage Global policies and environment settings for ChatGPT Work and Codex
 - [Analytics API](https://learn.chatgpt.com/docs/enterprise/analytics-api.md): Understand aggregated workspace reporting and Analytics API access
 - [Best practices for ChatGPT Edu workspace configuration in higher education](https://learn.chatgpt.com/docs/enterprise/higher-education-roles-and-permissions.md): Configure higher education permissions with recommended roles, role matrices, and Admin plugin prompts
@@ -310,7 +311,7 @@ Use this as a compact map of ChatGPT docs for Codex. Each page has a Markdown tw
 - [Codex Security plugin quickstart](https://learn.chatgpt.com/docs/security/plugin.md): Install the Codex Security plugin, run your first read-only scan, and review the result in Codex.
 - [Codex Security TypeScript SDK](https://learn.chatgpt.com/docs/security/sdk.md): Run Codex Security scans from TypeScript, select targets, inspect results, and manage scan lifecycle.
 - [Daybreak Defense Factory FAQ](https://learn.chatgpt.com/docs/security/faq.md): Understand cloud scan results, validation, patches, and commit monitoring.
-- [Daybreak notifications](https://learn.chatgpt.com/docs/security/notifications.md): Send Daybreak scan events to a workspace webhook.
+- [Daybreak notifications](https://learn.chatgpt.com/docs/security/notifications.md): Connect a webhook to Daybreak, choose scan events, and use JSON schemas and examples to build your receiver.
 - [Export and track security findings](https://learn.chatgpt.com/docs/security/plugin/export-findings.md): Export scan results or create issues and draft advisories.
 - [Fix and verify security findings](https://learn.chatgpt.com/docs/security/plugin/fix-findings.md): Generate a patch for a finding and verify that it fixes the issue.
 - [Import scanner findings into Daybreak](https://learn.chatgpt.com/docs/security/scanner-imports.md): Connect Wiz, Snyk Open Source, or Endor Labs, upload a scanner report, and choose which assessed findings to share.

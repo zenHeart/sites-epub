@@ -529,6 +529,14 @@
   },
   {
     "group": "Cursor: Cloud Agents",
+    "title": "Cloud Agents \u2014 Security \u2014 HTTP secrets",
+    "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/http-secrets.md",
+    "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/http-secrets",
+    "route": "docs/cloud-agent/http-secrets",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Cloud Agents",
     "title": "Cloud Agents \u2014 Security \u2014 Private connectivity",
     "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/private-connectivity.md",
     "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/private-connectivity",
@@ -1461,6 +1469,14 @@
     "md_url": "https://docs.grok.com/build/agents-window/enterprise/controls-by-surface.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise/controls-by-surface",
     "route": "docs/enterprise/controls-by-surface",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Enterprise \u2014 Per-repository controls",
+    "md_url": "https://docs.grok.com/build/agents-window/enterprise/per-repository-controls.md",
+    "html_url": "https://docs.grok.com/build/agents-window/enterprise/per-repository-controls",
+    "route": "docs/enterprise/per-repository-controls",
     "kind": "doc"
   },
   {

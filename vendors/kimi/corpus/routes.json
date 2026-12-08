@@ -153,6 +153,14 @@
   },
   {
     "group": "Academy \u6559\u7a0b",
+    "title": "kimi build new capabilities",
+    "md_url": "https://www.kimi.com/academy/kimi-build-new-capabilities",
+    "html_url": "https://www.kimi.com/academy/kimi-build-new-capabilities",
+    "route": "academy/kimi-build-new-capabilities",
+    "kind": "doc"
+  },
+  {
+    "group": "Academy \u6559\u7a0b",
     "title": "kimi code remote ssh",
     "md_url": "https://www.kimi.com/academy/kimi-code-remote-ssh",
     "html_url": "https://www.kimi.com/academy/kimi-code-remote-ssh",

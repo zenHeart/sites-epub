@@ -121,6 +121,14 @@
   },
   {
     "group": "Antigravity",
+    "title": "Doc Markdown",
+    "md_url": "https://antigravity.google/docs/getting-started.md.md",
+    "html_url": "https://antigravity.google/docs/getting-started.md",
+    "route": "antigravity/getting-started.md",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
     "title": "Choose your Antigravity",
     "md_url": "https://antigravity.google/docs/overview.md",
     "html_url": "https://antigravity.google/docs/overview",
@@ -845,6 +853,14 @@
     "md_url": "https://antigravity.google/docs/learn/build-3d-browser-world.md",
     "html_url": "https://antigravity.google/docs/learn/build-3d-browser-world",
     "route": "antigravity/learn/build-3d-browser-world",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Build a live bouncing-ball odds game",
+    "md_url": "https://antigravity.google/docs/learn/build-live-bouncing-ball-odds-game.md",
+    "html_url": "https://antigravity.google/docs/learn/build-live-bouncing-ball-odds-game",
+    "route": "antigravity/learn/build-live-bouncing-ball-odds-game",
     "kind": "doc"
   },
   {
@@ -2872,6 +2888,14 @@
     "kind": "doc"
   },
   {
+    "group": "Gemini App Help",
+    "title": "Create & manage styles with Gemini Apps",
+    "md_url": "https://support.google.com/gemini/answer/19038835",
+    "html_url": "https://support.google.com/gemini/answer/19038835",
+    "route": "gemini-app/19038835",
+    "kind": "doc"
+  },
+  {
     "group": "NotebookLM Help",
     "title": "Learn about Gemini Notebook",
     "md_url": "https://support.google.com/gemininotebook/answer/16164461",
@@ -3085,6 +3109,14 @@
     "md_url": "https://support.google.com/gemininotebook/answer/18945748",
     "html_url": "https://support.google.com/gemininotebook/answer/18945748",
     "route": "notebooklm/18945748",
+    "kind": "doc"
+  },
+  {
+    "group": "NotebookLM Help",
+    "title": "Generate comics in Gemini Notebook",
+    "md_url": "https://support.google.com/gemininotebook/answer/19048732",
+    "html_url": "https://support.google.com/gemininotebook/answer/19048732",
+    "route": "notebooklm/19048732",
     "kind": "doc"
   },
   {
@@ -3537,6 +3569,14 @@
   },
   {
     "group": "Blog",
+    "title": "nano banana 3 gemini app",
+    "md_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "html_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "route": "blog/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "gemini models",
     "md_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
     "html_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
@@ -3853,6 +3893,14 @@
     "md_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
     "html_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
     "route": "blog/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "nano banana 3",
+    "md_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "html_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "route": "blog/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
     "kind": "blog"
   },
   {

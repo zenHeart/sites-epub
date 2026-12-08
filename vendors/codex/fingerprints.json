@@ -120,6 +120,7 @@
   "codex/enterprise/roles-and-workspace-permissions": "7c0eb5401d996a07ccbafac355147abee92a6f3cddd1a531a2f387d963c28111",
   "codex/enterprise/roll-out-a-gateway": "9092f938c4132f03b9e548e7079b6f85d3cd4f322c493ea1c71fd4eb16e702c7",
   "codex/enterprise/security-cookbook": "533934686daa7046c7c8ed723b4d92007488974dd63fe8368845cc6b80f8e035",
+  "codex/enterprise/self-managed-overview": "aea864572cbd6630ecb1451563ad8092c1478f8b036e93f663af23ccf43d5623",
   "codex/enterprise/service-accounts": "2418e02ccae67c129d348312333fff0b2e493e93295bb8e73f971e1677848d94",
   "codex/enterprise/shared-connections": "51c5979ad5b4aaae05a20fe024a4fabce1c499718f9c59bd8e9f6282e8b9e010",
   "codex/enterprise/sites": "7576da3e494ed1a816f349f6c9e85bb1b84e4766dc7671acce076551c688ebf0",

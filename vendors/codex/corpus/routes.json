@@ -1329,6 +1329,14 @@
   },
   {
     "group": "Administration",
+    "title": "Overview",
+    "md_url": "https://learn.chatgpt.com/docs/enterprise/self-managed-overview.md",
+    "html_url": "https://learn.chatgpt.com/docs/enterprise/self-managed-overview",
+    "route": "codex/enterprise/self-managed-overview",
+    "kind": "doc"
+  },
+  {
+    "group": "Administration",
     "title": "Amazon Bedrock",
     "md_url": "https://learn.chatgpt.com/docs/amazon-bedrock.md",
     "html_url": "https://learn.chatgpt.com/docs/amazon-bedrock",

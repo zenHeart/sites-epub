@@ -305,6 +305,22 @@
   },
   {
     "group": "Grok Bot",
+    "title": "Use Grok Bot \u2014 Pages",
+    "md_url": "https://docs.grok.com/grok-bot/pages.md",
+    "html_url": "https://docs.grok.com/grok-bot/pages",
+    "route": "grok-bot/pages",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
+    "title": "Use Grok Bot \u2014 Make and share a page",
+    "md_url": "https://docs.grok.com/grok-bot/make-and-share-a-page.md",
+    "html_url": "https://docs.grok.com/grok-bot/make-and-share-a-page",
+    "route": "grok-bot/make-and-share-a-page",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
     "title": "Use Grok Bot \u2014 Use the computer and apps",
     "md_url": "https://docs.grok.com/grok-bot/computer-and-apps.md",
     "html_url": "https://docs.grok.com/grok-bot/computer-and-apps",
