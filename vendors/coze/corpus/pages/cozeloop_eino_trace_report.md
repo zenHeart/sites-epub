@@ -2,19 +2,19 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-本文介绍如何上报 Eino 运行过程的 Trace 数据到扣子罗盘，实现对 AI 应用的监控和分析。 
+本文介绍如何上报 Eino 运行过程的 Trace 数据到TRAE罗盘轻量版，实现对 AI 应用的监控和分析。 
 ## 功能介绍 {#7a7dc824}
-[Eino](https://www.eino.ai/) 是一个基于 Golang 语言开发的大模型应用开发框架。扣子罗盘基于 Eino Callback 机制与 Eino 集成，捕获 Eino 应用执行过程的 Trace 数据。上报 Trace 数据到扣子罗盘后，你可以在扣子罗盘中进行可视化分析。本集成方案适用于需要监控 Eino 应用执行链路、分析 AI 交互全链路情况的场景。
+[Eino](https://www.eino.ai/) 是一个基于 Golang 语言开发的大模型应用开发框架。TRAE罗盘轻量版基于 Eino Callback 机制与 Eino 集成，捕获 Eino 应用执行过程的 Trace 数据。上报 Trace 数据到TRAE罗盘轻量版后，你可以在TRAE罗盘轻量版中进行可视化分析。本集成方案适用于需要监控 Eino 应用执行链路、分析 AI 交互全链路情况的场景。
 ## 配置环境变量 {#02531942}
-在上报 Trace 数据前，你需要正确配置环境变量，以确保 Eino 应用能够正常调用 OpenAI 模型，并能正确发送 Trace 数据到指定的扣子罗盘空间中。环境变量配置格式及说明如下： 
+在上报 Trace 数据前，你需要正确配置环境变量，以确保 Eino 应用能够正常调用 OpenAI 模型，并能正确发送 Trace 数据到指定的TRAE罗盘轻量版空间中。环境变量配置格式及说明如下： 
 <!-- @cols-width: 246,595 -->
 | | | \
 |**环境变量** |**说明** |
 |---|---|
 | | | \
-|COZELOOP_API_TOKEN  |设置上报数据时所需的扣子罗盘认证信息，即配置为扣子罗盘的个人访问令牌或服务访问令牌。获取步骤，请参考[配置个人访问令牌](/cozeloop/authentication-for-sdk#05d27a86)、[配置服务访问令牌](/cozeloop/authentication-for-sdk#83f924a1)。 |
+|COZELOOP_API_TOKEN  |设置上报数据时所需的TRAE罗盘轻量版认证信息，即配置为TRAE罗盘轻量版的个人访问令牌或服务访问令牌。获取步骤，请参考[配置个人访问令牌](/cozeloop/authentication-for-sdk#05d27a86)、[配置服务访问令牌](/cozeloop/authentication-for-sdk#83f924a1)。 |
 | | | \
-|COZELOOP_WORKSPACE_ID  |配置为扣子罗盘工作空间 ID。获取步骤，请参考[获取扣子罗盘工作空间 ID](/cozeloop/get_workspace_id_and_token#01dede13)。 |
+|COZELOOP_WORKSPACE_ID  |配置为TRAE罗盘轻量版工作空间 ID。获取步骤，请参考[获取TRAE罗盘轻量版工作空间 ID](/cozeloop/get_workspace_id_and_token#01dede13)。 |
 | | | \
 |OPENAI_BASE_URL |配置 OpenAI 模型的服务地址。 |\
 | | |\
@@ -29,8 +29,8 @@
 |OPENAI_MODEL_NAME |配置 OpenAI 模型名称。 |
 
 ## 上报 Trace {#738ad600}
-完成上述配置后，你可以调用 OpenAI 模型开展 AI 对话，并通过扣子罗盘 SDK 上报 Trace 数据到扣子罗盘。
-在本示例中，Eino 框架基于 OpenAI 模型，实现了简单的用户信息查询和房产推荐功能。同时，借助扣子罗盘 SDK 将模型调用、工具执行等关键步骤的 Trace 数据自动上报到扣子罗盘，便于开发者监控和分析 AI 交互全链路的执行情况。
+完成上述配置后，你可以调用 OpenAI 模型开展 AI 对话，并通过TRAE罗盘轻量版 SDK 上报 Trace 数据到TRAE罗盘轻量版。
+在本示例中，Eino 框架基于 OpenAI 模型，实现了简单的用户信息查询和房产推荐功能。同时，借助TRAE罗盘轻量版 SDK 将模型调用、工具执行等关键步骤的 Trace 数据自动上报到TRAE罗盘轻量版，便于开发者监控和分析 AI 交互全链路的执行情况。
 ```Go
 import (
     "context"
@@ -206,7 +206,7 @@ type userInfoResponse struct {
 ```
 
 ## 查看 Trace {#f5b60a77}
-上报 Trace 数据后，你可以在[扣子罗盘](https://loop.coze.cn/)的 **Trace** 页面，找到并单击目标 Span，查看上报的 Trace 数据。
+上报 Trace 数据后，你可以在[TRAE罗盘轻量版](https://loop.coze.cn/)的 **Trace** 页面，找到并单击目标 Span，查看上报的 Trace 数据。
 ![Image=739x279](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/af6c173ee8d54914a3a481deda2b666e~tplv-goo7wpa0wc-image.image)
 ## 更多示例 {#7ce673f8}
 关于上报 Eino Trace 数据的更多示例，请参考 [Eino](https://github.com/cloudwego/eino-examples)。

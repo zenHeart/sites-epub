@@ -2,20 +2,20 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-在扣子罗盘中注册火山智能体后，你可以在扣子罗盘中观测、调试或评测该火山智能体。
+在TRAE罗盘轻量版中注册火山智能体后，你可以在TRAE罗盘轻量版中观测、调试或评测该火山智能体。
 ## 什么是火山智能体 {#3f65dab9}
-火山智能体是通过火山引擎智能体框架（**VeADK，Volcengine Agent Development Kit**）开发的智能体。关于 VeADK 的详细说明可参考[ VeADK 帮助文档](https://volcengine.github.io/veadk-python/)。目前，仅部署到火山引擎函数服务和火山引擎 AgentKit 的火山智能体可以在扣子罗盘中注册。
+火山智能体是通过火山引擎智能体框架（**VeADK，Volcengine Agent Development Kit**）开发的智能体。关于 VeADK 的详细说明可参考[ VeADK 帮助文档](https://volcengine.github.io/veadk-python/)。目前，仅部署到火山引擎函数服务和火山引擎 AgentKit 的火山智能体可以在TRAE罗盘轻量版中注册。
 
 * 参考 [部署到 VeFaaS](https://volcengine.github.io/veadk-python/deploy/deploy-vefaas/) 把火山智能体部署到函数服务。
 * 参考 [部署到 AgentKit](https://volcengine.github.io/veadk-python/deploy/deploy-agentkit/) 把火山智能体部署到 AgentKit。
 
 :::notice 注意
-火山智能体的部署模式必须选择 A2A / MCP Server，才能注册到扣子罗盘进行评测。
+火山智能体的部署模式必须选择 A2A / MCP Server，才能注册到TRAE罗盘轻量版进行评测。
 :::
-火山智能体的 Trace 数据可以直接上报至扣子罗盘，实现调用链路观测；在扣子罗盘中注册的火山智能体，也可以通过观测功能进行 Agent 评测。
+火山智能体的 Trace 数据可以直接上报至TRAE罗盘轻量版，实现调用链路观测；在TRAE罗盘轻量版中注册的火山智能体，也可以通过观测功能进行 Agent 评测。
 ## 注册火山智能体 {#481f8633}
-### 步骤一（可选）：把火山智能体的 Trace 数据上报到扣子罗盘 {#f010ca6f}
-如需通过扣子罗盘实现 Trace 观测，在通过 VeADK 开发火山智能体时，你需要通过以下步骤上报 Trace 数据。配置步骤如下：
+### 步骤一（可选）：把火山智能体的 Trace 数据上报到TRAE罗盘轻量版 {#f010ca6f}
+如需通过TRAE罗盘轻量版实现 Trace 观测，在通过 VeADK 开发火山智能体时，你需要通过以下步骤上报 Trace 数据。配置步骤如下：
 
 1. 在 VeADK 配置文件 `config.yaml` 的 `observability` 字段中填写 `cozeloop` 的属性。关于配置文件的详细说明及示例可参考 [配置文件](https://volcengine.github.io/veadk-python/configuration/)。
    <!-- @cols-width: 189,546 -->
@@ -25,9 +25,9 @@
    | | | \
    |endpoint |固定设置为 `https://api.coze.cn/v1/loop/opentelemetry/v1/traces`。 |
    | | | \
-   |api_key |扣子罗盘访问密钥，支持个人访问令牌、OAuth 访问令牌和服务访问令牌。获取方式可参考[配置个人访问令牌](/cozeloop/authentication-for-sdk#05d27a86)。 |
+   |api_key |TRAE罗盘轻量版访问密钥，支持个人访问令牌、OAuth 访问令牌和服务访问令牌。获取方式可参考[配置个人访问令牌](/cozeloop/authentication-for-sdk#05d27a86)。 |
    | | | \
-   |service_name |扣子罗盘工作空间的 ID。你可以在登录扣子罗盘之后，左上角切换到想要存放火山智能体数据的工作空间，并在 URL 的 space 关键词之后获取工作空间 ID，例如 `https://loop.coze.cn/console/enterprise/personal/space/73917415734092****/pe/prompts` 中，`73917415734092****`为工作空间 ID。 |
+   |service_name |TRAE罗盘轻量版工作空间的 ID。你可以在登录TRAE罗盘轻量版之后，左上角切换到想要存放火山智能体数据的工作空间，并在 URL 的 space 关键词之后获取工作空间 ID，例如 `https://loop.coze.cn/console/enterprise/personal/space/73917415734092****/pe/prompts` 中，`73917415734092****`为工作空间 ID。 |
 
    一个可参考的 config.yaml 示例如下：
    ```YAML
@@ -63,10 +63,10 @@
    ![Image=2608x196](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/35e2c2a0001e4087b82a1f9107d9fc3f~tplv-goo7wpa0wc-image.image)
 
 ### 步骤三：注册火山智能体 {#e8ca8988}
-目前，注册部署到函数服务的火山智能体需要在扣子罗盘操作；注册部署到 AgentKit 的火山智能体需要在 AgentKit 操作。
+目前，注册部署到函数服务的火山智能体需要在TRAE罗盘轻量版操作；注册部署到 AgentKit 的火山智能体需要在 AgentKit 操作。
 #### 注册部署到函数服务的火山智能体 {#a5884bfa}
 
-1. 登录扣子罗盘。
+1. 登录TRAE罗盘轻量版。
 2. 在左侧导航栏中选择 **应用 > 应用注册**，并在页面右上角单击 **注册新应用**。
    ![Image=3808x1762](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/ebff16bff04340818007374039bf8681~tplv-goo7wpa0wc-image.image)
 3. 把火山部署平台设置为 **VeFaaS**，然后把你在步骤二获取的访问域名和 API Key 分别填入 **火山智能体访问域名** 和 **火山智能体 API Key**。
@@ -79,16 +79,16 @@
    :::
 
 #### 注册部署到 AgentKit 的火山智能体 {#ba8e6bf8}
-参考 [接入Cozeloop](https://www.volcengine.com/docs/86681/1848568?lang=zh) 在 AgentKit 中把火山智能体注册到扣子罗盘。你暂时无法在扣子罗盘中注册部署到 AgentKit 的火山智能体。
+参考 [接入Cozeloop](https://www.volcengine.com/docs/86681/1848568?lang=zh) 在 AgentKit 中把火山智能体注册到TRAE罗盘轻量版。你暂时无法在TRAE罗盘轻量版中注册部署到 AgentKit 的火山智能体。
 ## 其他操作 {#30e48d1b}
 ### 观测火山智能体 {#311a7154}
 完成火山智能体的 Trace 数据上报和注册之后，你可以在 **应用详情** 页面的 **观测** 页签查看来源为当前火山智能体的 Trace 数据。 关于 Trace 功能的详细说明可参考 [查看 Trace 数据](/cozeloop/trace-data)。
 ![Image=3336x976](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/494f977bb8f84aeaa3dcfeb1a2ec5962~tplv-goo7wpa0wc-image.image)
 ### 调试火山智能体 {#b356e035}
-你可以在 **应用详情** 页面的 **调试** 页签调试在扣子罗盘中注册的火山智能体。
+你可以在 **应用详情** 页面的 **调试** 页签调试在TRAE罗盘轻量版中注册的火山智能体。
 ![Image=3354x1890](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/838b383fca9342a489df8f1b230d577b~tplv-goo7wpa0wc-image.image)
 ### 评测火山智能体 {#78a14b7f}
-在扣子罗盘中注册火山智能体后，你在 **应用详情** 页面的 **评测** 页签查看当前火山智能体的实验列表，也可以单击 **新建实验** 为当前火山智能体创建评测实验。关于评测实验的详细操作步骤可参考[评测概述 ](/vg08lpq5/evaluation_overview)。
+在TRAE罗盘轻量版中注册火山智能体后，你在 **应用详情** 页面的 **评测** 页签查看当前火山智能体的实验列表，也可以单击 **新建实验** 为当前火山智能体创建评测实验。关于评测实验的详细操作步骤可参考[评测概述 ](/vg08lpq5/evaluation_overview)。
 ![Image=3356x1903](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/1afbf4cbdddc419b94d2aa81894aea38~tplv-goo7wpa0wc-image.image)
 ##  {#a37114ee}
 ### 编辑火山智能体 {#04498615}

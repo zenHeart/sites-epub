@@ -761,6 +761,14 @@
   },
   {
     "group": "Developers",
+    "title": "Dev box",
+    "md_url": "https://learn.chatgpt.com/docs/environments/dev-box.md",
+    "html_url": "https://learn.chatgpt.com/docs/environments/dev-box",
+    "route": "codex/environments/dev-box",
+    "kind": "doc"
+  },
+  {
+    "group": "Developers",
     "title": "Cloud environments",
     "md_url": "https://learn.chatgpt.com/docs/environments/cloud-environments.md",
     "html_url": "https://learn.chatgpt.com/docs/environments/cloud-environments",

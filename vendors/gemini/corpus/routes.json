@@ -849,6 +849,46 @@
   },
   {
     "group": "Antigravity",
+    "title": "Choosing a surface",
+    "md_url": "https://antigravity.google/docs/learn/choosing-a-surface.md",
+    "html_url": "https://antigravity.google/docs/learn/choosing-a-surface",
+    "route": "antigravity/learn/choosing-a-surface",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Extending Antigravity",
+    "md_url": "https://antigravity.google/docs/learn/extending-antigravity.md",
+    "html_url": "https://antigravity.google/docs/learn/extending-antigravity",
+    "route": "antigravity/learn/extending-antigravity",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Choosing an agent pattern",
+    "md_url": "https://antigravity.google/docs/learn/choosing-an-agent-pattern.md",
+    "html_url": "https://antigravity.google/docs/learn/choosing-an-agent-pattern",
+    "route": "antigravity/learn/choosing-an-agent-pattern",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Working remotely",
+    "md_url": "https://antigravity.google/docs/learn/working-remotely.md",
+    "html_url": "https://antigravity.google/docs/learn/working-remotely",
+    "route": "antigravity/learn/working-remotely",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Permissions and unattended runs",
+    "md_url": "https://antigravity.google/docs/learn/permissions-and-unattended-runs.md",
+    "html_url": "https://antigravity.google/docs/learn/permissions-and-unattended-runs",
+    "route": "antigravity/learn/permissions-and-unattended-runs",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
     "title": "Build a playable 3D browser world",
     "md_url": "https://antigravity.google/docs/learn/build-3d-browser-world.md",
     "html_url": "https://antigravity.google/docs/learn/build-3d-browser-world",
@@ -2896,6 +2936,14 @@
     "kind": "doc"
   },
   {
+    "group": "Gemini App Help",
+    "title": "About Topics in Gemini Apps",
+    "md_url": "https://support.google.com/gemini/answer/19051152",
+    "html_url": "https://support.google.com/gemini/answer/19051152",
+    "route": "gemini-app/19051152",
+    "kind": "doc"
+  },
+  {
     "group": "NotebookLM Help",
     "title": "Learn about Gemini Notebook",
     "md_url": "https://support.google.com/gemininotebook/answer/16164461",
@@ -4789,6 +4837,14 @@
     "md_url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
     "html_url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
     "route": "blog/products-and-platforms/products/gemini/gemini-golden-state",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "wedding planning gemini",
+    "md_url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
+    "html_url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
+    "route": "blog/products-and-platforms/products/gemini/wedding-planning-gemini",
     "kind": "blog"
   }
 ]

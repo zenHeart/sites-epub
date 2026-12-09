@@ -1769,6 +1769,22 @@
   },
   {
     "group": "Blog",
+    "title": "explore artifacts",
+    "md_url": "https://claude.com/resources/articles/explore-artifacts.md",
+    "html_url": "https://claude.com/resources/articles/explore-artifacts",
+    "route": "blog/explore-artifacts",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "microsoft purview sensitivity labels",
+    "md_url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels.md",
+    "html_url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+    "route": "blog/microsoft-purview-sensitivity-labels",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "claude tag generally available in slack",
     "md_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack.md",
     "html_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
@@ -1793,6 +1809,22 @@
   },
   {
     "group": "Blog",
+    "title": "our prs doubled every 45 days",
+    "md_url": "https://claude.dev/blog/our-prs-doubled-every-45-days",
+    "html_url": "https://claude.dev/blog/our-prs-doubled-every-45-days",
+    "route": "blog/our-prs-doubled-every-45-days",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "unhobbling agent harnesses",
+    "md_url": "https://claude.dev/blog/unhobbling-agent-harnesses",
+    "html_url": "https://claude.dev/blog/unhobbling-agent-harnesses",
+    "route": "blog/unhobbling-agent-harnesses",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "how anthropics engineers turn ideas into ai agents",
     "md_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents.md",
     "html_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
@@ -1813,38 +1845,6 @@
     "md_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws.md",
     "html_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
     "route": "blog/new-ways-to-build-with-claude-on-aws",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "claude managed agents for amazon bedrock",
-    "md_url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock.md",
-    "html_url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
-    "route": "blog/claude-managed-agents-for-amazon-bedrock",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "run claude on premises via AWS AI factories",
-    "md_url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories.md",
-    "html_url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
-    "route": "blog/run-claude-on-premises-via-AWS-AI-factories",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "claude projects beta on team and enterprise",
-    "md_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise.md",
-    "html_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-    "route": "blog/claude-projects-beta-on-team-and-enterprise",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "claude mythos 5 2 in aws govcloud",
-    "md_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud.md",
-    "html_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-    "route": "blog/claude-mythos-5-2-in-aws-govcloud",
     "kind": "blog"
   },
   {
@@ -2513,6 +2513,14 @@
   },
   {
     "group": "Blog",
+    "title": "claude managed agents for amazon bedrock",
+    "md_url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock.md",
+    "html_url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+    "route": "blog/claude-managed-agents-for-amazon-bedrock",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "claude managed agents memory",
     "md_url": "https://claude.com/resources/articles/claude-managed-agents-memory.md",
     "html_url": "https://claude.com/resources/articles/claude-managed-agents-memory",
@@ -2569,6 +2577,14 @@
   },
   {
     "group": "Blog",
+    "title": "claude mythos 5 2 in aws govcloud",
+    "md_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud.md",
+    "html_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+    "route": "blog/claude-mythos-5-2-in-aws-govcloud",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "claude now available in microsoft 365 copilot",
     "md_url": "https://claude.com/resources/articles/claude-now-available-in-microsoft-365-copilot.md",
     "html_url": "https://claude.com/resources/articles/claude-now-available-in-microsoft-365-copilot",
@@ -2621,6 +2637,14 @@
     "md_url": "https://claude.com/resources/articles/claude-powered-artifacts.md",
     "html_url": "https://claude.com/resources/articles/claude-powered-artifacts",
     "route": "blog/claude-powered-artifacts",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "claude projects beta on team and enterprise",
+    "md_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise.md",
+    "html_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+    "route": "blog/claude-projects-beta-on-team-and-enterprise",
     "kind": "blog"
   },
   {
@@ -3785,6 +3809,14 @@
   },
   {
     "group": "Blog",
+    "title": "run claude on premises via AWS AI factories",
+    "md_url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories.md",
+    "html_url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+    "route": "blog/run-claude-on-premises-via-AWS-AI-factories",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "running an ai native engineering org",
     "md_url": "https://claude.com/resources/articles/running-an-ai-native-engineering-org.md",
     "html_url": "https://claude.com/resources/articles/running-an-ai-native-engineering-org",
@@ -4197,22 +4229,6 @@
     "md_url": "https://claude.com/resources/articles/zero-trust-for-ai-agents.md",
     "html_url": "https://claude.com/resources/articles/zero-trust-for-ai-agents",
     "route": "blog/zero-trust-for-ai-agents",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "unhobbling agent harnesses",
-    "md_url": "https://claude.dev/blog/unhobbling-agent-harnesses",
-    "html_url": "https://claude.dev/blog/unhobbling-agent-harnesses",
-    "route": "blog/unhobbling-agent-harnesses",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "our prs doubled every 45 days",
-    "md_url": "https://claude.dev/blog/our-prs-doubled-every-45-days",
-    "html_url": "https://claude.dev/blog/our-prs-doubled-every-45-days",
-    "route": "blog/our-prs-doubled-every-45-days",
     "kind": "blog"
   },
   {

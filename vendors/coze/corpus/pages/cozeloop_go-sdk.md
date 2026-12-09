@@ -2,10 +2,10 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-本文指导你如何安装并使用扣子罗盘 Go SDK 进行 Trace 数据上报、Prompt 拉取等操作。 
+本文指导你如何安装并使用TRAE罗盘轻量版 Go SDK 进行 Trace 数据上报、Prompt 拉取等操作。 
 ## 准备工作 {#6a8a6113}
 ### 环境准备 {#eef3989e}
-扣子罗盘 Go SDK 适用于 Go 1.8 及以上版本。
+TRAE罗盘轻量版 Go SDK 适用于 Go 1.8 及以上版本。
 安装 Go SDK 之前，执行以下命令确认你已安装 1.8 及以上版本的 Go。 
 ```Go
 # 查看 Go 版本   
@@ -16,18 +16,18 @@ go version go 1.18.10 darwin/amd64
 ```
 
 ### SDK 授权 {#bc656170}
-在使用扣子罗盘 Go SDK 前，确保你已经完成了授权。详情请参考[SDK 鉴权](/cozeloop/authentication-for-sdk)。
-## 安装扣子罗盘 Go SDK {#c1646103}
-执行以下命令安装扣子罗盘 Go SDK。
+在使用TRAE罗盘轻量版 Go SDK 前，确保你已经完成了授权。详情请参考[SDK 鉴权](/cozeloop/authentication-for-sdk)。
+## 安装TRAE罗盘轻量版 Go SDK {#c1646103}
+执行以下命令安装TRAE罗盘轻量版 Go SDK。
 ```Go
 go get github.com/coze-dev/cozeloop-go
 ```
 
 默认直接安装最新版本的 SDK。如果你想使用历史版本，单击[此处](https://github.com/coze-dev/cozeloop-go/blob/main/CHANGLOG.md)查看历史版本记录和 README。
-## 初始化扣子罗盘 SDK {#d200b0f8}
-初始化扣子罗盘 Client 之后，才可以访问  SDK 提供的 API。
+## 初始化TRAE罗盘轻量版 SDK {#d200b0f8}
+初始化TRAE罗盘轻量版 Client 之后，才可以访问  SDK 提供的 API。
 初始化时推荐通过环境变量动态获取访问密钥，以免硬编码引发数据安全风险。 设置完成环境变量后，你可以直接访问 SDK API 实现相应功能。
-以下示例代码展示了如何使用扣子罗盘 SDK 创建并上报一个 Span。
+以下示例代码展示了如何使用TRAE罗盘轻量版 SDK 创建并上报一个 Span。
 :::tip 说明
 该示例中使用了 PAT 授权方式，在生产环境中推荐使用安全性更高的 OAuth 授权方式，详情参考[配置 OAuth JWT 授权](/cozeloop/authentication-for-sdk#997bf42b)。
 :::
@@ -85,20 +85,20 @@ func main() {
 
 ## 观测示例代码 {#6b5a289a}
 ### Eino {#4a8c980e}
-推荐使用 [Eino](https://github.com/cloudwego/eino) 框架进行 Go 语言 AI 应用的开发。扣子罗盘基于 Eino 的 callback 机制，提供了一键集成能力，能够自动完成 AI 应用的 Trace 数据上报。
+推荐使用 [Eino](https://github.com/cloudwego/eino) 框架进行 Go 语言 AI 应用的开发。TRAE罗盘轻量版基于 Eino 的 callback 机制，提供了一键集成能力，能够自动完成 AI 应用的 Trace 数据上报。
 #### 安装 Go SDK {#d64a1f6f}
 ```Go
 go get github.com/cloudwego/eino-ext/callbacks/cozeloop
 ```
 
 #### 示例代码 {#32ffd000}
-以下示例代码展示了如何在 Eino 框架中集成扣子罗盘 SDK，通过回调机制自动记录和追踪程序运行状态。
+以下示例代码展示了如何在 Eino 框架中集成TRAE罗盘轻量版 SDK，通过回调机制自动记录和追踪程序运行状态。
 
 1. 首先，通过环境变量的方式完成授权。
    该示例中使用了 PAT 授权方式，你可以使用 OAuth 方式进行授权。具体说明，请参考[SDK 鉴权](/cozeloop/authentication-for-sdk)。
-2. 创建扣子罗盘客户端。
+2. 创建TRAE罗盘轻量版客户端。
 3. 使用 `defer` 确保程序退出前正确关闭客户端。
-4. 创建扣子罗盘的回调处理器（handler）。
+4. 创建TRAE罗盘轻量版的回调处理器（handler）。
 5. 将处理器注册到 Eino 框架的全局回调系统中。
 
 ```Go
@@ -127,13 +127,13 @@ func main() {
 ```
 
 ### Low-Level API {#28780e38}
-你也可以通过扣子罗盘 SDK 提供的 low-level API，手动完成 Trace 数据的上报。
+你也可以通过TRAE罗盘轻量版 SDK 提供的 low-level API，手动完成 Trace 数据的上报。
 :::tip 说明
 Low-level API 是更底层的编程接口，提供基础功能的直接访问，需要开发者手动处理更多细节，但能实现更灵活的控制和定制化需求。
 :::
 #### Root Span 上报 {#c03e1ca1}
 在处理用户请求时，建议为每个请求创建一个完整的 Trace 链路：从服务入口处创建 root span，记录用户输入、系统响应和关键业务标识（如请求ID、用户ID等），便于后续进行链路追踪和性能分析。当请求处理完成时，调用 `Finish` 方法结束追踪。
-以下示例代码展示了如何使用扣子罗盘 SDK 创建一个完整的请求追踪链路（Trace）。
+以下示例代码展示了如何使用TRAE罗盘轻量版 SDK 创建一个完整的请求追踪链路（Trace）。
 ```Go
 import (
     "context"
@@ -170,7 +170,7 @@ func handler(ctx context.Context, input string) (string, error) {
 
 #### Model Span 上报 {#9ec0f814}
 模型调用往往是最关键的节点，在模型调用前后，上报 Model Span。`span_type`应该使用`model`，建议使用 `spec` 公共包中的 `ModelInput` 和 `ModelOutput` 记录input和output，以便在平台获得更好的体验。
-在进行模型调用时，建议创建专门的 Model Span 来追踪这个关键环节。以下示例代码展示了如何使用扣子罗盘 SDK 创建一个完整的模型调用追踪：
+在进行模型调用时，建议创建专门的 Model Span 来追踪这个关键环节。以下示例代码展示了如何使用TRAE罗盘轻量版 SDK 创建一个完整的模型调用追踪：
 
 1. 创建 Model Span 时使用`tracespec.VModelSpanType`作为类型标识。
 2. 记录模型调用的完整上下文：
@@ -287,23 +287,23 @@ func CustomFunc(ctx context.Context) error {
 ```
 
 ## Prompt 拉取示例代码 {#6fcda9a1}
-在使用 SDK 拉取 Prompt 前，需要在扣子罗盘的 Prompt 开发页面获取 Prompt Key 和版本号。
+在使用 SDK 拉取 Prompt 前，需要在TRAE罗盘轻量版的 Prompt 开发页面获取 Prompt Key 和版本号。
 :::tip 说明
 只支持获取已提交的 Prompt 配置。
 :::
 ![Image=2826x669](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/affe20efa44c471bb1d901e4e9bdb8af~tplv-goo7wpa0wc-image.image)
 ### Eino {#89cba151}
-扣子罗盘 SDK 提供的 Prompt 组件，支持 Prompt 拉取能力。该组件还支持与 Eino 框架无缝集成，为 Eino 框架提供 Prompt 的统一管理和版本控制。
+TRAE罗盘轻量版 SDK 提供的 Prompt 组件，支持 Prompt 拉取能力。该组件还支持与 Eino 框架无缝集成，为 Eino 框架提供 Prompt 的统一管理和版本控制。
 #### 安装 Go SDK {#c0fe6e6e}
 ```Go
 go get github.com/cloudwego/eino-ext/components/prompt/cozeloop
 ```
 
 #### 示例代码 {#aed29f2e}
-以下示例代码展示了如何通过扣子罗盘 Go SDK 使用 PromptHub 能力。 
+以下示例代码展示了如何通过TRAE罗盘轻量版 Go SDK 使用 PromptHub 能力。 
 
 1. 通过环境变量的方式完成授权。具体说明，请参考[SDK 鉴权](/cozeloop/authentication-for-sdk)。
-2. 初始化扣子罗盘客户端。
+2. 初始化TRAE罗盘轻量版客户端。
 3. 创建 PromptHub 组件。
 4. 通过直接调用方式和 Graph 编排方式来使用 PromptHub 组件格式化提示词。
 
@@ -401,7 +401,7 @@ func main() {
 ```
 
 ### Low-Level API {#2d310aa1}
-扣子罗盘 SDK 提供接口来拉取在扣子罗盘中创建并提交的 Prompt。通过 `GetPrompt` 方法可以获取指定 Key 的 Prompt（支持指定版本），然后使用 `PromptFormat` 方法完成变量替换。启用 PromptTrace 功能后，SDK 会自动记录 Prompt 的获取和渲染过程，便于后续分析和优化。
+TRAE罗盘轻量版 SDK 提供接口来拉取在TRAE罗盘轻量版中创建并提交的 Prompt。通过 `GetPrompt` 方法可以获取指定 Key 的 Prompt（支持指定版本），然后使用 `PromptFormat` 方法完成变量替换。启用 PromptTrace 功能后，SDK 会自动记录 Prompt 的获取和渲染过程，便于后续分析和优化。
 以下是 Prompt 上报的示例代码。
 ```Go
 import (
@@ -426,7 +426,7 @@ func GetPrompt(ctx context.Context, params map[string]any) ([]*entity.Message, e
 ```
 
 ## 更多示例 {#30764511}
-扣子罗盘 Go SDK 提供多种授权方式、常见使用方式的示例代码，便于开发者直接参考使用。 更多示例，访问 [Github](https://github.com/coze-dev/cozeloop-go/tree/main/examples)。
+TRAE罗盘轻量版 Go SDK 提供多种授权方式、常见使用方式的示例代码，便于开发者直接参考使用。 更多示例，访问 [Github](https://github.com/coze-dev/cozeloop-go/tree/main/examples)。
 <!-- @cols-width: 121,279,462 -->
 | | | | \
 |**模块** |**示例文件** |**说明** |
@@ -436,11 +436,11 @@ func GetPrompt(ctx context.Context, params map[string]any) ([]*entity.Message, e
 |^^| | | \
 | |[oauth_jwt.go](https://github.com/coze-dev/cozeloop-go/blob/main/examples/init/oauth_jwt/oauth_jwt.go) |通过 OAuth JWT 方式实现授权。  |
 | | | | \
-|Prompt |[prompt_hub.go](https://github.com/coze-dev/cozeloop-go/blob/main/examples/prompt/prompt_hub.go) |拉取扣子罗盘空间内的 Prompt，并进行变量替换。 |
+|Prompt |[prompt_hub.go](https://github.com/coze-dev/cozeloop-go/blob/main/examples/prompt/prompt_hub.go) |拉取TRAE罗盘轻量版空间内的 Prompt，并进行变量替换。 |
 |^^| | | \
-| |[prompt_hub_jinja.go](https://github.com/coze-dev/cozeloop-go/blob/main/examples/prompt/advance/prompt_hub_jinja.go) |拉取扣子罗盘空间内的使用 Jinja2 模版的 Prompt，并进行变量替换。 |
+| |[prompt_hub_jinja.go](https://github.com/coze-dev/cozeloop-go/blob/main/examples/prompt/advance/prompt_hub_jinja.go) |拉取TRAE罗盘轻量版空间内的使用 Jinja2 模版的 Prompt，并进行变量替换。 |
 |^^| | | \
-| |[prompt_hub_multipart.go](https://github.com/coze-dev/cozeloop-go/blob/main/examples/prompt/prompt_hub_multipart/prompt_hub_multipart.go) |拉取扣子罗盘空间内的 Prompt，并注入多模态变量。 |
+| |[prompt_hub_multipart.go](https://github.com/coze-dev/cozeloop-go/blob/main/examples/prompt/prompt_hub_multipart/prompt_hub_multipart.go) |拉取TRAE罗盘轻量版空间内的 Prompt，并注入多模态变量。 |
 | | | | \
 |Trace |[simple.go](https://github.com/coze-dev/cozeloop-go/blob/main/examples/trace/simple/simple.go) |实现最基本的 Trace 数据上报。 |
 |^^| | | \

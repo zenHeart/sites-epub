@@ -2,13 +2,13 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-在开发 AI 应用过程中，编写高质量的提示词（Prompt）是重要任务之一。合理的提示词设计和模型配置，可以充分发挥模型的潜力，实现更智能、更灵活的应用场景。扣子罗盘提供了系统化能力帮助你快速编写并调试提示词，以满足业务需求。
+在开发 AI 应用过程中，编写高质量的提示词（Prompt）是重要任务之一。合理的提示词设计和模型配置，可以充分发挥模型的潜力，实现更智能、更灵活的应用场景。TRAE罗盘轻量版提供了系统化能力帮助你快速编写并调试提示词，以满足业务需求。
 
 > * 本文中的模型指代大语言模型。
 > * 本文中使用的输出示例由豆包模型返回，仅供参考。
 
 # 流程介绍 {#aa9e5abb}
-扣子罗盘提供了完整的提示词开发流程：
+TRAE罗盘轻量版提供了完整的提示词开发流程：
 
 1. **创建提示词**：首先，你需要在指定空间下创建一个提示词。
 2. **设计和编写提示**词：接下来，使用 Prompt 模板来构建适用于不同应用场景（例如分类、总结、问答等）的提示词。
@@ -16,11 +16,11 @@
 4. **发布提示词**：最后，提交调试后的提示词，保存版本记录。后续，可针对不同版本的提示词进行评测或通过 SDK 获取提示词配置。
 
 # 步骤一：创建 Prompt {#c2616b09}
-首先，你需要创建一个 Prompt。 你可以选择自定义创建，也可以基于扣子罗盘提供的提示词模板创建，两种方式都能帮助你快速开启提示词的开发工作。 
+首先，你需要创建一个 Prompt。 你可以选择自定义创建，也可以基于TRAE罗盘轻量版提供的提示词模板创建，两种方式都能帮助你快速开启提示词的开发工作。 
 ## 自定义创建 {#a4ca2a1f}
 如果你希望创建一个空的 Prompt，从零开始编写自己的 Prompt，可以在创建 Prompt 时选择自定义创建。操作步骤如下：
 
-1. 登录[扣子罗盘](https://loop.coze.cn/console)，然后在左侧导航栏，选择 **Prompt 工程 >** **Prompt** **开发**。
+1. 登录[TRAE罗盘轻量版](https://loop.coze.cn/console)，然后在左侧导航栏，选择 **Prompt 工程 >** **Prompt** **开发**。
 2. 在打开的 **Prompt 开发**页面，单击 **+ 创建Prompt > 自定义创建**。
    ![Image=2884x527](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/12719ff0195e41c4a12ddda90776ba37~tplv-goo7wpa0wc-image.image)
 3. 在 **创建 Prompt** 对话框，输入 Prompt 的 Key、名称和描述，然后单击**确认**。
@@ -31,13 +31,13 @@
    ![Image=383x194](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/d8abb31df7974f4d8bd087f4c1ee095c~tplv-goo7wpa0wc-image.image)
 
 ## 基于模板创建 {#b384dc58}
-为便于开发者快速创建常见场景的 Prompt，扣子罗盘提供了 Prompt 模板，涵盖数据分析、营销文案等多种行业和应用场景，你可以根据实际需求选择合适的模板来创建 Prompt。 
+为便于开发者快速创建常见场景的 Prompt，TRAE罗盘轻量版提供了 Prompt 模板，涵盖数据分析、营销文案等多种行业和应用场景，你可以根据实际需求选择合适的模板来创建 Prompt。 
 参考以下步骤，基于模板创建 Prompt。
 
-1. 登录[扣子罗盘](https://loop.coze.cn/console)，然后在左侧导航栏，选择 **Prompt 工程 >** **Prompt** **开发**。
+1. 登录[TRAE罗盘轻量版](https://loop.coze.cn/console)，然后在左侧导航栏，选择 **Prompt 工程 >** **Prompt** **开发**。
 2. 在打开的 **Prompt 开发**页面，单击 **+ 创建Prompt > 基于模板创建**。
 3. 在 Prompt 模板列表中选择一个 Prompt，单击**使用**。
-   扣子罗盘将使用该模板为你创建一个新的 Prompt，并引导你填写基础信息。
+   TRAE罗盘轻量版将使用该模板为你创建一个新的 Prompt，并引导你填写基础信息。
    ![Image=460x319](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/9a02d3cf87d64f63972014e867fe1ada~tplv-goo7wpa0wc-image.image)
    如果发现感兴趣的模板，单击**预览**即可快速查看 Prompt 模板内容、并且快速调试 Prompt 效果。如果模板符合你的需求，在调试区域右上角单击**快捷创建**，即可使用这个模板创建一个新的 Prompt。
    ![Image=423x220](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/f0ca2171467f431dbacd759b567e2cb1~tplv-goo7wpa0wc-image.image)
@@ -46,11 +46,11 @@
 完成 Prompt 创建后，你将进入到 **Prompt 开发**页面。在这里，你需要设计和编写 Prompt。你可以在 Prompt 模板区域，编写 Prompt内容。
 Prompt 模板默认为 Normal 模式的系统提示词（System Prompt），你也可以切换模板模式。系统提示词定义模型的全局规则，用于指导模型的整体行为。例如，角色设定、任务边界、输出的格式要求等。你也可以输入一段简短的 Prompt，由 AI 帮你优化。
 ![Image=837x384](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/694a1b2cc3764d47898d45fd76919dfc~tplv-goo7wpa0wc-image.image)
-此外，扣子罗盘还提供多种 Prompt 编排能力，帮助你快速完成高质量的 Prompt 编写，例如：
+此外，TRAE罗盘轻量版还提供多种 Prompt 编排能力，帮助你快速完成高质量的 Prompt 编写，例如：
 
 * **Prompt 模板**： Prompt 模板是一种格式化结构，用于组织提示词。它通过固定指令格式、动态变量占位符和上下文规则，确保模型在不同任务中生成一致且可控的输出。
-* **模型配置**：扣子罗盘提供业内领先的多种模型供你选择，支持调整模型配置以控制输出风格和内容长度。
-* **函数调用**：对于支持使用工具的模型，扣子罗盘支持配置函数，模拟函数调用过程，方便更好地评估提示词效果。
+* **模型配置**：TRAE罗盘轻量版提供业内领先的多种模型供你选择，支持调整模型配置以控制输出风格和内容长度。
+* **函数调用**：对于支持使用工具的模型，TRAE罗盘轻量版支持配置函数，模拟函数调用过程，方便更好地评估提示词效果。
 
 详细说明，可参考[编写提示词](/cozeloop/prompt)。
 # 步骤三：调试 Prompt 效果 {#c6bbae43}
@@ -103,4 +103,4 @@ Prompt 模板默认为 Normal 模式的系统提示词（System Prompt），你�
 
 * 对 Prompt 效果进行评估，参考[评测入门教程](/cozeloop/evaluation-quick-start)。
 * 实时观测 Prompt 消息链路，参考[查看 Trace 数据](/cozeloop/trace-data)。
-* 接入扣子罗盘 SDK，获取 Prompt 配置。参考[SDK 概述](/cozeloop/sdk)。
+* 接入TRAE罗盘轻量版 SDK，获取 Prompt 配置。参考[SDK 概述](/cozeloop/sdk)。

@@ -175,6 +175,7 @@ Use this as a compact map of ChatGPT docs for Codex. Each page has a Markdown tw
 - [Codex environments](https://learn.chatgpt.com/docs/environments/modes.md): Choose where a Codex chat runs and how its files stay isolated
 - [Local environments](https://learn.chatgpt.com/docs/environments/local-environment.md): Configure common actions and setup scripts for worktrees
 - [Run Codex with an NFS home directory](https://learn.chatgpt.com/docs/environments/network-file-systems.md): Configure a shared Codex home for interactive work across Linux hosts.
+- [Set up a dev box](https://learn.chatgpt.com/docs/environments/dev-box.md): Connect Codex to a persistent remote development host over SSH, using a private Amazon EC2 instance as an example.
 - [Worktrees](https://learn.chatgpt.com/docs/environments/git-worktrees.md): Use Git worktrees in Codex to run chats in parallel
 
 ## Extend

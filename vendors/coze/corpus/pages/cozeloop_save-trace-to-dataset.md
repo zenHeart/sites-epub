@@ -3,11 +3,11 @@
 > Use this file to discover all available pages before exploring further.
 
 在 AI 应用场景中，离线评测往往难以全部覆盖线上用户真实的问题场景，需要回流线上用户的真实请求数据，补充评测集或训练集，用于 AI 应用、Prompt 策略或模型的效果评测，便于后续的效果优化迭代。
-扣子罗盘支持将 Trace 数据手动沉淀到评测集，提升数据质量，便于后续开展评测实验，优化 AI 应用表现。例如将线上真实的高质量问答对数据，沉淀为基准评测集；将评测分数低、耗时长、耗费 Tokens 多、应用输出不符合预期等类型的 Badcase，分类沉淀为问题数据集。高质量的基准评测集后续可用于验证新版本应用的效果。
+TRAE罗盘轻量版支持将 Trace 数据手动沉淀到评测集，提升数据质量，便于后续开展评测实验，优化 AI 应用表现。例如将线上真实的高质量问答对数据，沉淀为基准评测集；将评测分数低、耗时长、耗费 Tokens 多、应用输出不符合预期等类型的 Badcase，分类沉淀为问题数据集。高质量的基准评测集后续可用于验证新版本应用的效果。
 :::tip 说明
 回流观测数据之前，应确认：
 
-* 你的 AI 应用已接入扣子罗盘，并上报了观测数据，详细配置方式可参考[数据上报概述](/cozeloop/trace_integrate)。
+* 你的 AI 应用已接入TRAE罗盘轻量版，并上报了观测数据，详细配置方式可参考[数据上报概述](/cozeloop/trace_integrate)。
 * 可在观测页面查看到观测数据，详细操作步骤可参考[查看 Trace 数据](/cozeloop/trace-data)。
 :::
 ## 使用限制 {#bc49a749}
@@ -27,7 +27,7 @@
 
 ## 步骤一：选择 Trace 数据 {#87351cfd}
 
-1. 访问[扣子罗盘](https://loop.coze.cn)，并使用扣子账号登录。
+1. 访问[TRAE罗盘轻量版](https://loop.coze.cn)，并使用扣子账号登录。
 2. 在左侧导航栏顶部，选择一个工作空间。
 3. 在左侧导航栏，选择**观测 > Trace**，并使用过滤器筛选出 Trace 数据。
 4. 在页面右上角单击**添加到评测集**。
@@ -91,7 +91,7 @@
 
 * 希望回流`input.query.content`信息，只需要输入`input.query.content` 即可回流。
 * 除回流`Input.name`信息外，还希望回流`Input`里的`description`信息和`Tags`里的`tokens`信息，只需要新增字段映射行，分别输入`Input.description`和`Tags.tokens` 即可。
-   扣子罗盘支持模糊搜索，输入关键词时系统会自动查找相关的字段。当然，你也可以指定一个不在样本 span 中的新字段，但是配置时无法预览 value 值。
+   TRAE罗盘轻量版支持模糊搜索，输入关键词时系统会自动查找相关的字段。当然，你也可以指定一个不在样本 span 中的新字段，但是配置时无法预览 value 值。
 
 ![Image=1092x855](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/ac321003481247d3ad75d8ab0d74420c~tplv-goo7wpa0wc-image.image)
 

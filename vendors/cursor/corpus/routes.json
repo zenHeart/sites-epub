@@ -433,7 +433,7 @@
   },
   {
     "group": "Cursor: Cloud Agents",
-    "title": "Cloud Agents \u2014 Setup",
+    "title": "Cloud Agents \u2014 Cloud environments",
     "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/setup.md",
     "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/setup",
     "route": "docs/cloud-agent/setup",
@@ -441,10 +441,58 @@
   },
   {
     "group": "Cursor: Cloud Agents",
-    "title": "Cloud Agents \u2014 Builds",
+    "title": "Cloud Agents \u2014 Cloud environments \u2014 Configuration in code",
+    "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/configuration-in-code.md",
+    "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/configuration-in-code",
+    "route": "docs/cloud-agent/configuration-in-code",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Cloud Agents",
+    "title": "Cloud Agents \u2014 Cloud environments \u2014 Base configuration",
+    "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/base-configuration.md",
+    "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/base-configuration",
+    "route": "docs/cloud-agent/base-configuration",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Cloud Agents",
+    "title": "Cloud Agents \u2014 Cloud environments \u2014 Builds",
     "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/builds.md",
     "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/builds",
     "route": "docs/cloud-agent/builds",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Cloud Agents",
+    "title": "Cloud Agents \u2014 Cloud environments \u2014 Incremental builds",
+    "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/builds/incremental.md",
+    "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/builds/incremental",
+    "route": "docs/cloud-agent/builds/incremental",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Cloud Agents",
+    "title": "Cloud Agents \u2014 Cloud environments \u2014 Windows Cloud Agents",
+    "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/windows.md",
+    "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/windows",
+    "route": "docs/cloud-agent/windows",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Cloud Agents",
+    "title": "Cloud Agents \u2014 Cloud environments \u2014 Docker image",
+    "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/docker-image.md",
+    "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/docker-image",
+    "route": "docs/cloud-agent/docker-image",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Cloud Agents",
+    "title": "Cloud Agents \u2014 Cloud environments \u2014 Settings",
+    "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/settings.md",
+    "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/settings",
+    "route": "docs/cloud-agent/settings",
     "kind": "doc"
   },
   {
@@ -545,6 +593,14 @@
   },
   {
     "group": "Cursor: Cloud Agents",
+    "title": "Cloud Agents \u2014 Security \u2014 VPN configuration",
+    "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/vpn.md",
+    "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/vpn",
+    "route": "docs/cloud-agent/vpn",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Cloud Agents",
     "title": "Cloud Agents \u2014 Security \u2014 OIDC tokens",
     "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/identity.md",
     "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/identity",
@@ -605,14 +661,6 @@
     "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/worker-reference.md",
     "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/worker-reference",
     "route": "docs/cloud-agent/self-hosted/worker-reference",
-    "kind": "doc"
-  },
-  {
-    "group": "Cursor: Cloud Agents",
-    "title": "Cloud Agents \u2014 Settings",
-    "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/settings.md",
-    "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/settings",
-    "route": "docs/cloud-agent/settings",
     "kind": "doc"
   },
   {

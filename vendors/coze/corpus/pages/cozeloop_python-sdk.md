@@ -2,10 +2,10 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-本文指导你如何安装并使用扣子罗盘 Python SDK 进行数据上报。
+本文指导你如何安装并使用TRAE罗盘轻量版 Python SDK 进行数据上报。
 ## 准备工作 {#2a83012a}
 ### 环境准备 {#d60d9e0e}
-扣子罗盘 Python SDK 适用于 Python 3.8 及以上版本。
+TRAE罗盘轻量版 Python SDK 适用于 Python 3.8 及以上版本。
 安装 Python SDK 之前，执行以下命令确认你已安装 3.8 及以上版本的 Python。  
 ```Python
 # 查看 Python 版本   
@@ -16,18 +16,18 @@ Python 3.8.2
 ```
 
 ### SDK 鉴权 {#407c3d50}
-在使用扣子罗盘 Python SDK 前，确保你已经完成了授权。详情请参考[SDK 鉴权](/cozeloop/authentication-for-sdk)。
-## 安装扣子罗盘 Python SDK {#64b3ff38}
-执行以下命令安装扣子罗盘 Python SDK。
+在使用TRAE罗盘轻量版 Python SDK 前，确保你已经完成了授权。详情请参考[SDK 鉴权](/cozeloop/authentication-for-sdk)。
+## 安装TRAE罗盘轻量版 Python SDK {#64b3ff38}
+执行以下命令安装TRAE罗盘轻量版 Python SDK。
 ```Python
 pip install cozeloop
 ```
 
 默认直接安装最新版本的 SDK。如果你想使用历史版本，单击[此处](https://github.com/coze-dev/cozeloop-go/blob/main/CHANGLOG.md)查看历史版本记录和 README。
-## 初始化扣子罗盘 SDK {#21ffff9c}
-初始化扣子罗盘 Client 之后，才可以访问  SDK 提供的 API。
+## 初始化TRAE罗盘轻量版 SDK {#21ffff9c}
+初始化TRAE罗盘轻量版 Client 之后，才可以访问  SDK 提供的 API。
 初始化时推荐通过环境变量动态获取访问密钥，以免硬编码引发数据安全风险。 设置完成环境变量后，你可以直接访问 SDK API 实现相应功能。
-以下示例代码展示了如何使用扣子罗盘 SDK创建并上报一个 Span。
+以下示例代码展示了如何使用TRAE罗盘轻量版 SDK创建并上报一个 Span。
 :::tip 说明
 该示例中使用了 PAT 授权方式，在生产环境中推荐使用安全性更高的 OAuth 授权方式，详情参考[配置 OAuth JWT 授权](/cozeloop/authentication-for-sdk#997bf42b)。
 :::
@@ -74,8 +74,8 @@ if __name__ == "__main__":
 
 ## 示例代码 {#9c527779}
 ### Langchain  {#b89b9e44}
-扣子罗盘基于 Langchain 的 callback 机制，提供了一键集成能力，能够自动完成 Trace 数据的上报。
-以下示例展示了如何在 LangChain 的 LCEL 模式中无缝集成扣子罗盘的 Trace 功能，实现对 AI 模型调用的监控和分析。
+TRAE罗盘轻量版基于 Langchain 的 callback 机制，提供了一键集成能力，能够自动完成 Trace 数据的上报。
+以下示例展示了如何在 LangChain 的 LCEL 模式中无缝集成TRAE罗盘轻量版的 Trace 功能，实现对 AI 模型调用的监控和分析。
 ```Python
 import os
 
@@ -196,13 +196,13 @@ Trace效果：
 
 更多示例可以参考：https://github.com/coze-dev/cozeloop-python/tree/main/examples/trace/annotation
 ### Low-Level API {#d1787f13}
-你也可以通过扣子罗盘 SDK提供的 low-level API，手动完成 Prompt 拉取和 Trace 数据的上报。
+你也可以通过TRAE罗盘轻量版 SDK提供的 low-level API，手动完成 Prompt 拉取和 Trace 数据的上报。
 :::tip 说明
 Low-level API 是更底层的编程接口，提供基础功能的直接访问，需要开发者手动处理更多细节，但能实现更灵活的控制和定制化需求。
 :::
 #### Root Span 上报 {#2d93c8ac}
 在处理用户请求时，建议为每个请求创建一个完整的 Trace 链路：从服务入口处创建 root span，记录用户输入、系统响应和关键业务标识（如请求ID、用户ID等），便于后续进行链路追踪和性能分析。当请求处理完成时，调用 `Finish` 方法结束追踪。
-以下示例代码展示了如何使用扣子罗盘 SDK创建一个完整的请求追踪链路（Trace）。
+以下示例代码展示了如何使用TRAE罗盘轻量版 SDK创建一个完整的请求追踪链路（Trace）。
 ```Python
 import cozeloop
 
@@ -234,12 +234,12 @@ def handler(input: str) -> str:
 ```
 
 #### Prompt 拉取 {#d2e5ccf0}
-在使用 SDK 拉取 Prompt 前，需要在扣子罗盘的 Prompt 开发页面获取 Prompt Key 和版本号。
+在使用 SDK 拉取 Prompt 前，需要在TRAE罗盘轻量版的 Prompt 开发页面获取 Prompt Key 和版本号。
 :::tip 说明
 只支持获取已提交的 Prompt 配置。
 :::
 ![Image=2826x669](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/affe20efa44c471bb1d901e4e9bdb8af~tplv-goo7wpa0wc-image.image)
-扣子罗盘 SDK 提供接口来拉取在扣子罗盘中创建并提交的 Prompt。通过 `GetPrompt` 方法可以获取指定 Key 的 Prompt（支持指定版本），然后使用 `PromptFormat` 方法完成变量替换。启用 PromptTrace 功能后，SDK 会自动记录 Prompt 的获取和渲染过程，便于后续分析和优化。
+TRAE罗盘轻量版 SDK 提供接口来拉取在TRAE罗盘轻量版中创建并提交的 Prompt。通过 `GetPrompt` 方法可以获取指定 Key 的 Prompt（支持指定版本），然后使用 `PromptFormat` 方法完成变量替换。启用 PromptTrace 功能后，SDK 会自动记录 Prompt 的获取和渲染过程，便于后续分析和优化。
 以下是 Prompt 上报的示例代码。
 ```Python
 from typing import Dict, Any, List
@@ -267,7 +267,7 @@ def get_prompt(params: Dict[str, Any]) -> List[entities.Message]:
 
 #### Model Span 上报 {#3ff3d860}
 模型调用往往是最关键的节点，在模型调用前后，上报 Model Span。`span_type`应该使用`model`，建议使用 `spec` 公共包中的 `ModelInput` 和 `ModelOutput` 记录input和output，以便在平台获得更好的体验。
-在进行模型调用时，建议创建专门的 Model Span 来追踪这个关键环节。以下示例代码展示了如何使用扣子罗盘 SDK创建一个完整的模型调用追踪：
+在进行模型调用时，建议创建专门的 Model Span 来追踪这个关键环节。以下示例代码展示了如何使用TRAE罗盘轻量版 SDK创建一个完整的模型调用追踪：
 
 1. 创建 Model Span 时使用`tracespec.VModelSpanType`作为类型标识。
 2. 记录模型调用的完整上下文：
@@ -387,11 +387,11 @@ CozeLoop Python SDK 提供多种授权方式、常见使用方式的示例代码
 |^^| | | \
 | |[oauth_jwt.py](https://github.com/coze-dev/cozeloop-python/blob/main/examples/init/oauth_jwt.py) |通过 OAuth JWT 方式实现授权。  |
 | | | | \
-|Prompt |[prompt_hub.py ](https://github.com/coze-dev/cozeloop-python/blob/main/examples/prompt/prompt_hub.py) |拉取扣子罗盘空间内的 Prompt，并进行变量替换。 |
+|Prompt |[prompt_hub.py ](https://github.com/coze-dev/cozeloop-python/blob/main/examples/prompt/prompt_hub.py) |拉取TRAE罗盘轻量版空间内的 Prompt，并进行变量替换。 |
 |^^| | | \
-| |[prompt_hub_with_jinja.py](https://github.com/coze-dev/cozeloop-python/blob/main/examples/prompt/advance/prompt_hub_with_jinja.py) |拉取扣子罗盘空间内的使用 Jinja2 模版的 Prompt，并进行变量替换。 |
+| |[prompt_hub_with_jinja.py](https://github.com/coze-dev/cozeloop-python/blob/main/examples/prompt/advance/prompt_hub_with_jinja.py) |拉取TRAE罗盘轻量版空间内的使用 Jinja2 模版的 Prompt，并进行变量替换。 |
 |^^| | | \
-| |[prompt_hub_with_multipart.py](https://github.com/coze-dev/cozeloop-python/blob/main/examples/prompt/prompt_hub/prompt_hub_with_multipart.py) |拉取扣子罗盘空间内的 Prompt，并注入多模态变量。 |
+| |[prompt_hub_with_multipart.py](https://github.com/coze-dev/cozeloop-python/blob/main/examples/prompt/prompt_hub/prompt_hub_with_multipart.py) |拉取TRAE罗盘轻量版空间内的 Prompt，并注入多模态变量。 |
 | | | | \
 |Trace |\
 | |[simple.py](https://github.com/coze-dev/cozeloop-python/blob/main/examples/trace/simple.py) |实现最基本的 Trace 数据上报。 |

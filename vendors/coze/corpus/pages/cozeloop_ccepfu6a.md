@@ -2,14 +2,14 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-本文介绍如何使用 OpenTelemetry 协议将 [AutoGen](https://microsoft.github.io/autogen/stable/) 的 Trace 数据自动上报到扣子罗盘。
+本文介绍如何使用 OpenTelemetry 协议将 [AutoGen](https://microsoft.github.io/autogen/stable/) 的 Trace 数据自动上报到TRAE罗盘轻量版。
 # 功能介绍 {#feature_intro}
-AutoGen 是微软推出的一个用于构建 LLM 应用的框架，支持多个 Agent 之间的对话与协作。结合 OpenInference SDK 和 OpenTelemetry SDK，你可以全面追踪 AutoGen 应用的运行状态，包括 Agent 交互、工具调用等。Trace 数据将以标准 OpenTelemetry Trace 格式上报至扣子罗盘平台，实现完整的可观测性监控。
+AutoGen 是微软推出的一个用于构建 LLM 应用的框架，支持多个 Agent 之间的对话与协作。结合 OpenInference SDK 和 OpenTelemetry SDK，你可以全面追踪 AutoGen 应用的运行状态，包括 Agent 交互、工具调用等。Trace 数据将以标准 OpenTelemetry Trace 格式上报至TRAE罗盘轻量版平台，实现完整的可观测性监控。
 # 准备工作 {#preparation}
 你需要先安装以下 Python 库：
 
 * **autogen**：AutoGen 核心库。
-* **opentelemetry-sdk**：OpenTelemetry Python SDK，用于向扣子罗盘上报符合 OpenTelemetry 标准的 Trace 数据。
+* **opentelemetry-sdk**：OpenTelemetry Python SDK，用于向TRAE罗盘轻量版上报符合 OpenTelemetry 标准的 Trace 数据。
    :::tip 说明
    OpenTelemetry Python SDK 要求 Python 必须是 3.9.0 或更高版本。
    :::
@@ -27,7 +27,7 @@ pip install openinference-instrumentation-openai
 
 # 操作步骤 {#fe212827}
 ## 步骤一：配置环境变量 {#step1}
-在上报 Trace 数据前，你需要正确配置环境变量，以确保 Trace 数据能够正确发送到指定的扣子罗盘空间中。环境变量配置格式及说明如下：
+在上报 Trace 数据前，你需要正确配置环境变量，以确保 Trace 数据能够正确发送到指定的TRAE罗盘轻量版空间中。环境变量配置格式及说明如下：
 ```Python
 OTEL_EXPORTER_OTLP_HEADERS=cozeloop-workspace-id={扣子罗盘工作空间ID},Authorization=Bearer {个人访问令牌或服务访问令牌}
 OTEL_EXPORTER_OTLP_TRACES_ENDPOINT=https://api.coze.cn/v1/loop/opentelemetry/v1/traces
@@ -43,8 +43,8 @@ OPENAI_MODEL_NAME=***
 | | | \
 |OTEL_EXPORTER_OTLP_HEADERS |OpenTelemetry SDK 数据上报的认证头信息，包括以下参数： |\
 | | |\
-| |* **cozeloop-workspace-id**：扣子罗盘的工作空间 ID。获取方法参考 [获取扣子罗盘空间 ID](/cozeloop/get_workspace_id_and_token)。 |\
-| |* **Authorization**：扣子罗盘的个人访问令牌或服务访问令牌，获取方法参考 [配置个人访问令牌](/cozeloop/authentication-for-sdk#05d27a86) 或 [配置服务访问令牌](/cozeloop/authentication-for-sdk#83f924a1)。 |
+| |* **cozeloop-workspace-id**：TRAE罗盘轻量版的工作空间 ID。获取方法参考 [获取TRAE罗盘轻量版空间 ID](/cozeloop/get_workspace_id_and_token)。 |\
+| |* **Authorization**：TRAE罗盘轻量版的个人访问令牌或服务访问令牌，获取方法参考 [配置个人访问令牌](/cozeloop/authentication-for-sdk#05d27a86) 或 [配置服务访问令牌](/cozeloop/authentication-for-sdk#83f924a1)。 |
 | | | \
 |OTEL_EXPORTER_OTLP_TRACES_ENDPOINT |OpenTelemetry SDK 的数据上报地址，固定为 `https://api.coze.cn/v1/loop/opentelemetry/v1/traces`。 |
 | | | \
@@ -55,8 +55,8 @@ OPENAI_MODEL_NAME=***
 |OPENAI_MODEL_NAME |模型名称，例如 `openai/doubao-1-5-pro-256k-250115`。使用模型提供方作为前缀，例如 `openai/`。 |
 
 ## 步骤二：上报 Trace {#step2}
-你可以结合使用 OpenInference Python SDK 与 OpenTelemetry Python SDK，将 Agent 的 Trace 数据上报至扣子罗盘。
-下方的示例代码演示如何通过 OpenInference Python SDK 追踪 Agent 的运行状态并生成符合 OpenTelemetry 标准的 Trace 数据，然后使用 OpenTelemetry Python SDK 将 Trace 数据上报到扣子罗盘。
+你可以结合使用 OpenInference Python SDK 与 OpenTelemetry Python SDK，将 Agent 的 Trace 数据上报至TRAE罗盘轻量版。
+下方的示例代码演示如何通过 OpenInference Python SDK 追踪 Agent 的运行状态并生成符合 OpenTelemetry 标准的 Trace 数据，然后使用 OpenTelemetry Python SDK 将 Trace 数据上报到TRAE罗盘轻量版。
 ```Python
 import os
 from opentelemetry import trace
@@ -152,7 +152,7 @@ OpenInference Python SDK 会自动生成符合 [OpenInference 标准](https://ar
 ```
 
 ## 步骤三：查看 Trace {#73a00648}
-上报 Trace 数据后，你可以在[扣子罗盘](https://loop.coze.cn/)的 **Trace** 页面，找到并查看 Agent 上报的 Trace 数据。
+上报 Trace 数据后，你可以在[TRAE罗盘轻量版](https://loop.coze.cn/)的 **Trace** 页面，找到并查看 Agent 上报的 Trace 数据。
 <div style="text-align: center"><img src="https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/952eaad39ff44e039a127a1aa74cd050~tplv-goo7wpa0wc-image.image" width="3006px" height="1766px" /></div>
 
 # 示例地址 {#b40e14c1}

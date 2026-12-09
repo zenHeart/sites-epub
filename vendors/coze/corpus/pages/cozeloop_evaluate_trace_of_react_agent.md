@@ -2,7 +2,7 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-扣子罗盘现已支持自动化采样并实时评测 Trace 数据，实现 Agent 的线上质量监控、迭代效果比对，提升评测集的数据质量。如果你已经基于扣子开发平台或 Eino 等全码开发框架构建了较为成熟的 Agent，并希望对 Agent 进行更加精细、全面的效果度量、调优指导，使 Agent 达到更优秀、更稳定效果，你可以为 Agent 配置自动化 Trace 评测任务。
+TRAE罗盘轻量版现已支持自动化采样并实时评测 Trace 数据，实现 Agent 的线上质量监控、迭代效果比对，提升评测集的数据质量。如果你已经基于扣子开发平台或 Eino 等全码开发框架构建了较为成熟的 Agent，并希望对 Agent 进行更加精细、全面的效果度量、调优指导，使 Agent 达到更优秀、更稳定效果，你可以为 Agent 配置自动化 Trace 评测任务。
 本文档介绍基于 Trace 自动评测 Agent 的常见评测维度、各场景的配置建议。
 ## 背景信息 {#d52cd91d}
 ### 什么是通用 AI Agent {#c0a6d601}
@@ -15,13 +15,13 @@ AI Agent 是一个具有感知、决策和执行能力的系统，能够在复�
 ### 业务场景中的 Agent {#c9603998}
 上述 Agent 的定义是衡量系统智能化程度的一个标准，在实际的 AI Agent 能力落地实践中，伴随着人与AI的协作方式不同，会产生智能化程度高低不同的 Agent，在 Agent 自驱性、自主性、适应性上存在不同程度的人的介入。对应的 Agent 实际产物多种多样，如扣子工作流、智能体、或基于 Eino 等全码框架构建的包含 LLM 的业务系统。
 ### Agent 评测 {#30394e8d}
-扣子罗盘结合 Agent 定义，针对多种产物形态中调用轨迹、任务完成度等核心不变的部分，面向开发者提供了一种 Agent 评测的实践方法，即基于 Trace 自动评测 Agent。
-应用上线后，在上报的大量 Trace 数据中，人工进行查看、筛选、回流将变得繁琐与不现实，扣子罗盘支持用户基于 Trace 数据设置自动化任务，允许在特定时间范围内，自动采样 Trace 数据，获取输入、输出并进行在线评测，旨在帮助开发者在应用发布到线上后的运维过程中，及时了解应用质量、洞察问题并进行优化，降低人工干预成本。
+TRAE罗盘轻量版结合 Agent 定义，针对多种产物形态中调用轨迹、任务完成度等核心不变的部分，面向开发者提供了一种 Agent 评测的实践方法，即基于 Trace 自动评测 Agent。
+应用上线后，在上报的大量 Trace 数据中，人工进行查看、筛选、回流将变得繁琐与不现实，TRAE罗盘轻量版支持用户基于 Trace 数据设置自动化任务，允许在特定时间范围内，自动采样 Trace 数据，获取输入、输出并进行在线评测，旨在帮助开发者在应用发布到线上后的运维过程中，及时了解应用质量、洞察问题并进行优化，降低人工干预成本。
 关于 Trace 自动评测的典型场景及配置步骤，可参考[Trace 自动评测](/cozeloop/auto-evaluation)。
 ### Re-Act Agent 评测 {#7b4f15b9}
 本文将以Re-Act Agent为例，提供基于此类Agent Trace进行评测的最佳实践。
 Re-Act Agent（Reasoning and Acting Agent）特点是将大语言模型（LLM）与外部工具（如搜索引擎、API、数据库）结合，根据用户意图，由 LLM 进行外部工具的选择、执行、并在任务完成后，生成最终答案。例如整合了各类 Tool、Plugins 调用能力的扣子工作流、智能体、基于 Eino 的构建产物等。
-对于 Re-Act Agent，扣子罗盘提供了丰富的评估器模板，涵盖多种评测场景和目标。这些模板能够帮助你快速搭建专属的评测场景。通过分析 Agent 运行时生成的 Trace 数据，包括端到端流程以及内部执行拓扑的详细日志，可以从以下多个维度全面评估 Agent 的质量。
+对于 Re-Act Agent，TRAE罗盘轻量版提供了丰富的评估器模板，涵盖多种评测场景和目标。这些模板能够帮助你快速搭建专属的评测场景。通过分析 Agent 运行时生成的 Trace 数据，包括端到端流程以及内部执行拓扑的详细日志，可以从以下多个维度全面评估 Agent 的质量。
 <!-- @cols-width: 177,132,174,368 -->
 | | | | | \
 |**一级评测维度** |**二级评测维度** |**评估器模板** |**说明** |
@@ -51,13 +51,13 @@ Re-Act Agent（Reasoning and Acting Agent）特点是将大语言模型（LLM）
 * 模型是否选择了正确的插件工具。
 * 模型选定插件工具后，根据上下文构建的调用参数是否正确。
 
-扣子罗盘提供了多个评估器模板，我们可以选择**工具选择质量**、**工具参数正确性**两个模板进行评测。
+TRAE罗盘轻量版提供了多个评估器模板，我们可以选择**工具选择质量**、**工具参数正确性**两个模板进行评测。
 ### 步骤一：搭建扣子智能体 {#ce50d251}
 在扣子开发平台中创建知识百科助手智能体（Agent(TSQ)），并为其配置头条搜索、墨迹天气查询两个插件，并在提示词中要求模型根据用户问题的意图，分别调用不同的工具。详细的操作方式，可参考[搭建一个 AI 助手智能体](/guides/quickstart)。
 配置示例如下：
 ![Image=2516x719](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/de18d97f7d9b46af8efec1d88a5f18ad~tplv-goo7wpa0wc-image.image)
 ### 步骤二：准备评估器 {#7e4d831d}
-在扣子罗盘中基于模板创建两个评估器，并提交版本。
+在TRAE罗盘轻量版中基于模板创建两个评估器，并提交版本。
 
 * **工具选择质量**：评估模型是否选择了正确的插件工具。
 * **工具参数正确性**：评估模型构建的调用参数是否正确。
@@ -94,7 +94,7 @@ Re-Act Agent（Reasoning and Acting Agent）特点是将大语言模型（LLM）
 
 1. 筛选目标 Trace。
    筛选目标 Trace 可以确保你在后续配置自动化任务的过滤器时，可以筛选出符合预期的 Span，例如这个案例中需要筛选出进行工具调用的模型节点。
-   在扣子罗盘左侧导航栏中选择观测 > Trace，配置过滤器，查看是否可以正确筛选出该智能体用于调工具的 LLM Span 数据。
+   在TRAE罗盘轻量版左侧导航栏中选择观测 > Trace，配置过滤器，查看是否可以正确筛选出该智能体用于调工具的 LLM Span 数据。
    * **查看方式**：Model Span，用于筛选出 LLM 类型 Span。
    * **数据来源**：Coze 智能体，用于筛选出智能体产生的 Span。
    * **Output**：tool_calls，用于筛选出 Span output 字段中包含实际工具调用的 Span 节点。该配置是关键过滤项，因为一次请求触发的 Trace 上的 Span 可能会涉及多次 LLM Span 节点（如进行响应结果润色的 LLM Span）。更多关于 Span 规范的定义可参见[Coze Loop SDK Trace Specification](https://github.com/coze-dev/cozeloop-go/tree/main/spec/tracespec)。
@@ -167,7 +167,7 @@ Re-Act Agent（Reasoning and Acting Agent）特点是将大语言模型（LLM）
 
 ## 示例场景2：评测 LangGraph Agent {#42e25e19}
 在该实践场景中，你将会了解到，针对一个使用 Langgraph 构建的全码 Agent，在它配置了若干插件、工具用于对应不同的业务场景时，评测该 Agent 的方式。
-基于 Eino 或者 LangGraph 全码开发的 Agent，可以通过扣子罗盘 SDK 上报 Agent Trace。我们可以通过合适的 Agent 评估器在 Agent 执行的适合位置做对应的自动化任务-自动评测。在本场景中，我们以一个旅行行程规划的 Agent 为例，此 Agent 是全码开发的 Agent，预期是调用搜索插件可完成对特定地区和时间的旅游行程规划，例如 25 年春节云南的旅行规划。
+基于 Eino 或者 LangGraph 全码开发的 Agent，可以通过TRAE罗盘轻量版 SDK 上报 Agent Trace。我们可以通过合适的 Agent 评估器在 Agent 执行的适合位置做对应的自动化任务-自动评测。在本场景中，我们以一个旅行行程规划的 Agent 为例，此 Agent 是全码开发的 Agent，预期是调用搜索插件可完成对特定地区和时间的旅游行程规划，例如 25 年春节云南的旅行规划。
 ### 步骤一：构建 LangGraph Agent {#ae36c9f2}
 用 LangGraph 或 Eino 构建一个 Workflow。下图是基于 LangGraph 构建出的 Workflow 拓扑示意图，我们可以在下图中的点位进行评测。
 ![Image=3158x1443](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/36e50c3d23814b8c8cab238bc657ce15~tplv-goo7wpa0wc-image.image)
@@ -218,7 +218,7 @@ print(output['messages'][-1].content)
 ```
 
 ### 步骤二：Agent 上报 Trace {#543cbc07}
-通过扣子罗盘 SDK 上报 Trace 之后，可以在扣子罗盘中查看每条 Trace 数据中各个执行节点的详细信息，包括输入、输出等字段。
+通过TRAE罗盘轻量版 SDK 上报 Trace 之后，可以在TRAE罗盘轻量版中查看每条 Trace 数据中各个执行节点的详细信息，包括输入、输出等字段。
 <!-- @cols-width: 130,249,275,307 -->
 | | | || \
 |**节点** |**节点说明** | **Trace 示例** | |
@@ -484,7 +484,7 @@ print(output['messages'][-1].content)
 
 
 ### 步骤四：配置自动化任务 {#8046dfb0}
-在扣子罗盘中基于 Trace 数据配置自动化任务。其中 Trace 的过滤方式、采样比率、上限、重复频率、按日期重复配置等填写示例如下：
+在TRAE罗盘轻量版中基于 Trace 数据配置自动化任务。其中 Trace 的过滤方式、采样比率、上限、重复频率、按日期重复配置等填写示例如下：
 
    ![Image=301x237](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/d8378edc2aab441c86012a75d183ca90~tplv-goo7wpa0wc-image.image)
 
@@ -548,6 +548,6 @@ print(output['messages'][-1].content)
 ## 常见问题 {#f52cfc2b}
 ### 是否还可以使用其他评估器评估 Agent？ {#37f66eb4}
 可以。
-对于端到端维度的评估，你可以选择罗盘评估器模板中其他任意符合业务需求的评估器，开箱即用地对 Agent 的端到端输出内容进行质量评估。如果当前扣子罗盘预置的评估器模板无法满足你的诉求，你可以不借助模板自定义符合当前业务场景的评估器，或者欢迎随时联系扣子罗盘新增评估器模板。
+对于端到端维度的评估，你可以选择罗盘评估器模板中其他任意符合业务需求的评估器，开箱即用地对 Agent 的端到端输出内容进行质量评估。如果当前TRAE罗盘轻量版预置的评估器模板无法满足你的诉求，你可以不借助模板自定义符合当前业务场景的评估器，或者欢迎随时联系TRAE罗盘轻量版新增评估器模板。
 
 ###  {#29f67efe}

@@ -2,22 +2,22 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-本文介绍如何通过扣子罗盘 SDK 提供的 Client Wrapper 将 OpenAI 模型调用过程的 Trace 数据自动上报到扣子罗盘。 
+本文介绍如何通过TRAE罗盘轻量版 SDK 提供的 Client Wrapper 将 OpenAI 模型调用过程的 Trace 数据自动上报到TRAE罗盘轻量版。 
 :::tip 说明
 本集成方案与 Low-Level 上报、注解上报完全兼容，能够无缝集成在同一 Trace 调用树中。
 :::
 ## 功能介绍 {#4988e815}
-扣子罗盘 SDK 提供了针对 OpenAI Chat & Responses 接口的客户端封装器（Client Wrapper）。开发者只需简单集成，即可将模型调用的 Trace 数据自动采集与上报到扣子罗盘，完成可视化分析。
+TRAE罗盘轻量版 SDK 提供了针对 OpenAI Chat & Responses 接口的客户端封装器（Client Wrapper）。开发者只需简单集成，即可将模型调用的 Trace 数据自动采集与上报到TRAE罗盘轻量版，完成可视化分析。
 ## 配置环境变量  {#7eb6899d}
-在上报 Trace 数据前，你需要正确配置环境变量，以确保 OpenAI Chat 应用能够正常调用 OpenAI 模型，并能正确发送 Trace 数据到指定的扣子罗盘空间中。环境变量配置格式及说明如下： 
+在上报 Trace 数据前，你需要正确配置环境变量，以确保 OpenAI Chat 应用能够正常调用 OpenAI 模型，并能正确发送 Trace 数据到指定的TRAE罗盘轻量版空间中。环境变量配置格式及说明如下： 
 <!-- @cols-width: 246,595 -->
 | | | \
 |**环境变量** |**说明** |
 |---|---|
 | | | \
-|COZELOOP_API_TOKEN  |设置上报数据时所需的扣子罗盘认证信息，即配置为扣子罗盘的个人访问令牌或服务访问令牌。获取步骤，请参考[配置个人访问令牌](/cozeloop/authentication-for-sdk#05d27a86)、[配置服务访问令牌](/cozeloop/authentication-for-sdk#83f924a1)。 |
+|COZELOOP_API_TOKEN  |设置上报数据时所需的TRAE罗盘轻量版认证信息，即配置为TRAE罗盘轻量版的个人访问令牌或服务访问令牌。获取步骤，请参考[配置个人访问令牌](/cozeloop/authentication-for-sdk#05d27a86)、[配置服务访问令牌](/cozeloop/authentication-for-sdk#83f924a1)。 |
 | | | \
-|COZELOOP_WORKSPACE_ID  |配置为扣子罗盘工作空间 ID。获取步骤，请参考[获取扣子罗盘工作空间 ID](/cozeloop/get_workspace_id_and_token#01dede13)。 |
+|COZELOOP_WORKSPACE_ID  |配置为TRAE罗盘轻量版工作空间 ID。获取步骤，请参考[获取TRAE罗盘轻量版工作空间 ID](/cozeloop/get_workspace_id_and_token#01dede13)。 |
 | | | \
 |OPENAI_BASE_URL |配置 OpenAI 模型的服务地址。 |\
 | | |\
@@ -32,8 +32,8 @@
 |OPENAI_MODEL_NAME |配置 OpenAI 模型名称。 |
 
 ## 上报 Trace {#32a68f73}
-完成上述配置后，你可以调用 OpenAI 模型开展 AI 对话，并通过扣子罗盘 SDK 上报 Trace 数据到扣子罗盘。
-本示例构建了一个基于 RAG 技术的问答程序。该程序通过检索函数获取与问题相关的上下文信息，并在 OpenAI Chat 模式中调用 AI 模型生成回答。同时，通过扣子罗盘 SDK，自动采集并上报执行过程中的 Trace 数据到扣子罗盘，从而实现对 AI 模型调用过程的全面监控和分析。
+完成上述配置后，你可以调用 OpenAI 模型开展 AI 对话，并通过TRAE罗盘轻量版 SDK 上报 Trace 数据到TRAE罗盘轻量版。
+本示例构建了一个基于 RAG 技术的问答程序。该程序通过检索函数获取与问题相关的上下文信息，并在 OpenAI Chat 模式中调用 AI 模型生成回答。同时，通过TRAE罗盘轻量版 SDK，自动采集并上报执行过程中的 Trace 数据到TRAE罗盘轻量版，从而实现对 AI 模型调用过程的全面监控和分析。
 :::tip 说明
 本示例以 OpenAI Chat 功能为例，如果需要使用 responses 接口，只需改为 `responses.create` 方法，详情请参考[支持的具体方法](/cozeloop/openai_chat_trace_report#0b458178)。
 :::
@@ -108,7 +108,7 @@ if __name__ == '__main__':
 ```
 
 ## 查看 Trace {#26160482}
-上报 Trace 数据后，你可以在[扣子罗盘](https://loop.coze.cn/)的 **Trace** 页面，找到并单击目标 Span，查看上报的 Trace 数据。
+上报 Trace 数据后，你可以在[TRAE罗盘轻量版](https://loop.coze.cn/)的 **Trace** 页面，找到并单击目标 Span，查看上报的 Trace 数据。
 ![Image=730x387](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/e63a14c1a25a4042b6cac85bfecab3b8~tplv-goo7wpa0wc-image.image)
 ## 支持的具体方法 {#0b458178}
 <!-- @cols-width: 164,250,100,100 -->

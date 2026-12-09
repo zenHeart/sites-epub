@@ -2,13 +2,13 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-本教程以一个旅游助手为例，介绍如何使用 Go 集成扣子罗盘 SDK 实现对旅游助手的全链路追踪，从用户输入到模型响应的全过程。 在本教程中，你需要先在扣子罗盘控制台中编写 Prompt，并通过扣子罗盘 SDK 拉取 Prompt 并调用模型，然后就能在控制台中查看 SDK 上报的 Trace 数据。
+本教程以一个旅游助手为例，介绍如何使用 Go 集成TRAE罗盘轻量版 SDK 实现对旅游助手的全链路追踪，从用户输入到模型响应的全过程。 在本教程中，你需要先在TRAE罗盘轻量版控制台中编写 Prompt，并通过TRAE罗盘轻量版 SDK 拉取 Prompt 并调用模型，然后就能在控制台中查看 SDK 上报的 Trace 数据。
 # 步骤一：编写 Prompt  {#c86a6841}
- 为了方便演示，本教程以扣子罗盘 Demo 空间中的[旅行专家](https://loop.coze.cn/console/enterprise/personal/space/7487806534651887643/pe/prompts/7490479658761207820)为例。
+ 为了方便演示，本教程以TRAE罗盘轻量版 Demo 空间中的[旅行专家](https://loop.coze.cn/console/enterprise/personal/space/7487806534651887643/pe/prompts/7490479658761207820)为例。
 以下是旅行助手的 Prompt 示例。你也可以根据实际需求，开发一个 Prompt 并提交新版本，详情请参考[开发提示词](/cozeloop/create-prompt)。
 ![Image=2794x1290](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/acb5d71a1abf47008b629bb044ef5231~tplv-goo7wpa0wc-image.image)
 # 步骤二：上报数据 {#f313c4f1}
-以下代码展示了如何使用扣子罗盘 实现完整的链路追踪，从用户输入到模型响应的全过程。
+以下代码展示了如何使用TRAE罗盘轻量版 实现完整的链路追踪，从用户输入到模型响应的全过程。
 
 1. 主流程（main）：
    * 初始化 CozeLoop 客户端，启用 Prompt 追踪
@@ -126,7 +126,7 @@ func callLLM(ctx context.Context, messages []*entity.Message, prompt *entity.Pro
 ```
 
 # 步骤三：查看 Trace 数据 {#08e822b5}
-在完成数据上报后，就可以在扣子罗盘 的观测页面查看 SDK 上报的 Trace 数据了。
+在完成数据上报后，就可以在TRAE罗盘轻量版 的观测页面查看 SDK 上报的 Trace 数据了。
 ![Image=1280x793](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/31ece335993747bfb04830a215f6abe4~tplv-goo7wpa0wc-image.image)
 
 

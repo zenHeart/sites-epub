@@ -2,9 +2,9 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-本文介绍如何通过 Spring AI 上报 Trace 数据到扣子罗盘。
+本文介绍如何通过 Spring AI 上报 Trace 数据到TRAE罗盘轻量版。
 ## 功能介绍 {#20d5b48e}
-Spring AI 是一个强大的框架，通过与 OpenTelemetry 的集成，能够自动捕获应用程序中的关键操作和性能指标，并将这些数据作为 Trace 信息上报到扣子罗盘。Spring AI 的自动化功能可以大大简化集成过程。
+Spring AI 是一个强大的框架，通过与 OpenTelemetry 的集成，能够自动捕获应用程序中的关键操作和性能指标，并将这些数据作为 Trace 信息上报到TRAE罗盘轻量版。Spring AI 的自动化功能可以大大简化集成过程。
 ## 配置 OpenTelemetry {#93390000}
 ### Maven 配置 {#9348bcb4}
 在通过 Spring AI 上报 Trace 前，需要先添加 Maven 依赖，包括 Spring AI 的模型调用库、OpenTelemetry 检测库、Micrometer 到 OpenTelemetry 的连接器以及 OpenTelemetry 导出器。
@@ -132,7 +132,7 @@ management:
 
 以上配置完成了 Spring AI 服务的 Opentelemetry 自动检测配置，服务内部的模型执行过程将被记录到 Span。
 ### 环境变量配置 {#825467e0}
-在上报 Trace 数据前，你需要正确配置 OpenTelemetry 的环境变量 `OTEL_EXPORTER_OTLP_HEADERS` 和 `OTEL_EXPORTER_OTLP_TRACES_ENDPOINT`，用于指定上报数据时所需的扣子罗盘空间 ID，访问令牌和上报地址，以确保数据能够正确发送到指定的扣子罗盘空间中。环境变量配置格式及说明如下：
+在上报 Trace 数据前，你需要正确配置 OpenTelemetry 的环境变量 `OTEL_EXPORTER_OTLP_HEADERS` 和 `OTEL_EXPORTER_OTLP_TRACES_ENDPOINT`，用于指定上报数据时所需的TRAE罗盘轻量版空间 ID，访问令牌和上报地址，以确保数据能够正确发送到指定的TRAE罗盘轻量版空间中。环境变量配置格式及说明如下：
 ```Go
 OTEL_EXPORTER_OTLP_HEADERS: cozeloop-workspace-id={CozeLoop空间ID},Authorization=Bearer {个人访问令牌或服务访问令牌}
 OTEL_EXPORTER_OTLP_TRACES_ENDPOINT: https://api.coze.cn/v1/loop/opentelemetry/v1/traces
@@ -145,14 +145,14 @@ OTEL_EXPORTER_OTLP_TRACES_ENDPOINT: https://api.coze.cn/v1/loop/opentelemetry/v1
 | | | \
 |OTEL_EXPORTER_OTLP_HEADERS |设置上报数据时所需的认证信息和工作空间标识。包括： |\
 | | |\
-| |* `cozeloop-workspace-id`：配置为扣子罗盘工作空间 ID。获取步骤，请参考[获取扣子罗盘工作空间 ID](/cozeloop/get_workspace_id_and_token#01dede13)。 |\
-| |* `Authorization`：配置为扣子罗盘的个人访问令牌或服务访问令牌。获取步骤，请参考[配置个人访问令牌](/cozeloop/authentication-for-sdk#05d27a86)、[配置服务访问令牌](/cozeloop/authentication-for-sdk#83f924a1)。 |
+| |* `cozeloop-workspace-id`：配置为TRAE罗盘轻量版工作空间 ID。获取步骤，请参考[获取TRAE罗盘轻量版工作空间 ID](/cozeloop/get_workspace_id_and_token#01dede13)。 |\
+| |* `Authorization`：配置为TRAE罗盘轻量版的个人访问令牌或服务访问令牌。获取步骤，请参考[配置个人访问令牌](/cozeloop/authentication-for-sdk#05d27a86)、[配置服务访问令牌](/cozeloop/authentication-for-sdk#83f924a1)。 |
 | | | \
 |OTEL_EXPORTER_OTLP_TRACES_ENDPOINT |用于指定 OpenTelemetry 数据的上报地址，固定为 `https://api.coze.cn/v1/loop/opentelemetry/v1/traces`。 |
 
 ## 上报 Trace 及验证结果 {#2c73412e}
 ### **示例 1：​**使用 Toolcall 增强模型 {#b4dc4d36}
-本示例展示了一个基于 Spring AI 框架搭建的应用程序，如何集成豆包大模型实现智能交互，并上报 Trace 数据到扣子罗盘。通过定义 `DateTimeTools` 类提供获取当前日期时间和天气信息的工具方法，供大模型在需要时调用。使用 `ChatClient` 构建器配置豆包模型，支持非流式和流式两种响应模式。
+本示例展示了一个基于 Spring AI 框架搭建的应用程序，如何集成豆包大模型实现智能交互，并上报 Trace 数据到TRAE罗盘轻量版。通过定义 `DateTimeTools` 类提供获取当前日期时间和天气信息的工具方法，供大模型在需要时调用。使用 `ChatClient` 构建器配置豆包模型，支持非流式和流式两种响应模式。
 ```TypeScript
 package spring.ai.example.spring_ai_demo;
 
@@ -220,7 +220,7 @@ public class Application_tool {
 }
 ```
 
-上报 Trace 数据后，你可以在[扣子罗盘](https://loop.coze.cn/)的 **Trace** 页面，找到并单击目标 Span，查看上报的 Trace 数据。
+上报 Trace 数据后，你可以在[TRAE罗盘轻量版](https://loop.coze.cn/)的 **Trace** 页面，找到并单击目标 Span，查看上报的 Trace 数据。
 ![Image=662x365](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/3137ff66314b4979b32af180b67187ff~tplv-goo7wpa0wc-image.image)
 ### 示例 2：关联用户ID、会话ID {#d8829c28}
 本示例展示了如何在 Spring AI 中借助 OpenTelemetry 实现 Span 与用户 ID、会话 ID 的关联，将用户和会话信息添加到 Trace 数据中。示例首先展示了 OpenTelemetry 的初始化配置、工具类定义、追踪上下文管理及 AI 交互逻辑。然后在此基础上，创建 Tracer 和根 Span，通过设置 user.id 与 session.id 绑定用户与会话标识。
@@ -347,7 +347,7 @@ public class Application {
 }
 ```
 
-上报 Trace 数据后，你可以在[扣子罗盘](https://loop.coze.cn/)的 **Trace** 页面，找到并单击目标 Span，查看上报的 Trace 数据。
+上报 Trace 数据后，你可以在[TRAE罗盘轻量版](https://loop.coze.cn/)的 **Trace** 页面，找到并单击目标 Span，查看上报的 Trace 数据。
 ![Image=681x312](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/16b8f77e05c84914a14e8318ebf40ccb~tplv-goo7wpa0wc-image.image)
 ## 参考信息 {#92ccfd8a}
 ### Spring AI 版本须知 {#cb22d321}

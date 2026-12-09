@@ -2,15 +2,15 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-本文介绍如何使用 OpenTelemetry 协议将 [Claude Agent SDK (Node.js)](https://platform.claude.com/docs/en/agent-sdk/overview) 的 Trace 数据自动上报到扣子罗盘。
+本文介绍如何使用 OpenTelemetry 协议将 [Claude Agent SDK (Node.js)](https://platform.claude.com/docs/en/agent-sdk/overview) 的 Trace 数据自动上报到TRAE罗盘轻量版。
 ## 功能介绍 {#ddf12e22}
-Claude Agent SDK 使用 OpenTelemetry (OTel) 协议，将 Agent 运行过程中的 Trace 和 Span 数据上报到扣子罗盘，以用于性能分析与问题排查。通过结合 [OpenInference](https://github.com/Arize-ai/openinference) 提供的 `openinference-instrumentation-claude-agent-sdk` 库，你无需修改业务代码，即可自动采集并上报以下数据：
+Claude Agent SDK 使用 OpenTelemetry (OTel) 协议，将 Agent 运行过程中的 Trace 和 Span 数据上报到TRAE罗盘轻量版，以用于性能分析与问题排查。通过结合 [OpenInference](https://github.com/Arize-ai/openinference) 提供的 `openinference-instrumentation-claude-agent-sdk` 库，你无需修改业务代码，即可自动采集并上报以下数据：
 
 * 模型调用
 * 工具调用
 * 你自行添加的自定义业务节点
 
-这些数据最终会在扣子罗盘的 Trace 页面上，以完整的调用树形式呈现。
+这些数据最终会在TRAE罗盘轻量版的 Trace 页面上，以完整的调用树形式呈现。
 :::tip
 本文以 Node.js（ESM）示例为主，通过 OTel Exporter 把 trace 发送到 https://api.coze.cn/v1/loop/opentelemetry/v1/traces。
 :::
@@ -56,14 +56,14 @@ export OTEL_EXPORTER_OTLP_HEADERS="cozeloop-workspace-id=YOUR_SPACE_ID,Authoriza
 | | | \
 |OTEL_EXPORTER_OTLP_HEADERS |OpenTelemetry SDK 数据上报的认证头信息，包括以下参数： |\
 | | |\
-| |* **cozeloop-workspace-id**：扣子罗盘的工作空间 ID。获取方法参考 [获取扣子罗盘空间 ID](/cozeloop/get_workspace_id_and_token)。 |\
-| |* **Authorization**：扣子罗盘的个人访问令牌或服务访问令牌，获取方法参考 [配置个人访问令牌](/cozeloop/authentication-for-sdk#05d27a86) 或 [配置服务访问令牌](/cozeloop/authentication-for-sdk#83f924a1)。 |
+| |* **cozeloop-workspace-id**：TRAE罗盘轻量版的工作空间 ID。获取方法参考 [获取TRAE罗盘轻量版空间 ID](/cozeloop/get_workspace_id_and_token)。 |\
+| |* **Authorization**：TRAE罗盘轻量版的个人访问令牌或服务访问令牌，获取方法参考 [配置个人访问令牌](/cozeloop/authentication-for-sdk#05d27a86) 或 [配置服务访问令牌](/cozeloop/authentication-for-sdk#83f924a1)。 |
 
 ### 步骤二：上报 Trace {#36e42a5c}
 初始化 OpenTelemetry SDK 并接入 OpenInference 的 openinference-instrumentation-claude-agent-sdk，即可让 Claude Agent SDK 的 `query()` 方法在执行时自动生成 AGENT 和 TOOL 类型的 span。
 :::tip 说明
 在 ESM 环境下，由于 `import * as xxx` 导入的模块是只读的，直接对其进行修补（patch）会失败。因此，你需要先创建一个可变副本（例如 `const ClaudeAgentSDK = { ...ClaudeAgentSDKModule }`），然后再对其调用 `manuallyInstrument()`。
-此外，你必须在进程退出前调用 `await sdk.shutdown()`，以确保 `BatchSpanProcessor` 能将所有缓存的 Span 数据成功上报至扣子罗盘，避免数据丢失。
+此外，你必须在进程退出前调用 `await sdk.shutdown()`，以确保 `BatchSpanProcessor` 能将所有缓存的 Span 数据成功上报至TRAE罗盘轻量版，避免数据丢失。
 :::
 ```TypeScript
 import { createRequire } from "node:module";
@@ -155,9 +155,9 @@ await tracer.startActiveSpan("root_span", async (span) => {
 });
 ```
 
-自定义 span 的 attribute/event 建议遵循扣子罗盘的字段映射规范 [OpenTelemetry 字段映射](https://loop.coze.cn/open/docs/cozeloop/opentelemetry_field_mapping)。
+自定义 span 的 attribute/event 建议遵循TRAE罗盘轻量版的字段映射规范 [OpenTelemetry 字段映射](https://loop.coze.cn/open/docs/cozeloop/opentelemetry_field_mapping)。
 ## 步骤三：查看 Trace {#bd7c9bda}
-上报 Trace 数据后，你可以在[扣子罗盘](https://loop.coze.cn/)的 **Trace** 页面，找到并单击目标 Span，查看上报的 Trace 数据。
+上报 Trace 数据后，你可以在[TRAE罗盘轻量版](https://loop.coze.cn/)的 **Trace** 页面，找到并单击目标 Span，查看上报的 Trace 数据。
 ![Image=2940x1332](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/7930a911f4914fe98f80eb1f4b008eee~tplv-goo7wpa0wc-image.image)
 ## 更多示例 {#b75305c1}
 关于上报 Claude Agent SDK（Node.js）Trace 数据的更多示例，参考 [claude_agent](https://github.com/coze-dev/cozeloop-examples/tree/main/js/integration/framework/claude_agent)。

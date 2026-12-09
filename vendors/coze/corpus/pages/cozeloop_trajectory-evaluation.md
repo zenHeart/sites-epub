@@ -2,11 +2,11 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-你可以在扣子罗盘中评测 Agent 的轨迹。与传统的仅关注输出结果的评测方法不同，轨迹评测的目标是 Agent 的推理过程与执行逻辑，从而验证 Agent 决策链条的合理性。 
-在扣子罗盘中，只有**火山智能体**才能被用作轨迹评测的**评测对象**。详情参见 [火山智能体注册](/cozeloop/register_veadk)。
+你可以在TRAE罗盘轻量版中评测 Agent 的轨迹。与传统的仅关注输出结果的评测方法不同，轨迹评测的目标是 Agent 的推理过程与执行逻辑，从而验证 Agent 决策链条的合理性。 
+在TRAE罗盘轻量版中，只有**火山智能体**才能被用作轨迹评测的**评测对象**。详情参见 [火山智能体注册](/cozeloop/register_veadk)。
 ### 什么是轨迹 {#2d91965c}
 轨迹（Trajectory）是指 AI Agent 在任务执行过程中生成的结构化时序数据，数据格式为 JSON。轨迹完整记录了从接收用户指令开始，Agent 在多轮交互中进行的思考、行动和观察的全链路历史。
-扣子罗盘定义了轨迹的标准数据结构，旨在将不同开发框架（如 LangChain、Eino）产生的异构 Trace 数据，归一化为标准的 **根节点 - Agent 步骤 - 原子步骤** 层级架构。详情参见 [轨迹数据结构说明](/cozeloop/trajectory-evaluation#92350a00)。
+TRAE罗盘轻量版定义了轨迹的标准数据结构，旨在将不同开发框架（如 LangChain、Eino）产生的异构 Trace 数据，归一化为标准的 **根节点 - Agent 步骤 - 原子步骤** 层级架构。详情参见 [轨迹数据结构说明](/cozeloop/trajectory-evaluation#92350a00)。
 下面的示例展示了行程规划 Agent 完成 “规划上海行程” 任务时生成的轨迹数据。该轨迹数据的核心内容如下： 
 
 * **root_step**：全局概览，记录了任务的总输入（“规划上海行程”）与最终产出（“因雨调整为博物馆行程”）。通过内置的 `metrics_info`，评测者无需遍历细节即可了解该任务的健康度：工具调用占比 40%，且主要耗时集中在 LLM 推理（3200ms）而非工具响应上。
@@ -159,11 +159,11 @@
 * **阻断错误传播**: Agent 的任务执行是多步串行的，早期步骤的微小偏差（如错误的搜索关键词）会随着链路逐步放大，最终导致任务失败。轨迹评测能帮助你在错误发生的节点定位问题，无需等到最终结果出错后再回溯排查。
 * **提升执行效率**: 结果正确的 Agent 未必是高效的。轨迹评测能识别出冗余的思考步骤、死循环调用或过长的上下文堆积。优化这些低效轨迹可以显著节省 Token 成本、降低响应延时，并更高效地利用 LLM  的上下文窗口。
 
-### 扣子罗盘如何获取轨迹数据 {#bc41b00e}
-扣子罗盘中的轨迹数据来源于 Trace 数据。
-Trace 是一次完整请求的调用链记录。轨迹的数据结构是通过拼接 Trace 数据中的 agent 节点、model 节点、tool 节点和 graph 节点的输入输出信息形成的结构化序列。虽然不同 Agent 开发框架的 Trace 数据结构存在差异，但是扣子罗盘可以基于不同 Agent 开发框架的 Trace 数据结构自动提取出通用的轨迹数据结构。
+### TRAE罗盘轻量版如何获取轨迹数据 {#bc41b00e}
+TRAE罗盘轻量版中的轨迹数据来源于 Trace 数据。
+Trace 是一次完整请求的调用链记录。轨迹的数据结构是通过拼接 Trace 数据中的 agent 节点、model 节点、tool 节点和 graph 节点的输入输出信息形成的结构化序列。虽然不同 Agent 开发框架的 Trace 数据结构存在差异，但是TRAE罗盘轻量版可以基于不同 Agent 开发框架的 Trace 数据结构自动提取出通用的轨迹数据结构。
 :::tip 说明
-如果你通过以下 SDK 上报 Eino、LangGraph 或 LangChain 的 Trace 数据，请确保使用下面的指定版本或更高版本，以便扣子罗盘能够成功提取轨迹： 
+如果你通过以下 SDK 上报 Eino、LangGraph 或 LangChain 的 Trace 数据，请确保使用下面的指定版本或更高版本，以便TRAE罗盘轻量版能够成功提取轨迹： 
 
 * 上报 Eino 的 Trace 数据：`go get github.com/cloudwego/eino-ext/callbacks/cozeloop@v0.1.7`
 * 上报 LangGraph 的 Trace 数据：`pip install cozeloop==0.1.20 `
@@ -176,7 +176,7 @@ Trace 是一次完整请求的调用链记录。轨迹的数据结构是通过�
 * tool 节点：即 JSON 数据的 `steps` 数组中 `type` 为 `tool` 的成员， 代表了 Agent 与外部环境（如 Web Search、Database、API）进行的数据交换过程。
 * graph 节点：即 JSON 数据的 `steps` 数组中 `type` 为 `graph` 的成员，代表每个 LangGraph 或 Eino Graph 的入口点。
 
-Agent 的 Trace 数据被上报到扣子罗盘后，扣子罗盘可以自动提取出轨迹数据。例如：
+Agent 的 Trace 数据被上报到TRAE罗盘轻量版后，TRAE罗盘轻量版可以自动提取出轨迹数据。例如：
 
 * 你在查看 Trace 数据时，可以单击 **仅展示轨迹节点** 按钮查看轨迹数据。
    ![Image=3044x1916](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/3234a06f462f4608bfd04418462fced3~tplv-goo7wpa0wc-image.image)
@@ -191,7 +191,7 @@ Agent 的 Trace 数据被上报到扣子罗盘后，扣子罗盘可以自动提�
 * **轨迹匹配**：使用 code 评估器或预置评估器，检查轨迹中是否包含特定模式，例如 Agent 是否调用了某个工具，或工具的调用是否成功。该方法确定性更强，适用于对 Agent 决策逻辑有明确预期，且期望精准衡量实际表现与理想情况差距的场景。
 
 ### 轨迹评测的流程 {#0802327f}
-在扣子罗盘中，评测 Agent 轨迹主要有以下两种流程：
+在TRAE罗盘轻量版中，评测 Agent 轨迹主要有以下两种流程：
 :::tip 说明
 你可以使用任意一种流程，也可以结合使用这两种流程。例如，你可以把从 Trace 回流的轨迹数据作为参考，用于评测 Agent 实时产生的轨迹数据。参见 [通过数据回流评测行程规划 Agent 的轨迹](/cozeloop/trajectory-evaluation-tutorial)。
 :::
@@ -207,7 +207,7 @@ Agent 的 Trace 数据被上报到扣子罗盘后，扣子罗盘可以自动提�
 虽然轨迹数据源自 Trace，但两者的抽象层级不同：
 
 * **Trace**：Trace 是未经处理的原始调用链数据。Trace 数据完整记录了系统底层的执行细节，包含工程噪音（如 HTTP Headers、网络延迟、堆栈信息等）。此外，不同开发框架（如 LangChain、Eino）的 Trace 数据结构差异巨大且高度嵌套。因此。Trace 数据不适合直接用于评测。
-* **轨迹**：轨迹是从 Trace 中提炼出的标准化语义序列。扣子罗盘通过清洗和重构，把复杂的调用链扁平化为标准的 **根节点 - Agent 交互 - 原子步骤** 时序结构。这让评测能够聚焦于 Agent 的决策逻辑与业务表现，而非底层代码实现。
+* **轨迹**：轨迹是从 Trace 中提炼出的标准化语义序列。TRAE罗盘轻量版通过清洗和重构，把复杂的调用链扁平化为标准的 **根节点 - Agent 交互 - 原子步骤** 时序结构。这让评测能够聚焦于 Agent 的决策逻辑与业务表现，而非底层代码实现。
 
 
 ::::cols

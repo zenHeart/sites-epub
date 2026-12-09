@@ -2,7 +2,7 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-本文档旨在帮助你快速集成扣子罗盘 Java SDK，实现从 SDK 初始化、Trace 数据上报到 Prompt 调用的完整流程。
+本文档旨在帮助你快速集成TRAE罗盘轻量版 Java SDK，实现从 SDK 初始化、Trace 数据上报到 Prompt 调用的完整流程。
 ## 环境准备 {#1af0f241}
 ### 系统要求 {#338a3ff9}
 在开始集成 SDK 前，请确保开发环境满足以下要求：
@@ -11,7 +11,7 @@
 * **构建工具**: [Maven](https://maven.apache.org/) 3.6 或更高版本。
 
 ### 鉴权配置 {#697affc6}
-使用扣子罗盘 Java SDK 前需完成鉴权配置。详细说明请参考 [SDK 鉴权](/cozeloop/authentication-for-sdk)。
+使用TRAE罗盘轻量版 Java SDK 前需完成鉴权配置。详细说明请参考 [SDK 鉴权](/cozeloop/authentication-for-sdk)。
 SDK 支持以下两种鉴权方式：
 #### 方式一：Personal Access Token (PAT) {#fe473ae5}
 适用于本地开发与测试环境。通过环境变量配置：
@@ -123,7 +123,7 @@ cozeloop:
 ```
 
 ## Trace 上报 {#b20e6cdc}
-通过 Span 追踪代码执行链路，上报数据至扣子罗盘，实现全链路可观测性。
+通过 Span 追踪代码执行链路，上报数据至TRAE罗盘轻量版，实现全链路可观测性。
 :::tip
 **最佳实践**：始终使用 **`try-with-resources`** 管理 Span，确保在异常发生时 Span 也能正确关闭并上报。
 :::
@@ -192,9 +192,9 @@ try (CozeLoopSpan modelSpan = client.startSpan("llm_call_openai", "model")) {
 ```
 
 ## Prompt 管理与执行 {#ebfcde78}
-使用 SDK 拉取并执行在扣子罗盘平台定义的 Prompt。
+使用 SDK 拉取并执行在TRAE罗盘轻量版平台定义的 Prompt。
 ### 拉取并格式化 Prompt {#e3838252}
-在使用 SDK 拉取 Prompt 前，需要在扣子罗盘的 Prompt 开发页面获取 Prompt Key 和版本号。
+在使用 SDK 拉取 Prompt 前，需要在TRAE罗盘轻量版的 Prompt 开发页面获取 Prompt Key 和版本号。
 ![Image=2826x669](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/affe20efa44c471bb1d901e4e9bdb8af~tplv-goo7wpa0wc-image.image)
 动态填充 Prompt 变量，获取格式化后的消息内容。
 ```Java

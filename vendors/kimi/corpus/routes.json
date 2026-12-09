@@ -153,6 +153,14 @@
   },
   {
     "group": "Academy \u6559\u7a0b",
+    "title": "kimi work office plugin update",
+    "md_url": "https://www.kimi.com/academy/kimi-work-office-plugin-update",
+    "html_url": "https://www.kimi.com/academy/kimi-work-office-plugin-update",
+    "route": "academy/kimi-work-office-plugin-update",
+    "kind": "doc"
+  },
+  {
+    "group": "Academy \u6559\u7a0b",
     "title": "kimi build new capabilities",
     "md_url": "https://www.kimi.com/academy/kimi-build-new-capabilities",
     "html_url": "https://www.kimi.com/academy/kimi-build-new-capabilities",

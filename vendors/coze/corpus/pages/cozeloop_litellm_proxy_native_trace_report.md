@@ -2,9 +2,9 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-本文介绍如何把 LiteLLM Proxy 的 Trace 数据上报到扣子罗盘。
+本文介绍如何把 LiteLLM Proxy 的 Trace 数据上报到TRAE罗盘轻量版。
 # 功能介绍 {#feature_intro}
-[LiteLLM](https://docs.litellm.ai/docs/) 是一款开源的、轻量级的大语言模型调用与管理工具。它提供了与 OpenAI API 兼容的统一接口，使你可以统一调用和管理来自数百家供应商的 LLM。LiteLLM 提供了 LiteLLM SDK 和 LiteLLM Proxy。本文仅介绍如何上报 LiteLLM Proxy 的 Trace 数据。关于如何把 LiteLLM SDK 的 Trace 数据上报到扣子罗盘，参见 [LiteLLM SDK](/cozeloop/litellm_sdk_trace_report)。
+[LiteLLM](https://docs.litellm.ai/docs/) 是一款开源的、轻量级的大语言模型调用与管理工具。它提供了与 OpenAI API 兼容的统一接口，使你可以统一调用和管理来自数百家供应商的 LLM。LiteLLM 提供了 LiteLLM SDK 和 LiteLLM Proxy。本文仅介绍如何上报 LiteLLM Proxy 的 Trace 数据。关于如何把 LiteLLM SDK 的 Trace 数据上报到TRAE罗盘轻量版，参见 [LiteLLM SDK](/cozeloop/litellm_sdk_trace_report)。
 # 准备工作 {#preparation}
 你需要先安装以下 Python 库。
 
@@ -62,8 +62,8 @@ export OTEL_EXPORTER_OTLP_TRACES_HEADERS="cozeloop-workspace-id={your cozeloop w
 | | | \
 |OTEL_EXPORTER_OTLP_TRACES_HEADERS |OpenTelemetry SDK 数据上报的认证头信息。形如：`cozeloop-workspace-id={your cozeloop workspace id},Authorization=Bearer pat_xxx` |\
 | | |\
-| |* **cozeloop-workspace-id**：配置为扣子罗盘工作空间 ID。获取空间 ID 的步骤，请参考[获取扣子罗盘工作空间 ID](https://loop.coze.cn/open/docs/cozeloop/opentelemetry_sdk_trace_report#44f141a8)。 |\
-| |* **Authorization**：用于设置上报数据时所需的扣子罗盘认证信息，配置为扣子罗盘的个人访问令牌或服务访问令牌，获取访问令牌的步骤，请参考[获取扣子罗盘访问令牌](https://loop.coze.cn/open/docs/cozeloop/opentelemetry_sdk_trace_report#bec3736a)。 格式为：`Bearer {个人访问令牌或服务访问令牌}` |
+| |* **cozeloop-workspace-id**：配置为TRAE罗盘轻量版工作空间 ID。获取空间 ID 的步骤，请参考[获取TRAE罗盘轻量版工作空间 ID](https://loop.coze.cn/open/docs/cozeloop/opentelemetry_sdk_trace_report#44f141a8)。 |\
+| |* **Authorization**：用于设置上报数据时所需的TRAE罗盘轻量版认证信息，配置为TRAE罗盘轻量版的个人访问令牌或服务访问令牌，获取访问令牌的步骤，请参考[获取TRAE罗盘轻量版访问令牌](https://loop.coze.cn/open/docs/cozeloop/opentelemetry_sdk_trace_report#bec3736a)。 格式为：`Bearer {个人访问令牌或服务访问令牌}` |
 
 
 3. 启动 Proxy。
@@ -138,7 +138,7 @@ if __name__ == '__main__':
 ```
 
 ## 步骤三：验证结果 {#73a00648}
-上报 Trace 数据后，你可以在[扣子罗盘](https://loop.coze.cn/)的 **Trace** 页面，找到并查看 Agent 上报的 Trace 数据。
+上报 Trace 数据后，你可以在[TRAE罗盘轻量版](https://loop.coze.cn/)的 **Trace** 页面，找到并查看 Agent 上报的 Trace 数据。
 <div style="text-align: center"><img src="https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/8346558c8d2d44bc8bc7da4db10220e0~tplv-goo7wpa0wc-image.image" width="3012px" height="1650px" /></div>
 
 # 示例地址 {#b40e14c1}

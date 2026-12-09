@@ -2,9 +2,9 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-扣子罗盘的观测功能提供了统计看板，自动统计 AI Agent 的质量数据（例如延迟、错误请求等）以及成本数据（如 Token 消耗）。让开发者能够快速识别性能瓶颈和错误，从而提升 AI Agent 的稳定性和可用性，并能够针对性地进行成本优化。
+TRAE罗盘轻量版的观测功能提供了统计看板，自动统计 AI Agent 的质量数据（例如延迟、错误请求等）以及成本数据（如 Token 消耗）。让开发者能够快速识别性能瓶颈和错误，从而提升 AI Agent 的稳定性和可用性，并能够针对性地进行成本优化。
 # 查看统计数据 {#0e75e812}
-进入扣子罗盘的**观测 > 统计**页面，查看统计数据。
+进入TRAE罗盘轻量版的**观测 > 统计**页面，查看统计数据。
 ![Image=2918x1375](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/73e1d5cc719246c6af820fa971569b52~tplv-goo7wpa0wc-image.image)
 # 统计指标说明 {#4176b6be}
 下表列举了统计的数据指标和定义。
@@ -71,8 +71,8 @@
 | | | \
 |数据来源 |支持筛选 SDK 上报、Prompt 开发等多种来源的 Trace 统计信息。 |\
 | | |\
-| |* SDK上报：通过集成扣子罗盘SDK后上报的 Trace 数据。 |\
-| |* Prompt开发：在扣子罗盘创建并调试Prompt（提示词）后上报的 Trace 数据。 |\
+| |* SDK上报：通过集成TRAE罗盘轻量版SDK后上报的 Trace 数据。 |\
+| |* Prompt开发：在TRAE罗盘轻量版创建并调试Prompt（提示词）后上报的 Trace 数据。 |\
 | |* Coze 工作流：在扣子开发平台搭建的工作流每次运行产生的 Trace 数据。 |\
 | |* Coze 智能体：在扣子开发平台搭建的智能体每次对话产生的 Trace 数据。 |\
 | |* Coze 应用：在扣子开发平台搭建的扣子应用每次运行产生的 Trace 数据。 |

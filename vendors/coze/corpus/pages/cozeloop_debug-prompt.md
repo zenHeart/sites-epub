@@ -2,7 +2,7 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-扣子罗盘提供两种调试模式：普通模式和自由对比模式，默认为普通模式。在以下场景中，推荐进入自由对比模式进行 Prompt 调试：
+TRAE罗盘轻量版提供两种调试模式：普通模式和自由对比模式，默认为普通模式。在以下场景中，推荐进入自由对比模式进行 Prompt 调试：
 
 * 当需要快速对比同一 Prompt 在不同模型上的表现差异时
 * 当需要快速对比不同 Prompt 在同一模型上的表现差异时

@@ -2,15 +2,15 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-本文介绍如何使用 OpenTelemetry 协议将 [Claude Agent SDK (Python)](https://platform.claude.com/docs/en/agent-sdk/overview) 的 Trace 数据自动上报到扣子罗盘。
+本文介绍如何使用 OpenTelemetry 协议将 [Claude Agent SDK (Python)](https://platform.claude.com/docs/en/agent-sdk/overview) 的 Trace 数据自动上报到TRAE罗盘轻量版。
 # 功能介绍 {#88a5ac19}
-Claude Agent SDK 是 Anthropic 官方提供的 Agent 开发工具包。结合 LangSmith SDK 和 OpenTelemetry SDK，你可以全面追踪基于 Claude Agent SDK 构建的 Agent 的运行状态，包括 Agent 执行、与 LLM 的交互及工具调用等。Trace 数据将以标准 OpenTelemetry Trace 格式上报至扣子罗盘平台，实现完整的可观测性监控。
+Claude Agent SDK 是 Anthropic 官方提供的 Agent 开发工具包。结合 LangSmith SDK 和 OpenTelemetry SDK，你可以全面追踪基于 Claude Agent SDK 构建的 Agent 的运行状态，包括 Agent 执行、与 LLM 的交互及工具调用等。Trace 数据将以标准 OpenTelemetry Trace 格式上报至TRAE罗盘轻量版平台，实现完整的可观测性监控。
 本文将指导你通过 LangSmith Python SDK 和 OpenTelemetry Python SDK 完成智能体 Trace 数据的集成配置。
 # 准备工作 {#preparation}
 你需要先安装以下 Python 库：
 
 * **claude-agent-sdk**：Claude Agent SDK。
-* **opentelemetry-sdk**：OpenTelemetry Python SDK，用于向扣子罗盘上报符合 OpenTelemetry 标准的 Trace 数据。
+* **opentelemetry-sdk**：OpenTelemetry Python SDK，用于向TRAE罗盘轻量版上报符合 OpenTelemetry 标准的 Trace 数据。
    :::tip 说明
    OpenTelemetry Python SDK 要求 Python 必须是 3.9.0 或更高版本。
    :::
@@ -31,7 +31,7 @@ pip install "langsmith[otel]"
 
 # 操作步骤 {#fe212827}
 ## 步骤一：配置环境变量 {#f2b77337}
-在上报 Trace 数据前，你需要正确配置环境变量，以确保 Trace 数据能够正确发送到指定的扣子罗盘空间中。环境变量配置格式及说明如下：
+在上报 Trace 数据前，你需要正确配置环境变量，以确保 Trace 数据能够正确发送到指定的TRAE罗盘轻量版空间中。环境变量配置格式及说明如下：
 ```Plain Text
 ANTHROPIC_API_KEY=***
 LANGSMITH_OTEL_ENABLED=true
@@ -50,8 +50,8 @@ OTEL_EXPORTER_OTLP_TRACES_ENDPOINT=https://api.coze.cn/v1/loop/opentelemetry/v1/
 | | | \
 |OTEL_EXPORTER_OTLP_HEADERS |OpenTelemetry SDK 数据上报的认证头信息，包括以下参数： |\
 | | |\
-| |* **cozeloop-workspace-id**：扣子罗盘的工作空间 ID。获取方法参考 [获取扣子罗盘空间 ID](/cozeloop/get_workspace_id_and_token)。 |\
-| |* **Authorization**：扣子罗盘的个人访问令牌或服务访问令牌，获取方法参考 [配置个人访问令牌](/cozeloop/authentication-for-sdk#05d27a86) 或 [配置服务访问令牌](/cozeloop/authentication-for-sdk#83f924a1)。 |
+| |* **cozeloop-workspace-id**：TRAE罗盘轻量版的工作空间 ID。获取方法参考 [获取TRAE罗盘轻量版空间 ID](/cozeloop/get_workspace_id_and_token)。 |\
+| |* **Authorization**：TRAE罗盘轻量版的个人访问令牌或服务访问令牌，获取方法参考 [配置个人访问令牌](/cozeloop/authentication-for-sdk#05d27a86) 或 [配置服务访问令牌](/cozeloop/authentication-for-sdk#83f924a1)。 |
 | | | \
 |OTEL_EXPORTER_OTLP_TRACES_ENDPOINT |OpenTelemetry SDK 的数据上报地址，固定为 `https://api.coze.cn/v1/loop/opentelemetry/v1/traces`。 |
 | | | \
@@ -62,11 +62,11 @@ OTEL_EXPORTER_OTLP_TRACES_ENDPOINT=https://api.coze.cn/v1/loop/opentelemetry/v1/
 |LANGSMITH_TRACING |固定为 true，启用 LangSmith SDK 的自动追踪和监控功能。 |
 
 ## 步骤二：上报 Trace {#b72f9179}
-你可以结合使用 LangSmith SDK 与 OpenTelemetry Python SDK，将 Agent 的 Trace 数据上报至扣子罗盘。
+你可以结合使用 LangSmith SDK 与 OpenTelemetry Python SDK，将 Agent 的 Trace 数据上报至TRAE罗盘轻量版。
 
    ![Image=770x74](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/d490435eacaf45f19b1828e439c5b5f2~tplv-goo7wpa0wc-image.image)
 
-下方的示例代码演示如何通过 LangSmith SDK 追踪 Agent 的运行状态并生成符合 OpenTelemetry 标准的 Trace 数据，然后使用 OpenTelemetry Python SDK 将 Trace 数据上报到扣子罗盘。
+下方的示例代码演示如何通过 LangSmith SDK 追踪 Agent 的运行状态并生成符合 OpenTelemetry 标准的 Trace 数据，然后使用 OpenTelemetry Python SDK 将 Trace 数据上报到TRAE罗盘轻量版。
 ```Python
 import os
 import asyncio
@@ -183,7 +183,7 @@ LangSmith SDK 会自动生成符合 [LangSmith 格式](https://docs.langchain.co
 ```
 
 ## 步骤三：查看 Trace {#779be71c}
-上报 Trace 数据后，你可以在[扣子罗盘](https://loop.coze.cn/)的 **Trace** 页面，找到并查看 Agent 上报的 Trace 数据。
+上报 Trace 数据后，你可以在[TRAE罗盘轻量版](https://loop.coze.cn/)的 **Trace** 页面，找到并查看 Agent 上报的 Trace 数据。
 <div style="text-align: center"><img src="https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/e156658f08fe4139a5c4f5e11bd12b47~tplv-goo7wpa0wc-image.image" width="3024px" height="1529px" /></div>
 
 # 示例地址 {#545ccad0}

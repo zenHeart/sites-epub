@@ -2,9 +2,9 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-扣子罗盘提供了可视化的 Trace 数据记录，你可以直观地查看不同处理环节的详细信息例如延迟、token 消耗等。
+TRAE罗盘轻量版提供了可视化的 Trace 数据记录，你可以直观地查看不同处理环节的详细信息例如延迟、token 消耗等。
 ## 操作步骤 {#ad3256e3}
-在扣子罗盘 **观测 > Trace** 页面，可查看指定应用在特定时间范围内上报的 Trace 数据。
+在TRAE罗盘轻量版 **观测 > Trace** 页面，可查看指定应用在特定时间范围内上报的 Trace 数据。
 ![Image=3822x1915](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/a60459bdaad44ca090ee74c1a057c5f5~tplv-goo7wpa0wc-image.image)
 在 Trace 列表，选择目标记录后，可查看 Trace 详情。
 ![Image=3396x1560](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/43b1975d2df9468bb2dde7aff1dc5ffd~tplv-goo7wpa0wc-image.image)
@@ -19,7 +19,7 @@
 
 你还可以单击 **仅展示轨迹节点** 按钮查看轨迹（Trajectory）数据。如果要查看指定节点的详细信息，你可以选择该节点。每个节点代表一个 Span。
 :::tip 说明
-Agent 的 Trace 数据被上报到扣子罗盘后，扣子罗盘可以自动提取出轨迹数据。关于轨迹，详情参阅 [轨迹评测介绍](/cozeloop/trajectory-evaluation)。
+Agent 的 Trace 数据被上报到TRAE罗盘轻量版后，TRAE罗盘轻量版可以自动提取出轨迹数据。关于轨迹，详情参阅 [轨迹评测介绍](/cozeloop/trajectory-evaluation)。
 :::
 ![Image=2740x1572](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/6461a2fcfb904c72841f371ad251522f~tplv-goo7wpa0wc-image.image)
 你还可以单击 **仅展示轨迹节点** 按钮旁的下拉箭头，单击 **设置轨迹展示规则**，在 **轨迹节点规则配置** 窗口创建筛选条件，对需要显示的轨迹节点进行筛选。筛选条件对空间内所有 Trace 生效。
@@ -89,7 +89,7 @@ Trace 列表包含以下信息。
 |数据到期时间 |请求数据在系统中的保留截止时间。 |2025-04-06 15:21:41 |
 
 ## 使用过滤器 {#b701305f}
-在调试过程中，为了方便开发者快速查看所需的 Trace 数据，扣子罗盘提供筛选器和应用视图功能，支持快速筛选。
+在调试过程中，为了方便开发者快速查看所需的 Trace 数据，TRAE罗盘轻量版提供筛选器和应用视图功能，支持快速筛选。
 ### Trace 数据的筛选维度 {#76bf470d}
 下表列举了观测功能支持的 Trace 数据的筛选维度。
 <!-- @cols-width: 148,508 -->
@@ -110,8 +110,8 @@ Trace 列表包含以下信息。
 | | | \
 |数据来源 |支持筛选以下类型的 Trace 数据： |\
 | | |\
-| |* SDK 上报：通过集成扣子罗盘 SDK 后上报的 Trace 数据。若尚未上报数据，请参考 [SDK 概述](/cozeloop/sdk)完成接入。 |\
-| |* Prompt 开发：在扣子罗盘创建并调试 Prompt 后上报的 Trace 数据。 |\
+| |* SDK 上报：通过集成TRAE罗盘轻量版 SDK 后上报的 Trace 数据。若尚未上报数据，请参考 [SDK 概述](/cozeloop/sdk)完成接入。 |\
+| |* Prompt 开发：在TRAE罗盘轻量版创建并调试 Prompt 后上报的 Trace 数据。 |\
 | |* Coze 智能体：使用 Coze 智能体后上报的 Trace 数据。 |\
 | |* Coze 应用：使用 Coze 应用后上报的 Trace 数据。 |\
 | |* Coze 工作流：使用 Coze 工作流后上报的 Trace 数据。 |\

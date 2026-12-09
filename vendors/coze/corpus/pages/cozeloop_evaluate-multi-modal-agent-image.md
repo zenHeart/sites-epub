@@ -6,7 +6,7 @@
 ## 准备工作 {#afce30d5}
 
 * 已搭建一个多模态 Agent，通过视觉理解模型或者多模态插件实现图片理解能力。
-* 使用扣子罗盘 SDK 为这个 Agent 上报 Trace 数据。扣子罗盘 SDK使用说明，参见[SDK 概述](/cozeloop/sdk)。关于如何使用多模态上报数据协议，可参考 [MessageList-Image Input](https://platform.openai.com/docs/api-reference/chat/create)。多模态 Trace 示例结构如下：
+* 使用TRAE罗盘轻量版 SDK 为这个 Agent 上报 Trace 数据。TRAE罗盘轻量版 SDK使用说明，参见[SDK 概述](/cozeloop/sdk)。关于如何使用多模态上报数据协议，可参考 [MessageList-Image Input](https://platform.openai.com/docs/api-reference/chat/create)。多模态 Trace 示例结构如下：
    ```JSON
    [
        {
@@ -25,7 +25,7 @@
 
 ## 步骤一：准备评测集 {#54679321}
 开始评测前，我们需要准备评测集，本教程以 Trace 回流评测集为例演示多模态评测集的准备工作。
-扣子罗盘 SDK 支持将 Trace 数据回流至评测集，我们可以将多模态 Agent 线上的真实对话对应的 Trace 数据回流到评测集中，作为评测实验的评测集，用于评估多模态 Agent 的图片理解能力。
+TRAE罗盘轻量版 SDK 支持将 Trace 数据回流至评测集，我们可以将多模态 Agent 线上的真实对话对应的 Trace 数据回流到评测集中，作为评测实验的评测集，用于评估多模态 Agent 的图片理解能力。
 操作步骤如下：
 
 1. 在左侧导航栏，选择**观测 > Trace**，并使用过滤器筛选出多模态 Agent 的 Trace 数据。
@@ -48,7 +48,7 @@
 
 
 ## 步骤三：创建评估器 {#d3426fb3}
-扣子罗盘提供了以下预置模板，用于多模态（图片）场景评测，你同样可以基于此模板再修改，或者从零开始自定义构建适用于你自己业务场景的评估器。
+TRAE罗盘轻量版提供了以下预置模板，用于多模态（图片）场景评测，你同样可以基于此模板再修改，或者从零开始自定义构建适用于你自己业务场景的评估器。
 <!-- @cols-width: 100,305,244 -->
 | | | | \
 |**场景** |**评测重点** |**评估器模板** |
@@ -115,8 +115,8 @@
 
 * 本文档基于 Trace 回流评测集进行评测，本质上度量的是 Agent 线上效果，即在线Agent根据用户问题的实际响应，因此也无需在配置实验时，配置评测对象以再获取实际响应，可以直接跳过评测对象环节。
 * 基于 Trace 进行多模态（图片）评测的重点在于：
-   * 使用扣子罗盘 SDK，按照 [OpenAI MessageList-Image Input](https://platform.openai.com/docs/api-reference/chat/create) 协议上报多模态数据。
-   * 在扣子罗盘观测模块，将 Span 数据正确回流到评测集。
+   * 使用TRAE罗盘轻量版 SDK，按照 [OpenAI MessageList-Image Input](https://platform.openai.com/docs/api-reference/chat/create) 协议上报多模态数据。
+   * 在TRAE罗盘轻量版观测模块，将 Span 数据正确回流到评测集。
       * 正确筛选出对应的 Span 节点
       * 正确地配置字段映射，多模态类型数据必须对应多模态类型数据。
    * 选择合适的评估器和模型进行实验，本示例中我们选择了适合图片理解场景的评估器和模型。

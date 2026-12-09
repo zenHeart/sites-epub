@@ -55,7 +55,7 @@
 ## 扣子编程
 
 - [模型](https://docs.coze.cn/guides_model.md): 该文档聚焦于模型服务，其中特别提到了扣子内置模型，可能涉及扣子内置模型的相关特点、应用场景、服务方式等内容，为了解模型服务提供了具体切入点。
-- [扣子编程介绍/什么是扣子编程](https://docs.coze.cn/guides_welcome.md): 扣子编程是AI驱动的应用开发平台，打造兼容多种范式的开发者生态。能帮用户构建交付全栈AI应用，提供AI编程与低代码开发支持，涵盖智能体、工作流等多种场景。具有交互式编程环境、生产级基建能力，可一站式部署生产级应用，让开发更高效。
+- [扣子编程介绍/什么是 TRAE 编程轻量版](https://docs.coze.cn/guides_welcome.md): 扣子编程是AI驱动的应用开发平台，打造兼容多种范式的开发者生态。能帮用户构建交付全栈AI应用，提供AI编程与低代码开发支持，涵盖智能体、工作流等多种场景。具有交互式编程环境、生产级基建能力，可一站式部署生产级应用，让开发更高效。
 - [扣子编程介绍/配额与限制](https://docs.coze.cn/guides_vibe_coding_limit.md): 该文档详细介绍了AI编程项目的使用限制和套餐权益。使用限制涵盖上传文件、编程环境、部署项目等方面，如文件大小限制、沙箱容量及回收机制等。套餐权益则针对不同版本，包括编程产物去品牌Logo、绑定自定义域名等，为用户了解和使用AI编程项目提供全面指导。
 - [常见问题](https://docs.coze.cn/guides_vibe_coding_faq.md): 该文档聚焦AI编程的常见问题，涵盖项目开发多方面。如成员编辑权限、跨空间复制限制等，还介绍了查看智能体模型方式、终端连接情况，以及获取与更改网页访问地址的方法，同时阐述了代码修改、智能体和工作流接入及日志查看等内容，为解决AI编程实际问题提供指引。
 - [动态与公告/产品动态](https://docs.coze.cn/guides_release_note.md): 该文档记录了扣子AI编程产品在2026年1月至6月期间的动态，包括AI编程多会话、多人协作、身份验证集成等功能更新，以及工作流画布优化、批量切换模型、订阅套餐权益调整等内容，为开发者提供了产品功能演进的详细信息。
@@ -294,7 +294,7 @@
 - [活动与公告/活动/双十一积分加赠活动](https://docs.coze.cn/double-11-credits-bonus.md): 本文档是扣子平台2026年双十一积分加赠活动公告，说明活动延期至11月12日，涵盖适用套餐、加赠额度、参与规则及常见问题，符合条件的个人版订阅可获更多积分，续订可保留权益。
 - [活动与公告/活动/个人高阶版与旗舰版首月优惠活动调整](https://docs.coze.cn/coze-premium-activity-adjustment-0819.md): 扣子个人高阶版与旗舰版首月优惠活动将于2026年8月19日00:00起调整，由首月5折变为7折，自动续订次月价格不变。套餐原价、内容及权益均保持不变，仅影响符合条件的新订阅用户。818活动期间购买仍可加赠积分，文中还解答了常见问题。
 - [活动与公告/活动/818 积分膨胀季，订阅套餐低至 4 折](https://docs.coze.cn/818_bonus_points_event.md): Seedance 2.5正式上线，开启限时积分赠送活动。活动期间，个人高阶版、旗舰版、尊享版套餐用户可获对应积分，首月套餐优惠叠加积分赠送，积分单位成本低至约4折。介绍了活动时间、发放对象、额度、时间与有效期、订阅状态说明及常见问题等内容。
-- [活动与公告/活动/关于扣子个人进阶版优惠活动调整的通知](https://docs.coze.cn/coze-premium-activity-adjustment.md): 扣子 Coze 团队发布通知，个人进阶版优惠活动于 2026 年 7 月 31 日 00:00 起调整，仅活动优惠价变动，套餐刊例价、内容及权益不变。介绍了连续包月、包年优惠价调整情况，说明影响范围及存量用户、重新订阅等相关事项，并解答常见问题。
+- [活动与公告/活动/关于 TRAE 轻量版个人进阶版优惠活动调整的通知](https://docs.coze.cn/coze-premium-activity-adjustment.md): 扣子 Coze 团队发布通知，个人进阶版优惠活动于 2026 年 7 月 31 日 00:00 起调整，仅活动优惠价变动，套餐刊例价、内容及权益不变。介绍了连续包月、包年优惠价调整情况，说明影响范围及存量用户、重新订阅等相关事项，并解答常见问题。
 - [活动与公告/活动/618 限时活动积分发放通知](https://docs.coze.cn/guides_618_bonus_points_event.md)
 - [活动与公告/活动/扣子个人版 3 倍积分膨胀限时活动细则](https://docs.coze.cn/guides_limited_time_3x_points_event.md)
 - [活动与公告/公告/扣子品牌即将升级为 TRAE 轻量版](https://docs.coze.cn/coze-brand-upgrade-for-personal.md): 扣子将于12月11日正式升级为TRAE轻量版，同步启用全新品牌标识，原有功能、权益、数据保持不变，升级期间推出登录积分限时翻倍、会员套餐两端通用等福利，同时公布全新官网地址及过渡期安排。
@@ -302,9 +302,9 @@
 - [活动与公告/公告/扣子更名为 TRAE 轻量版及访问地址变更公告（团队版）](https://docs.coze.cn/coze-brand-upgrade-for-team.md): 本公告告知扣子团队版用户，2026年12月11日起扣子更名为TRAE轻量版，同步更新产品标识与网页访问地址，说明新旧网址过渡安排、需调整的配置项及相关注意事项，保障用户平稳完成切换。
 - [活动与公告/公告/扣子企业版套餐调整补充公告](https://docs.coze.cn/enterprise-plan-adjustment-notice.md)
 - [活动与公告/公告/扣子团队版套餐调整公告](https://docs.coze.cn/team-plan-adjustment-notice.md)
-- [活动与公告/公告/扣子账号体系融合升级](https://docs.coze.cn/coze-account-upgrade-and-integration.md): 本公告告知扣子用户自2026年12月2日起账号将统一升级为豆包飞书账号，涵盖升级方案、权益保障、换绑操作、不升级处理方式等关键注意事项，保障用户顺利完成账号融合。
+- [活动与公告/公告/TRAE 轻量版账号体系融合升级](https://docs.coze.cn/coze-account-upgrade-and-integration.md): 本公告告知扣子用户自2026年12月2日起账号将统一升级为豆包飞书账号，涵盖升级方案、权益保障、换绑操作、不升级处理方式等关键注意事项，保障用户顺利完成账号融合。
 - [活动与公告/公告/积分单位调整公告](https://docs.coze.cn/credits-unit-update.md): 这是扣子平台发布的积分单位调整公告，明确2026年11月5日起执行25旧积分折算1新积分的规则，说明各类积分换算方案、实际购买力不变，同时解答用户常见疑问。
-- [活动与公告/公告/扣子个人版套餐价格调整公告](https://docs.coze.cn/subscription-plan-adjustment-20261112.md): 本公告说明扣子个人版4档套餐将于2026年11月12日起调整订阅价格与月度积分额度，功能权益保持不变，明确新购、续订用户执行规则及常见问题解答。
+- [活动与公告/公告/个人版套餐价格调整公告](https://docs.coze.cn/subscription-plan-adjustment-20261112.md): 本公告说明扣子个人版4档套餐将于2026年11月12日起调整订阅价格与月度积分额度，功能权益保持不变，明确新购、续订用户执行规则及常见问题解答。
 - [活动与公告/公告/扣子企业版停止新售与续费](https://docs.coze.cn/enterprise-plan-discontinuation-notice.md): 本公告为扣子Coze团队发布的扣子企业版下线通知，明确分阶段停止新售、全面下线的时间节点，同步说明退款、过渡期使用、客户服务等相关安排，解答常见问题，提醒企业用户提前做好业务调整。
 - [活动与公告/公告/企业版套餐定价调整](https://docs.coze.cn/guides_enterprise_plan_pricing_adjustment.md): 扣子企业版套餐定价调整通知，自2026年7月14日起生效。因服务投入和运维成本增加，价格和权益调整。介绍了企业标准版和旗舰版套餐调整前后价格及费用构成，还说明了套餐权益及存量用户安排，如2026年7月14日前购买或续费仍按现行价格执行等。
 - [活动与公告/公告/扣子订阅套餐升级](https://docs.coze.cn/guides_20260119_coze_premium_upgraded.md): 扣子空间和开发平台升级为扣子和扣子编程产品，订阅套餐等全面升级。2026年1月18日新套餐上线，旧版套餐续费截止至12月31日。介绍了升级内容，如新增功能、套餐档位调整等，还说明了对个人版、团队版、企业版、专业版用户的影响及老用户优惠活动。
@@ -844,90 +844,18 @@
 
 ## 扣子罗盘
 
-- [新功能发布记录](https://docs.coze.cn/cozeloop_cozeloop-release-notes.md)
 - [什么是扣子罗盘](https://docs.coze.cn/cozeloop_what-is-cozeloop.md)
 - [体验扣子罗盘](https://docs.coze.cn/cozeloop_explore-cozeloop.md)
 - [把 OpenClaw 的 Trace 上报到扣子罗盘](https://docs.coze.cn/cozeloop_openclaw_trace_report.md)
-- [提示词管理/什么是提示词](https://docs.coze.cn/cozeloop_what-is-prompt.md)
-- [提示词管理/开发提示词](https://docs.coze.cn/cozeloop_create-prompt.md)
-- [SDK/SDK 概述](https://docs.coze.cn/cozeloop_sdk.md)
-- [观测/什么是观测](https://docs.coze.cn/cozeloop_what-is-trace.md)
-- [观测/查看数据/查看 Trace 数据](https://docs.coze.cn/cozeloop_trace-data.md)
-- [观测/数据回流/Trace 数据回流](https://docs.coze.cn/cozeloop_save-trace-to-dataset.md)
-- [观测/Trace 自动评测](https://docs.coze.cn/cozeloop_auto-evaluation.md)
-- [观测/查看数据/查看统计数据](https://docs.coze.cn/cozeloop_trace-statistics.md)
-- [实践教程/基于 Trace 自动评测 Agent](https://docs.coze.cn/cozeloop_evaluate_trace_of_react_agent.md)
 - [评测/什么是评测](https://docs.coze.cn/cozeloop_what-is-evaluation.md)
 - [评测/评测入门教程](https://docs.coze.cn/cozeloop_evaluation-quick-start.md)
-- [评测/评测集/管理评测集](https://docs.coze.cn/cozeloop_create-dataset.md)
 - [评测/评测集/向评测集添加多模态数据](https://docs.coze.cn/cozeloop_multi-modal-dataset.md)
-- [评测/评测集/智能合成评测数据](https://docs.coze.cn/cozeloop_dataset_ai_synthesis.md)
-- [评测/评估器/管理自建评估器](https://docs.coze.cn/cozeloop_create_evaluators.md)
-- [评测/管理实验](https://docs.coze.cn/cozeloop_create-experiments.md)
-- [评测/人工标注评测数据](https://docs.coze.cn/cozeloop_manual_annotation_evaluation_data.md)
-- [评测/轨迹评测介绍](https://docs.coze.cn/cozeloop_trajectory-evaluation.md)
 - [SDK/SDK 鉴权](https://docs.coze.cn/cozeloop_authentication-for-sdk.md)
-- [SDK/Go SDK/快速开始](https://docs.coze.cn/cozeloop_go-sdk.md)
-- [SDK/Go SDK/最佳实践](https://docs.coze.cn/cozeloop_go-sdk-best-practice.md)
-- [SDK/Python SDK/快速开始](https://docs.coze.cn/cozeloop_python-sdk.md)
-- [SDK/Python SDK/最佳实践](https://docs.coze.cn/cozeloop_python-sdk-best-practice.md)
-- [SDK/Python SDK/通过版本标识拉取 Prompt 版本](https://docs.coze.cn/cozeloop_prompt-version-tag-for-python-sdk.md)
-- [SDK/Python SDK/调用 Prompt](https://docs.coze.cn/cozeloop_ptaas-for-python-sdk.md)
 - [SDK/Node.js SDK/快速开始](https://docs.coze.cn/cozeloop_quick-start-nodejs.md)
-- [SDK/Node.js SDK/最佳实践](https://docs.coze.cn/cozeloop_js-sdk-best-practice.md)
-- [SDK/Node.js SDK/通过版本标识拉取 Prompt 版本](https://docs.coze.cn/cozeloop_prompt-version-tag-for-nodejs-sdk.md)
-- [SDK/Node.js SDK/调用 Prompt](https://docs.coze.cn/cozeloop_ptaas-for-nodejs-sdk.md)
-- [SDK/错误码](https://docs.coze.cn/cozeloop_error-codes.md)
-- [观测/数据上报/数据上报概述](https://docs.coze.cn/cozeloop_trace_integrate.md)
-- [观测/数据上报/OpenTelemetry/OpenTelemetry Trace](https://docs.coze.cn/cozeloop_opentelemetry_trace_overview.md)
-- [观测/数据上报/OpenTelemetry/通过 OpenTelemetry SDK 上报 Trace](https://docs.coze.cn/cozeloop_opentelemetry_sdk_trace_report.md)
-- [观测/数据上报/OpenTelemetry/OpenTelemetry 字段映射](https://docs.coze.cn/cozeloop_opentelemetry_field_mapping.md)
-- [观测/数据上报/网关/LiteLLM Proxy](https://docs.coze.cn/cozeloop_litellm_proxy_native_trace_report.md)
-- [观测/数据上报/网关/[Offline]LiteLLM Proxy: 通过 OpenAI Client Wrapper 上报](https://docs.coze.cn/cozeloop_litellm_proxy_trace_report.md)
-- [观测/数据上报/获取扣子罗盘空间 ID](https://docs.coze.cn/cozeloop_get_workspace_id_and_token.md)
-- [观测/数据上报/AI 框架/AutoGen](https://docs.coze.cn/cozeloop_ccepfu6a.md)
-- [观测/数据上报/AI 框架/Claude Agent SDK (Python)](https://docs.coze.cn/cozeloop_claude-agent-trace-report-python.md)
-- [观测/数据上报/AI 框架/Claude Agent SDK (Node.js)](https://docs.coze.cn/cozeloop_claude-agent-trace-report-nodejs.md)
-- [观测/数据上报/AI 框架/CrewAI](https://docs.coze.cn/cozeloop_crewai_trace_report.md)
-- [观测/数据上报/AI 框架/Eino](https://docs.coze.cn/cozeloop_eino_trace_report.md)
-- [观测/数据上报/AI 框架/Google ADK](https://docs.coze.cn/cozeloop_google_adk_trace_report.md)
-- [观测/数据上报/AI 框架/Instructor](https://docs.coze.cn/cozeloop_4pfm2qg4.md)
-- [观测/数据上报/AI 框架/LangChain & LangGraph & DeepAgents](https://docs.coze.cn/cozeloop_langchain_langgraph_trace_report.md)
-- [观测/数据上报/Model Provider/OpenAI Chat & Responses](https://docs.coze.cn/cozeloop_openai_chat_trace_report.md)
-- [观测/数据上报/AI 框架/LlamaIndex](https://docs.coze.cn/cozeloop_llamaindex_trace_report.md)
-- [观测/数据上报/AI 框架/LiteLLM SDK](https://docs.coze.cn/cozeloop_litellm_sdk_trace_report.md)
-- [观测/数据上报/AI 框架/OpenAI Agent](https://docs.coze.cn/cozeloop_openai_agent_trace_report.md)
-- [观测/数据上报/AI 框架/Pydantic AI](https://docs.coze.cn/cozeloop_bk96f0wr.md)
-- [观测/数据上报/AI 框架/Spring AI](https://docs.coze.cn/cozeloop_opentelemetry_spring_ai_trace_report.md)
-- [观测/人工标注 Trace](https://docs.coze.cn/cozeloop_manual_annotation.md)
-- [提示词管理/编写提示词](https://docs.coze.cn/cozeloop_prompt.md)
-- [提示词管理/调试提示词](https://docs.coze.cn/cozeloop_debug-prompt.md)
-- [提示词管理/智能优化提示词](https://docs.coze.cn/cozeloop_optimize-prompts-with-ai.md)
-- [提示词管理/管理提示词版本](https://docs.coze.cn/cozeloop_prompt_version.md)
 - [提示词管理/管理扣子提示词](https://docs.coze.cn/cozeloop_coze-prompt.md)
-- [SDK/Go SDK/通过版本标识拉取 Prompt 版本](https://docs.coze.cn/cozeloop_prompt-version-tag-for-go-sdk.md)
-- [实践教程/通过 Code 评估器评测 Agent](https://docs.coze.cn/cozeloop_code_evaluator_and_experiments.md)
-- [实践教程/评测多模态（图片） Agent](https://docs.coze.cn/cozeloop_evaluate-multi-modal-agent-image.md)
-- [实践教程/评测多模态（视频）Agent](https://docs.coze.cn/cozeloop_evaluate-multi-modal-agent-video.md)
-- [实践教程/评测扣子工作流](https://docs.coze.cn/cozeloop_evaluate_coze_workflow.md)
-- [实践教程/评测扣子智能体](https://docs.coze.cn/cozeloop_evaluate_coze_agent.md)
-- [SDK/Go SDK/调用 Prompt](https://docs.coze.cn/cozeloop_ptaas-for-go-sdk.md)
-- [应用注册/火山智能体注册](https://docs.coze.cn/cozeloop_register_veadk.md)
-- [评测/评估器/预置评估器](https://docs.coze.cn/cozeloop_code_evaluator.md)
-- [提示词管理/配置模型](https://docs.coze.cn/cozeloop_configure-model.md)
-- [实践教程/轨迹评测/实时评测行程规划 Agent 的轨迹](https://docs.coze.cn/cozeloop_realtime-trajectory-evaluation-tutorial.md)
-- [实践教程/轨迹评测/通过数据回流评测行程规划 Agent 的轨迹](https://docs.coze.cn/cozeloop_trajectory-evaluation-tutorial.md)
-- [观测/数据上报/AI 框架/Semantic Kernel](https://docs.coze.cn/cozeloop_h5xygmdt.md)
-- [观测/数据上报/AI 框架/VeADK](https://docs.coze.cn/cozeloop_veadk_trace_report.md)
 - [观测/数据上报/AI 框架/扣子工作流](https://docs.coze.cn/cozeloop_coze_workflow_trace_report.md)
 - [观测/数据上报/AI 框架/扣子智能体](https://docs.coze.cn/cozeloop_coze_agent_trace_report.md)
-- [SDK/Java SDK/快速开始](https://docs.coze.cn/cozeloop_quickstart-java-sdk.md)
-- [SDK/Java SDK/最佳实践](https://docs.coze.cn/cozeloop_best-practices-java-sdk.md)
-- [SDK/Java SDK/通过版本标识拉取 Prompt 版本](https://docs.coze.cn/cozeloop_prompt-version-tag-for-java-sdk.md)
-- [SDK/Java SDK/调用 Prompt](https://docs.coze.cn/cozeloop_ptaas-for-java-sdk.md)
-- [观测/数据上报/AI 编码助手/Claude Code](https://docs.coze.cn/cozeloop_p3hj6izn.md)
 - [API/查询 Trace 列表](https://docs.coze.cn/cozeloop_spans_search.md): 该文档主要介绍了查询Trace列表的相关信息，包括基础信息如请求方式、地址、权限、QPS限制等，还详细说明了请求参数，涵盖Header、Body各参数要求，以及filters Object和order_bys Object的具体内容，最后展示了返回参数。为查询Trace列表提供了全面的操作指南。
-- [API/添加 listLoopTrace 权限](https://docs.coze.cn/add-listlooptrace-permission.md): 本文档聚焦于在扣子罗盘中添加listLoopTrace权限，详细介绍了具体的添加方法与操作流程，帮助用户了解如何在该系统中成功添加此项权限，以便更好地进行相关操作与管理。
 
 ## 客户案例
 
@@ -969,7 +897,7 @@
 - [套餐与积分/扣子个人订阅版（及云盘包）专用协议（含自动续费）](https://docs.coze.cn/guides_personal_payment_agreement.md): 该文档为扣子个人订阅版专用协议，含自动续费条款。介绍了协议适用范围、定义解释，说明了付费服务类别、用户权益、使用规则等，如不同版本权益有差异，开通后有专属权益、积分等，还阐述了服务开通、权益调整、账号登录限制及自动续费等相关规定。
 - [套餐与积分/扣子团队订阅版专用协议（含自动续费条款）](https://docs.coze.cn/guides_coze_team_payment_agreement.md): 该文档是扣子团队订阅版专用协议，含自动续费条款。介绍了协议适用范围、定义解释、付费服务说明及规则、知识产权等内容。明确了服务开通、付费、退费规则，以及用户对服务的使用权限和知识产权归属等，适用于购买扣子团队订阅版服务的用户。
 - [套餐与积分/扣子团队订阅版服务等级协议](https://docs.coze.cn/guides_coze_team_sla.md): 该文档是扣子团队订阅版服务等级协议，规定了服务可用性等级指标及补偿方案。明确了团队订阅版定义、服务周期等概念，阐述服务可用性计算方式、承诺及免责情形，还说明了补偿标准、申请时限等内容，同时提及扣子有权修改协议。
-- [套餐与积分/扣子活动积分规则](https://docs.coze.cn/guides_coze_points_activity_rules.md): 该文档是扣子活动积分规则，介绍了活动时间、参与对象及方式、奖励规则、积分说明等内容。活动不定期开展，包括每日登录、新用户首次注册、老用户升级专享等奖励，积分可用于平台消费，还对积分发放时效、有效期及相关注意事项做了说明。
+- [套餐与积分/TRAE 轻量版活动积分规则](https://docs.coze.cn/guides_coze_points_activity_rules.md): 该文档是扣子活动积分规则，介绍了活动时间、参与对象及方式、奖励规则、积分说明等内容。活动不定期开展，包括每日登录、新用户首次注册、老用户升级专享等奖励，积分可用于平台消费，还对积分发放时效、有效期及相关注意事项做了说明。
 - [套餐与积分/增值税普通发票确认书](https://docs.coze.cn/guides_general_vat_invoice_confirmation.md)
 - [条款与规范/扣子平台内容发布标准和规范](https://docs.coze.cn/guides_content_principles.md)
 - [其他协议/开源声明/开源声明](https://docs.coze.cn/guides_osn.md): 该文档为开源声明，列出了产品中可能包含的第三方软件组件及其对应的开源许可协议，如@blueprintjs/core遵循Apache License 2.0，众多组件遵循MIT License等，还详细介绍了Apache License 2.0的相关条款。
@@ -977,18 +905,18 @@
 - [移动端相关/扣子应用权限申请与使用情况说明](https://docs.coze.cn/guides_space_device_permission_list.md)
 - [移动端相关/扣子第三方信息共享清单](https://docs.coze.cn/guides_space_3rd_party_info.md)
 - [移动端相关/声纹识别服务隐私声明](https://docs.coze.cn/voiceprint-recognition-privacy-notice.md): 该文档是北京春田知韵科技有限公司关于扣子产品声纹识别功能的隐私声明。介绍了声纹识别功能用途，阐述了信息收集、使用规则，包括采集方式、存储与删除规定等，强调重视用户隐私安全，遵循相关法规及政策保护个人信息，声明还涉及适用范围、更新等内容。
-- [技能相关/扣子创作者技能服务协议](https://docs.coze.cn/guides_skills_creator_service_terms.md): 该文档是扣子创作者技能服务协议，介绍了协议生效日期、适用范围，对创作者、用户、技能等进行定义，说明了技能设置类型与发布要求，如授予扣子相关许可、提交原创或授权内容等，还提及技能下架等内容，规范创作者在扣子平台的技能服务相关行为。
-- [技能相关/扣子技能服务协议](https://docs.coze.cn/guides_paid_skills_service_terms.md): 该文档是扣子技能服务协议，介绍了协议的更新及生效时间，明确了适用范围。定义了技能、用户等相关术语，阐述了用户获得的授权，包括开源和付费技能的使用规定等，还说明了购买、使用技能的相关事宜，如付费方式、价格标准及退款政策等。
+- [技能相关/TRAE 轻量版创作者技能服务协议](https://docs.coze.cn/guides_skills_creator_service_terms.md): 该文档是扣子创作者技能服务协议，介绍了协议生效日期、适用范围，对创作者、用户、技能等进行定义，说明了技能设置类型与发布要求，如授予扣子相关许可、提交原创或授权内容等，还提及技能下架等内容，规范创作者在扣子平台的技能服务相关行为。
+- [技能相关/TRAE 轻量版技能服务协议](https://docs.coze.cn/guides_paid_skills_service_terms.md): 该文档是扣子技能服务协议，介绍了协议的更新及生效时间，明确了适用范围。定义了技能、用户等相关术语，阐述了用户获得的授权，包括开源和付费技能的使用规定等，还说明了购买、使用技能的相关事宜，如付费方式、价格标准及退款政策等。
 - [扣子隐私政策](https://docs.coze.cn/guides_privacy.md): 介绍了如何收集、使用、存储个人信息，对Cookie等技术的使用，以及数据处理涉及的合作方等内容。强调重视用户信息保护，建议用户认真阅读，不同意则停止使用，使用即视为接受。
 - [扣子用户协议](https://docs.coze.cn/guides_terms-of-service.md): 这是扣子用户协议，涵盖服务介绍、账号规定、协议变更等内容。介绍了扣子平台各类服务及付费版本情况，明确账号注册方式，阐述协议变更通知方式，还对使用服务、发布内容等方面做了规定，帮助用户了解使用扣子服务的相关规则和责任。
-- [条款与规范/扣子注销须知](https://docs.coze.cn/guides_deactivate.md): 该文档为扣子注销须知，详细说明了注销账号前需知晓的事项。强调注销不可恢复，要满足账号安全、财产结清、权限解除等条件。还阐述了注销后的影响，如无法找回相关内容信息，以及账号涉及纠纷时的处理方式等，帮助用户全面了解扣子账号注销流程及后果。
-- [条款与规范/扣子云盘使用须知](https://docs.coze.cn/coze-drive-terms-of-use.md): 该文档是扣子云盘使用须知，介绍了扣子云盘是在线文件存储与管理功能，用户可通过多种方式访问操作。说明了上传内容保证，如用户担责、内容合法等。还阐述了云盘数据处理及保护，涵盖文件收集处理、信息安全等方面，强调用户要合法合规使用。
+- [条款与规范/TRAE 轻量版注销须知](https://docs.coze.cn/guides_deactivate.md): 该文档为扣子注销须知，详细说明了注销账号前需知晓的事项。强调注销不可恢复，要满足账号安全、财产结清、权限解除等条件。还阐述了注销后的影响，如无法找回相关内容信息，以及账号涉及纠纷时的处理方式等，帮助用户全面了解扣子账号注销流程及后果。
+- [条款与规范/TRAE 轻量版云盘使用须知](https://docs.coze.cn/coze-drive-terms-of-use.md): 该文档是扣子云盘使用须知，介绍了扣子云盘是在线文件存储与管理功能，用户可通过多种方式访问操作。说明了上传内容保证，如用户担责、内容合法等。还阐述了云盘数据处理及保护，涵盖文件收集处理、信息安全等方面，强调用户要合法合规使用。
 - [火山相关/火山引擎服务条款与隐私政策](https://docs.coze.cn/guides_gitl4wjg.md)
-- [火山相关/扣子订阅版专用条款](https://docs.coze.cn/guides_pro_special_terms.md): 该文档为扣子订阅版专用条款，生效于2026年1月19日。适用于扣子订阅版服务，与其他相关协议共同构成完整协议。明确了术语定义，阐述计费规则、知识产权归属及使用规则等内容，如不同版本套餐权益不同，服务所有权归火山引擎，使用时需遵循相关规定。
-- [火山相关/扣子服务等级协议](https://docs.coze.cn/guides_service_level_agreement.md)
+- [火山相关/TRAE 轻量版订阅版专用条款](https://docs.coze.cn/guides_pro_special_terms.md): 该文档为扣子订阅版专用条款，生效于2026年1月19日。适用于扣子订阅版服务，与其他相关协议共同构成完整协议。明确了术语定义，阐述计费规则、知识产权归属及使用规则等内容，如不同版本套餐权益不同，服务所有权归火山引擎，使用时需遵循相关规定。
+- [火山相关/TRAE 轻量版服务等级协议](https://docs.coze.cn/guides_service_level_agreement.md)
 - [火山相关/其他相关协议](https://docs.coze.cn/guides_other_agreements.md)
 - [其他协议/「音乐搜索与播放」服务协议](https://docs.coze.cn/guides_plugin_sla_search_music.md)
 - [其他协议/模板相关/扣子模板服务条款](https://docs.coze.cn/guides_terms_of_template.md)
-- [其他协议/模板相关/扣子创作者模板服务条款](https://docs.coze.cn/guides_terms_of_template_for_creators.md): 该文档为扣子创作者模板服务条款，介绍了服务的更新及生效日期，明确了创作者、用户、模板的定义。阐述了模板类型设置、发布要求、定价规则，说明了模板收益提现、管理等内容，还提及模板维护、版本更新等其他事项，规范创作者在扣子平台的相关行为。
-- [其他协议/模板相关/扣子创作者模板服务条款（担保模式）](https://docs.coze.cn/guides_template_creator_terms_guarantee_model.md): 该文档为扣子创作者模板服务条款（担保模式），涵盖更新及生效日期。明确创作者、用户、模板定义，介绍模板类型设置、发布要求、定价规则，阐述模板收益提现、管理等相关内容，包括收款渠道、服务费扣除、税费承担等，还提及模板维护与版本更新责任。
+- [其他协议/模板相关/TRAE 轻量版创作者模板服务条款](https://docs.coze.cn/guides_terms_of_template_for_creators.md): 该文档为扣子创作者模板服务条款，介绍了服务的更新及生效日期，明确了创作者、用户、模板的定义。阐述了模板类型设置、发布要求、定价规则，说明了模板收益提现、管理等内容，还提及模板维护、版本更新等其他事项，规范创作者在扣子平台的相关行为。
+- [其他协议/模板相关/TRAE 轻量版创作者模板服务条款（担保模式）](https://docs.coze.cn/guides_template_creator_terms_guarantee_model.md): 该文档为扣子创作者模板服务条款（担保模式），涵盖更新及生效日期。明确创作者、用户、模板定义，介绍模板类型设置、发布要求、定价规则，阐述模板收益提现、管理等相关内容，包括收款渠道、服务费扣除、税费承担等，还提及模板维护与版本更新责任。
 - [其他协议/开源声明/桌面端开源软件声明](https://docs.coze.cn/desktop-open-source-software-declaration.md): 该文档为桌面端开源软件声明，详细列出了众多开源软件组件，包括其名称、URL及开源协议，如Apache-2.0、MIT等，有助于了解软件的开源情况及相关许可信息。

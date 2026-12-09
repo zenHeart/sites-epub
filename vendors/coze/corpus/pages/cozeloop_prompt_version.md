@@ -2,7 +2,7 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-扣子罗盘会自动记录提示词的历史版本，你可以查看版本记录、调试指定的历史版本，或者还原提示词到指定版本。每个提示词版本可添加版本标识，你也可以根据版本标识实现版本控制。
+TRAE罗盘轻量版会自动记录提示词的历史版本，你可以查看版本记录、调试指定的历史版本，或者还原提示词到指定版本。每个提示词版本可添加版本标识，你也可以根据版本标识实现版本控制。
 ## 提交新版本 {#6b61e286}
 参考以下步骤，提交 Prompt：
 
@@ -52,7 +52,7 @@
 在历史版本记录中，选中一个历史版本，然后单击**创建副本**复制一个与目标历史记录版本配置相同的 Prompt 副本；或单击**还原为此版本**回退至目标历史版本的 Prompt 配置。
 ![Image=586x309](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/7b417668d0e34a5e8f708e54b80b1dbd~tplv-goo7wpa0wc-image.image)
 ## 使用版本标识 {#d76feef4}
-扣子罗盘支持用户给 Prompt 不同版本添加标识，用于标记版本特性，开发者可以在不同环境（生产/测试）中拉取特定 Prompt 版本，以满足运行时版本控制的目的。扣子罗盘预置 3 个系统标识（production、beta、test），你也可以手动添加自定义标识。
+TRAE罗盘轻量版支持用户给 Prompt 不同版本添加标识，用于标记版本特性，开发者可以在不同环境（生产/测试）中拉取特定 Prompt 版本，以满足运行时版本控制的目的。TRAE罗盘轻量版预置 3 个系统标识（production、beta、test），你也可以手动添加自定义标识。
 :::tip 说明
 * 已创建的自定义标识无法删除或修改名称，创建时请谨慎操作。
 * 自定义版本标识在工作空间内有效，空间内的所有 Prompt 均可使用。

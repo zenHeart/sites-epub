@@ -2,10 +2,10 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-本文介绍如何使用 OpenTelemetry 协议将 Google ADK（Application Development Kit）运行过程的 Trace 数据自动上报到扣子罗盘。 
+本文介绍如何使用 OpenTelemetry 协议将 Google ADK（Application Development Kit）运行过程的 Trace 数据自动上报到TRAE罗盘轻量版。 
 ## 功能介绍 {#81776863}
-[Google ADK](https://google.github.io/adk-docs/get-started/quickstart) 是一个灵活且模块化的框架，用于开发和部署 AI Agent。通过与 OpenTelemetry 集成，能够自动捕获 Google ADK 运行过程中的关键操作和性能指标，并将这些信息作为 Trace 数据上报到扣子罗盘，完成可视化分析。本集成方案适用于需要监控 AI Agent 运行性能、排查模型调用延迟或工具交互问题的场景。
-本文以 Python SDK 为例，介绍如何通过 OpenTelemetry  SDK 将应用程序的 Trace 数据上报至扣子罗盘平台，从而实现对应用程序性能和行为的高效监控与分析。
+[Google ADK](https://google.github.io/adk-docs/get-started/quickstart) 是一个灵活且模块化的框架，用于开发和部署 AI Agent。通过与 OpenTelemetry 集成，能够自动捕获 Google ADK 运行过程中的关键操作和性能指标，并将这些信息作为 Trace 数据上报到TRAE罗盘轻量版，完成可视化分析。本集成方案适用于需要监控 AI Agent 运行性能、排查模型调用延迟或工具交互问题的场景。
+本文以 Python SDK 为例，介绍如何通过 OpenTelemetry  SDK 将应用程序的 Trace 数据上报至TRAE罗盘轻量版平台，从而实现对应用程序性能和行为的高效监控与分析。
 ## 准备工作  {#67ff72a1}
 使用 OpenTelemetry Python SDK 前，需要先安装 Python SDK 以及相关的依赖库。 
 
@@ -31,7 +31,7 @@
 
 
 ## 配置环境变量  {#43db0fc6}
-在上报 Trace 数据前，你需要正确配置 OpenTelemetry 的环境变量，以确保 Google ADK 应用能够正常调用 OpenAI 模型，并能正确发送 Trace 数据到指定的扣子罗盘空间中。环境变量配置格式及说明如下：
+在上报 Trace 数据前，你需要正确配置 OpenTelemetry 的环境变量，以确保 Google ADK 应用能够正常调用 OpenAI 模型，并能正确发送 Trace 数据到指定的TRAE罗盘轻量版空间中。环境变量配置格式及说明如下：
 ```Python
 OTEL_EXPORTER_OTLP_HEADERS=cozeloop-workspace-id={CozeLoop空间ID},Authorization=Bearer {个人访问令牌或服务访问令牌}
 OTEL_EXPORTER_OTLP_TRACES_ENDPOINT=https://api.coze.cn/v1/loop/opentelemetry/v1/traces
@@ -43,19 +43,19 @@ GOOGLE_API_KEY=***
 |**环境变量** |**说明** |
 |---|---|
 | | | \
-|OTEL_EXPORTER_OTLP_HEADERS  |设置上报数据时所需的扣子罗盘认证信息和工作空间标识。包括如下参数：  |\
+|OTEL_EXPORTER_OTLP_HEADERS  |设置上报数据时所需的TRAE罗盘轻量版认证信息和工作空间标识。包括如下参数：  |\
 | | |\
-| |* cozeloop-workspace-id：配置为扣子罗盘工作空间 ID。获取步骤，请参考[获取扣子罗盘工作空间 ID](/cozeloop/get_workspace_id_and_token#01dede13)。 |\
-| |* Authorization：配置为扣子罗盘的个人访问令牌或服务访问令牌。获取步骤，请参考[配置个人访问令牌](/cozeloop/authentication-for-sdk#05d27a86)、[配置服务访问令牌](/cozeloop/authentication-for-sdk#83f924a1)。 |
+| |* cozeloop-workspace-id：配置为TRAE罗盘轻量版工作空间 ID。获取步骤，请参考[获取TRAE罗盘轻量版工作空间 ID](/cozeloop/get_workspace_id_and_token#01dede13)。 |\
+| |* Authorization：配置为TRAE罗盘轻量版的个人访问令牌或服务访问令牌。获取步骤，请参考[配置个人访问令牌](/cozeloop/authentication-for-sdk#05d27a86)、[配置服务访问令牌](/cozeloop/authentication-for-sdk#83f924a1)。 |
 | | | \
 |OTEL_EXPORTER_OTLP_TRACES_ENDPOINT  |指定 OpenTelemetry 数据的上报地址，固定为 `https://api.coze.cn/v1/loop/opentelemetry/v1/traces`。  |
 | | | \
 |GOOGLE_API_KEY |配置 Gemini 模型的 API Key。获取方式请参考 [API Key](https://ai.google.dev/gemini-api/docs/api-key?hl=zh-cn)。 |
 
 ## 上报 Trace  {#ba4bea81}
-完成上述配置后，可使用 Gemini 模型调用 AI 对话，并通过 OpenTelemetry Python SDK 上报 Trace 数据到扣子罗盘。以下示例将分别展示自动上报 Trace 数据与上报自定义 Span 节点数据的具体实现方式。
+完成上述配置后，可使用 Gemini 模型调用 AI 对话，并通过 OpenTelemetry Python SDK 上报 Trace 数据到TRAE罗盘轻量版。以下示例将分别展示自动上报 Trace 数据与上报自定义 Span 节点数据的具体实现方式。
 ### 自动上报 {#2936cdb4}
-在本示例中，Google ADK 框架基于 Google Gemini 模型，创建了一个能回答城市天气和时间的智能体，并通过 OpenTelemetry SDK 自动收集和上报模型调用、工具使用、会话管理等交互过程的 Trace 数据到扣子罗盘，从而实现对模型调用过程的全面监控和分析。
+在本示例中，Google ADK 框架基于 Google Gemini 模型，创建了一个能回答城市天气和时间的智能体，并通过 OpenTelemetry SDK 自动收集和上报模型调用、工具使用、会话管理等交互过程的 Trace 数据到TRAE罗盘轻量版，从而实现对模型调用过程的全面监控和分析。
 :::tip 说明
 使用 GOOGLE_API_KEY 时，需要置为 US 地区网络。
 :::
@@ -205,7 +205,7 @@ with tracer.start_as_current_span("root_span") as span:
 ```
 
 ## 查看 Trace {#7baf7594}
-上报 Trace 数据后，你可以在[扣子罗盘](https://loop.coze.cn/)的 **Trace** 页面，找到并单击目标 Span，查看上报的 Trace 数据。
+上报 Trace 数据后，你可以在[TRAE罗盘轻量版](https://loop.coze.cn/)的 **Trace** 页面，找到并单击目标 Span，查看上报的 Trace 数据。
 ![Image=721x452](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/d6abfb13cbb74cebb313c817fae42c25~tplv-goo7wpa0wc-image.image)
 ## 更多示例 {#5a94e24b}
 关于上报 Google ADK Trace 数据的更多示例，请参考 [Google ADK](https://github.com/coze-dev/cozeloop-examples/tree/main/python/integration/framework/google_adk)。

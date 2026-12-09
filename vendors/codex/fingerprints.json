@@ -134,6 +134,7 @@
   "codex/enterprise/workspace-analytics": "554430da87c7faa3d6e5d7154545c49d3b3b3b3480327f74ae0f411cbadaf289",
   "codex/enterprise/workspace-model-availability": "509a91f7ea3f9eea74a429973dc6efad8b6801c451cd17f020d5334d205e51f7",
   "codex/environments/cloud-environments": "341b6a58e1f459e2499e3e747602536f6658c720d0425d98d4a214b9fc81d84a",
+  "codex/environments/dev-box": "d1aad3f6b018762e8a7c4d8538b1bbdf844647865a3ed090374285c1066f3327",
   "codex/environments/git-worktrees": "8a9331bcf0f134854f4f7e4a3734617995e208b5aea6e2250ce320d20a247368",
   "codex/environments/local-environment": "06c2922d0610ed08d2d2a2338d107f4fc68f9a056790cb9ab0fdb933aa800d5d",
   "codex/environments/modes": "64d4650883e84046be1dd727c0af6605be3dc9391006ce920114f68d15e470a8",

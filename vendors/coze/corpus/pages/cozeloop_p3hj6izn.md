@@ -2,13 +2,13 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-本文介绍如何通过集成扣子罗盘 SDK，将 Claude Code 的开发会话与工具调用轨迹上报至扣子罗盘，实现开发过程的可观测性、分析与评测。
+本文介绍如何通过集成TRAE罗盘轻量版 SDK，将 Claude Code 的开发会话与工具调用轨迹上报至TRAE罗盘轻量版，实现开发过程的可观测性、分析与评测。
 :::tip 说明
-扣子罗盘 SDK 会自动处理数据构型与上报细节，你只需关注核心业务逻辑。
+TRAE罗盘轻量版 SDK 会自动处理数据构型与上报细节，你只需关注核心业务逻辑。
 :::
 ## 功能介绍 {#5f497529}
 集成方案通过 Claude Code 内置的 hooks 系统实现。该系统允许在会话生命周期的特定节点（如每次响应结束后的 Stop 阶段）执行自定义命令。
-通过一个简单的 Python Hook 脚本，你可以自动捕获 Claude Code 的本地会话记录 (`.jsonl`)，并将其构造成符合 OpenTelemetry 规范的 Span，实时上报至扣子罗盘。Python Hook 脚本的主要优势如下：
+通过一个简单的 Python Hook 脚本，你可以自动捕获 Claude Code 的本地会话记录 (`.jsonl`)，并将其构造成符合 OpenTelemetry 规范的 Span，实时上报至TRAE罗盘轻量版。Python Hook 脚本的主要优势如下：
 
 * **全链路追踪**：完整记录用户输入、模型响应、思考过程及每一次工具调用的输入输出。
 * **低侵入性**：无需修改 Claude Code 源码，通过配置文件即可一键集成。
@@ -19,9 +19,9 @@
 在开始之前，请确保你的开发环境满足以下要求：
 
 * 已安装了 [Claude Code](https://code.claude.com/docs/en/overview)。
-* 已安装了扣子罗盘 Python SDK。详情参阅 [安装扣子罗盘 Python SDK](/cozeloop/python-sdk#64b3ff38)。
+* 已安装了TRAE罗盘轻量版 Python SDK。详情参阅 [安装TRAE罗盘轻量版 Python SDK](/cozeloop/python-sdk#64b3ff38)。
    :::notice 注意
-    扣子罗盘 Python SDK 需要 Python 3.8 或更高版本。
+    TRAE罗盘轻量版 Python SDK 需要 Python 3.8 或更高版本。
    :::
    ```Bash
    pip install cozeloop
@@ -95,14 +95,14 @@ mkdir -p ~/.claude/hooks
 ## 步骤四：验证与查看 Trace {#8bc7dac4}
 完成配置后，正常使用 Claude Code 进行几轮会话。然后：
 
-1. 登录[扣子罗盘](https://loop.coze.cn/)，进入 **观测** > **Trace** 页面。找到 Claude Code 上报的 Trace 数据。
+1. 登录[TRAE罗盘轻量版](https://loop.coze.cn/)，进入 **观测** > **Trace** 页面。找到 Claude Code 上报的 Trace 数据。
    ![Image=3158x1600](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/9c4cfb8a9c73477bbdf7d5ed6efa7f0b~tplv-goo7wpa0wc-image.image)
 2. 点击 Trace 数据查看详情。
    ![Image=3048x1728](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/895f34f2b61f4e699e3c98908cc544c9~tplv-goo7wpa0wc-image.image)
 
 ## 更多信息 {#633d4fd9}
 ### Trace 数据说明 {#4ea237d7}
-`cozeloop_hook.py` 脚本会将 Claude Code 的会话映射为扣子罗盘中的 Trace 和 Span。
+`cozeloop_hook.py` 脚本会将 Claude Code 的会话映射为TRAE罗盘轻量版中的 Trace 和 Span。
 #### Span 命名与层级结构 {#ef46797b}
 Claude Code 的每个会话轮次都会被上报为一个独立的 Trace。在这个 Trace 内部，包含一个根 Span (`claude_code_turn_*`)，以及多个代表不同操作的子 Span。
 一个典型的 Trace 结构如下：
@@ -234,7 +234,7 @@ for tool_call in tool_calls:
    1. 打开 `~/.claude/settings.json` 文件，检查 `command` 字段中指定的 Python 解释器路径是否正确。
    2. 使用该路径的 Python 解释器执行 `pip install cozeloop` 来安装所需依赖。
 
-### 在扣子罗盘平台看不到上报的数据 {#ea5386a5}
+### 在TRAE罗盘轻量版平台看不到上报的数据 {#ea5386a5}
 请按照以下顺序进行排查：
 
 1. **检查鉴权信息**：确认项目级配置文件 `.claude/settings.local.json` 中的 `COZELOOP_WORKSPACE_ID` 和 `COZELOOP_API_TOKEN` 是否已正确配置，并确保所用令牌拥有 Trace 上报权限。
