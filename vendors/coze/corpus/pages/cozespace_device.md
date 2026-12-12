@@ -29,8 +29,8 @@
 ## 费用与套餐权益 {#5602a666}
 
 
-* 费用：云电脑的详细费用说明请参考[云设备费用](https://docs.coze.cn/coze_pro/cloud_device_fee)。
-* 套餐权益：扣子订阅套餐支持的云电脑权益如下：
+* 费用：云电脑的详细费用说明请参考[云设备费用](/coze_pro/cloud_device_fee)。
+* 套餐权益：TRAE 轻量版订阅套餐支持的云电脑权益如下：
    <!-- @cols-width: 144,100,100,100,100,100,100,100,100,107,100 -->
    | **套餐权益**  | **个人免费版**  | **个人进阶版**  | **个人高阶版**  | **个人旗舰版**  | **个人尊享版**  | **团队高阶版**  | **团队旗舰版**  | **团队尊享版**  | **企业标准版**  | **企业旗舰版**  |
    | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -45,7 +45,7 @@
 ## 安全使用准则 {#OsNKkToRrY}
 
 
-* **账号隔离**：为了保障你的账号安全，建议为扣子注册专用的 App 或网页账号，避免使用你的个人账号。这可以防止因自动化操作被平台识别为机器人，而导致你的个人账号被封禁。
+* **账号隔离**：为了保障你的账号安全，建议为 TRAE 轻量版注册专用的 App 或网页账号，避免使用你的个人账号。这可以防止因自动化操作被平台识别为机器人，而导致你的个人账号被封禁。
 * **安全下载**：请仅通过官方渠道获取软件或脚本，不要运行来源不明的插件、附件，或访问非法网站。
 * **信息保护**：请勿在云电脑中存储或处理任何敏感个人信息（如身份证号、银行卡、密码等），以防信息泄露。
 
@@ -55,22 +55,22 @@
 
 ::::tabs
 @tab 网页端、桌面端
-1. 打开扣子[设备管理](https://www.coze.cn/device?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)页面。
+1. 打开 TRAE 轻量版[设备管理](https://lite.trae.cn/device?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)页面。
 2. 在页面右上角单击**添加设备**。
 3. 选择设备类型和规格。
    * **设备类型**：选择云电脑。
-   * **设备规格**：根据你要执行的任务选择合适的设备规格，目前扣子提供多种规格可选。
+   * **设备规格**：根据你要执行的任务选择合适的设备规格，目前 TRAE 轻量版提供多种规格可选。
 4. 确认设备单价。
    各个规格的设备单价不同，按每天的实际运行时间计算费用，详细说明可参考[云设备费用](/coze_pro/cloud_device_fee)。
 5. 单击**确认创建**。
 
 @tab 移动端
-1. 登录扣子 App，在底部单击**更多**。
+1. 登录 TRAE 轻量版 App，在底部单击**更多**。
 2. 在**页面中部**位置，单击**设备**。
 3. 在页面右上角，单击➕。
 4. 选择设备类型和规格。
    * **设备类型**：选择云电脑。
-   * **设备规格**：根据你要执行的任务选择合适的设备规格，目前扣子提供多种规格可选。
+   * **设备规格**：根据你要执行的任务选择合适的设备规格，目前 TRAE 轻量版提供多种规格可选。
 5. 确认设备单价。
    各个规格的设备单价不同，按每天的实际运行时间计算费用，详细说明可参考[云设备费用](/coze_pro/cloud_device_fee)。
 6. 单击**确认创建**。
@@ -84,12 +84,12 @@
 
 #### 添加云电脑 {#f1499c7e}
 
-1. 企业超管或管理员打开[企业管理](https://admin.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=) > **企业云设备管理**页面。
+1. 企业超管或管理员打开[企业管理](https://admin-lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=) > **企业云设备管理**页面。
 2. 在页面右上角单击**添加设备**。
-   ![Image=389x203](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/1cdc4b9366e9482ab2c982b0830f70c3~tplv-goo7wpa0wc-topic.webp)
+   ![Image=389x203](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/c9eda189c27a46b5c5fde510ddd0b132.png)
 3. 选择设备类型和规格，并设置设备名称。
    * **设备类型**：选择云电脑。
-   * **设备规格**：根据你要执行的任务选择合适的设备规格，目前扣子提供多种规格可选。
+   * **设备规格**：根据你要执行的任务选择合适的设备规格，目前 TRAE 轻量版提供多种规格可选。
    * **设备数量**：每个企业成员最多 1 台云电脑，所以单次创建数量最大不超过企业当前员工人数。
 4. 确认设备单价。
    各个规格的设备单价不同，高规格的设备单价更高，且按每天的实际运行时间计算费用；各个成员在组织中的设备费用统一从企业账号扣除积分，详细说明可参考[云设备费用](/coze_pro/cloud_device_fee)。
@@ -99,7 +99,7 @@
 
 云电脑由管理员统一添加并分配，未分配时任何成员均不可用。
 
-1. 企业超管或管理员在[企业管理](https://admin.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=) > **企业云设备管理**页面找到要分配的云电脑。
+1. 企业超管或管理员在[企业管理](https://admin-lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=) > **企业云设备管理**页面找到要分配的云电脑。
 2. 在**操作**列单击**分配使用者**。
    如果此设备已分配给员工，需要重新分配给其他员工，则在**操作**列单击**更改使用者**。
    :::warning 注意
@@ -107,7 +107,7 @@
    :::
 3. 确认要分配的设备名称和规格。
 4. 选择使用者所在的**组织**、使用者的名称，并单击**确认分配**。
-   ![Image=418x297](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/f3f6ff429f1a4fb3bf3adbe7b17fefa6~tplv-goo7wpa0wc-topic.webp)
+   ![Image=418x297](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/e0de9f6e7491c81d0e0d84bd3e3d0e3b.png)
 5. 分配成功后，企业员工可以在自己的设备管理页面看到并开始使用云电脑。
    ![Image=421x237](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/bdffea7afb52475f9c03766ec4c36509~tplv-goo7wpa0wc-topic.webp)   
 
@@ -128,7 +128,7 @@
 @tab 网页端、桌面端
 ### 个人版 {#615a3ddd}
 
-1. 打开扣子[设备管理](https://www.coze.cn/device?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)页面。
+1. 打开 TRAE 轻量版[设备管理](https://lite.trae.cn/device?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)页面。
 2. 打开要扩容的云电脑。
 3. 在页面右下角单击**立即扩容**。
 4. 选择新的设备规格，并单击**确认扩容**。
@@ -136,13 +136,13 @@
 ### 企业版 {#dee174fb}
 
 
-1. 企业超管或管理员打开[企业管理](https://admin.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=) > **企业云设备管理**页面。
+1. 企业超管或管理员打开[企业管理](https://admin-lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=) > **企业云设备管理**页面。
 2. 找到要扩容的设备，在操作列单击**编辑设备**。
 3. 选择新的设备规格，并单击**确认修改**。
    ![Image=319x228](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/c08b153c43404a55aaaf9913007aa011~tplv-goo7wpa0wc-topic.webp)
 
 @tab 移动端
-1. 登录扣子 App，并打开首页。
+1. 登录 TRAE 轻量版 App，并打开首页。
 2. 在页面底部选择**设备**。
 3. 在设备列表中选择要扩容的云电脑。
 4. 在**容量使用**区域单击**扩容**。

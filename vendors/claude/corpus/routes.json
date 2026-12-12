@@ -153,14 +153,6 @@
   },
   {
     "group": "Getting started",
-    "title": "Use Claude Code in VS Code",
-    "md_url": "https://code.claude.com/docs/en/vs-code.md",
-    "html_url": "https://code.claude.com/docs/en/vs-code",
-    "route": "vs-code",
-    "kind": "doc"
-  },
-  {
-    "group": "Getting started",
     "title": "JetBrains IDEs",
     "md_url": "https://code.claude.com/docs/en/jetbrains.md",
     "html_url": "https://code.claude.com/docs/en/jetbrains",
@@ -253,6 +245,38 @@
     "md_url": "https://code.claude.com/docs/en/desktop-ios-simulator.md",
     "html_url": "https://code.claude.com/docs/en/desktop-ios-simulator",
     "route": "desktop-ios-simulator",
+    "kind": "doc"
+  },
+  {
+    "group": "Getting started",
+    "title": "Use Claude Code in VS Code",
+    "md_url": "https://code.claude.com/docs/en/vs-code.md",
+    "html_url": "https://code.claude.com/docs/en/vs-code",
+    "route": "vs-code",
+    "kind": "doc"
+  },
+  {
+    "group": "Getting started",
+    "title": "Use the VS Code extension",
+    "md_url": "https://code.claude.com/docs/en/vs-code-guide.md",
+    "html_url": "https://code.claude.com/docs/en/vs-code-guide",
+    "route": "vs-code-guide",
+    "kind": "doc"
+  },
+  {
+    "group": "Getting started",
+    "title": "VS Code extension settings and shortcuts",
+    "md_url": "https://code.claude.com/docs/en/vs-code-settings.md",
+    "html_url": "https://code.claude.com/docs/en/vs-code-settings",
+    "route": "vs-code-settings",
+    "kind": "doc"
+  },
+  {
+    "group": "Getting started",
+    "title": "Troubleshoot the VS Code extension",
+    "md_url": "https://code.claude.com/docs/en/vs-code-troubleshooting.md",
+    "html_url": "https://code.claude.com/docs/en/vs-code-troubleshooting",
+    "route": "vs-code-troubleshooting",
     "kind": "doc"
   },
   {
@@ -437,6 +461,14 @@
     "md_url": "https://code.claude.com/docs/en/code-review-local.md",
     "html_url": "https://code.claude.com/docs/en/code-review-local",
     "route": "code-review-local",
+    "kind": "doc"
+  },
+  {
+    "group": "Getting started",
+    "title": "Test and tune code review with /eval-builder",
+    "md_url": "https://code.claude.com/docs/en/eval-builder.md",
+    "html_url": "https://code.claude.com/docs/en/eval-builder",
+    "route": "eval-builder",
     "kind": "doc"
   },
   {
@@ -969,6 +1001,14 @@
   },
   {
     "group": "Administration",
+    "title": "Require Bash sandboxing for your organization",
+    "md_url": "https://code.claude.com/docs/en/sandbox-admin-config.md",
+    "html_url": "https://code.claude.com/docs/en/sandbox-admin-config",
+    "route": "sandbox-admin-config",
+    "kind": "doc"
+  },
+  {
+    "group": "Administration",
     "title": "Enterprise deployment overview",
     "md_url": "https://code.claude.com/docs/en/third-party-integrations.md",
     "html_url": "https://code.claude.com/docs/en/third-party-integrations",
@@ -1257,7 +1297,15 @@
   },
   {
     "group": "Configuration",
-    "title": "Configure the sandboxed Bash tool",
+    "title": "Choose a sandbox environment",
+    "md_url": "https://code.claude.com/docs/en/sandbox-environments.md",
+    "html_url": "https://code.claude.com/docs/en/sandbox-environments",
+    "route": "sandbox-environments",
+    "kind": "doc"
+  },
+  {
+    "group": "Configuration",
+    "title": "Bash sandboxing overview",
     "md_url": "https://code.claude.com/docs/en/sandboxing.md",
     "html_url": "https://code.claude.com/docs/en/sandboxing",
     "route": "sandboxing",
@@ -1265,10 +1313,26 @@
   },
   {
     "group": "Configuration",
-    "title": "Choose a sandbox environment",
-    "md_url": "https://code.claude.com/docs/en/sandbox-environments.md",
-    "html_url": "https://code.claude.com/docs/en/sandbox-environments",
-    "route": "sandbox-environments",
+    "title": "Set up Bash sandboxing",
+    "md_url": "https://code.claude.com/docs/en/sandbox-setup.md",
+    "html_url": "https://code.claude.com/docs/en/sandbox-setup",
+    "route": "sandbox-setup",
+    "kind": "doc"
+  },
+  {
+    "group": "Configuration",
+    "title": "Bash sandboxing reference",
+    "md_url": "https://code.claude.com/docs/en/sandbox-reference.md",
+    "html_url": "https://code.claude.com/docs/en/sandbox-reference",
+    "route": "sandbox-reference",
+    "kind": "doc"
+  },
+  {
+    "group": "Configuration",
+    "title": "Troubleshoot Bash sandboxing",
+    "md_url": "https://code.claude.com/docs/en/sandbox-troubleshooting.md",
+    "html_url": "https://code.claude.com/docs/en/sandbox-troubleshooting",
+    "route": "sandbox-troubleshooting",
     "kind": "doc"
   },
   {
@@ -1761,18 +1825,34 @@
   },
   {
     "group": "Blog",
-    "title": "zero data retention with enterprise frontier safeguards",
-    "md_url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards.md",
-    "html_url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
-    "route": "blog/zero-data-retention-with-enterprise-frontier-safeguards",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
     "title": "explore artifacts",
     "md_url": "https://claude.com/resources/articles/explore-artifacts.md",
     "html_url": "https://claude.com/resources/articles/explore-artifacts",
     "route": "blog/explore-artifacts",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "giving defenders the advantage in the ai transition",
+    "md_url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition.md",
+    "html_url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+    "route": "blog/giving-defenders-the-advantage-in-the-ai-transition",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "claude duet waitlist lifted",
+    "md_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted.md",
+    "html_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+    "route": "blog/claude-duet-waitlist-lifted",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "async tools",
+    "md_url": "https://claude.com/resources/articles/async-tools.md",
+    "html_url": "https://claude.com/resources/articles/async-tools",
+    "route": "blog/async-tools",
     "kind": "blog"
   },
   {
@@ -1821,30 +1901,6 @@
     "md_url": "https://claude.dev/blog/unhobbling-agent-harnesses",
     "html_url": "https://claude.dev/blog/unhobbling-agent-harnesses",
     "route": "blog/unhobbling-agent-harnesses",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "how anthropics engineers turn ideas into ai agents",
-    "md_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents.md",
-    "html_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
-    "route": "blog/how-anthropics-engineers-turn-ideas-into-ai-agents",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "understanding the business value of claude code",
-    "md_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code.md",
-    "html_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
-    "route": "blog/understanding-the-business-value-of-claude-code",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "new ways to build with claude on aws",
-    "md_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws.md",
-    "html_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
-    "route": "blog/new-ways-to-build-with-claude-on-aws",
     "kind": "blog"
   },
   {
@@ -3177,6 +3233,14 @@
   },
   {
     "group": "Blog",
+    "title": "how anthropics engineers turn ideas into ai agents",
+    "md_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents.md",
+    "html_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+    "route": "blog/how-anthropics-engineers-turn-ideas-into-ai-agents",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "how anthropics finance team uses claude to shape the narrative behind the numbers",
     "md_url": "https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers.md",
     "html_url": "https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers",
@@ -3681,6 +3745,14 @@
   },
   {
     "group": "Blog",
+    "title": "new ways to build with claude on aws",
+    "md_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws.md",
+    "html_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+    "route": "blog/new-ways-to-build-with-claude-on-aws",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "observability for developers building connectors",
     "md_url": "https://claude.com/resources/articles/observability-for-developers-building-connectors.md",
     "html_url": "https://claude.com/resources/articles/observability-for-developers-building-connectors",
@@ -4041,6 +4113,14 @@
   },
   {
     "group": "Blog",
+    "title": "understanding the business value of claude code",
+    "md_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code.md",
+    "html_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+    "route": "blog/understanding-the-business-value-of-claude-code",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "unified claude enterprise",
     "md_url": "https://claude.com/resources/articles/unified-claude-enterprise.md",
     "html_url": "https://claude.com/resources/articles/unified-claude-enterprise",
@@ -4221,6 +4301,14 @@
     "md_url": "https://claude.com/resources/articles/your-thinking-partner.md",
     "html_url": "https://claude.com/resources/articles/your-thinking-partner",
     "route": "blog/your-thinking-partner",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "zero data retention with enterprise frontier safeguards",
+    "md_url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards.md",
+    "html_url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+    "route": "blog/zero-data-retention-with-enterprise-frontier-safeguards",
     "kind": "blog"
   },
   {

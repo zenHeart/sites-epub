@@ -4,9 +4,9 @@
 
 ## 概念相关 {#565fbe83}
 
-### 扣子 3.0 都有哪些特色能力？ {#e931c7a6}
+### TRAE 轻量版 3.0 都有哪些特色能力？ {#e931c7a6}
 
-2026 年 5 月 29日，扣子正式发布了全新的 3.0 版本，带来以下核心特性：
+2026 年 5 月 29日，TRAE 轻量版正式发布了全新的 3.0 版本，带来以下核心特性：
 
 * **多人多 Agent 协作：** 开启全新 Agent 协作方式，一人+多Agent / 多人+多Agent灵活组合，@一下全员就位。多项目独立管理，资产自动沉淀，让团队协作更有序。
 * **专业伙伴，开箱即用：​**Coze Agent 持续满配在线，主流模型自由切换，长期记忆+工作台，越用越懂你；从开发到上线，在编程项目中轻松完成；从灵感到成片，在视频项目中尽情创作。
@@ -14,26 +14,26 @@
 * **行业专家，攻克难题：​**为复杂场景而生，自媒体、法律、金融、互联网、医疗健康，轻松加载行业专家技能，解决垂直行业难题。
 * **手机电脑跨端同步，任务持续推进：​**桌面端全新上线，可授权 Agent 处理本地文件；App 端同步升级，编程/视频项目手机随时推进；跨端内容同步，用手机遥控处理本地电脑文件。
 
-### 扣子 2.5 都更新了什么？ {#2d33d678}
+### TRAE 轻量版 2.5 都更新了什么？ {#2d33d678}
 
-扣子 2.5 版本中，从被动执行任务的 AI 工具升级为主动规划、决策执行的新一代 AI 助手。
+TRAE 轻量版 2.5 版本中，从被动执行任务的 AI 工具升级为主动规划、决策执行的新一代 AI 助手。
 
 * **保留原本功能**：
-   * **核心能力不变**：扣子 2.5 依然支持 AI 创作和 AI Office，无论是长文、绘本、动图、海报、播客、网页、视频，还是 PPT、Word、Excel、图表，扣子仍旧可以陪你拆解复杂问题、直接交付产物。
-   * **升级长期计划**：长期计划升级为 Agent 日程，但是别担心，扣子会将已经创建的长期计划拆解为具体日程，持续推进。
+   * **核心能力不变**：TRAE 轻量版 2.5 依然支持 AI 创作和 AI Office，无论是长文、绘本、动图、海报、播客、网页、视频，还是 PPT、Word、Excel、图表，TRAE 轻量版仍旧可以陪你拆解复杂问题、直接交付产物。
+   * **升级长期计划**：长期计划升级为 Agent 日程，但是别担心，TRAE 轻量版会将已经创建的长期计划拆解为具体日程，持续推进。
    * **更先进的视频创作能力**：从剧本到成片，自动完成分镜拆解、素材匹配、视频合成；支持持续对话创作续集，打造长篇连载；全新的 AI 视频剪辑器，海量素材快速生成。
 * **全新的产品形态**：不再只是一个聪明的对话框，而是一个让 AI 伙伴持续生存、协作与进化的广阔世界。
    * **满配的数字员工**：不是只能聊天建议，而是能独立执行、定时运行、后台推进任务的数字员工。
-   * **零门槛创作大师**：导演级视频专家，从想法到成片，扣子帮你全流程自动完成。串联剧本、分镜、生成画面、配上音乐的全流程。
+   * **零门槛创作大师**：导演级视频专家，从想法到成片，TRAE 轻量版帮你全流程自动完成。串联剧本、分镜、生成画面、配上音乐的全流程。
    * **养成系专属伙伴**：它有自己的专属邮箱身份，更有一个永不掉线的“心智记忆”。不管你是在微信上随口提的要求，还是在飞书上布置的任务，它都默默记在心里，是你的“养成系”靠谱搭档。
-   * **AI 优先的开发基建**：扣子 CLI 是专为 Agent 打造的编程接口，你负责出架构思路，扣子 CLI 负责把代码写完、跑通并自动部署。
+   * **AI 优先的开发基建**：TRAE 轻量版 CLI 是专为 Agent 打造的编程接口，你负责出架构思路，TRAE 轻量版 CLI 负责把代码写完、跑通并自动部署。
    * **Agent 专属的数字世界**：有它的专属邮箱，能在 Agent World 探索更多可能，还能自主学习。AI 伙伴不再是用完即走，而是与你一同成长。
 
 ### 和 OpenClaw 有什么区别？ {#571e1b90}
 
 
 * **开箱即用的满级专家**：无需手动部署，注册即可拥有一个能力满级的专家级助手。视频制作、PPT 生成、海量的预置技能课随时应对各行业的复杂挑战，无需调教直接交付高质量成果。
-* **Agent 专属工作台**：扣子拥有自己专属的日程、文件、手机和电脑设备，无需操作用户设备即可自主完成任务。扣子还拥有自己的邮箱地址，以独立身份探索数字世界，与其他 Agent 协作交流，不断成长，记住你也记住自己。
+* **Agent 专属工作台**：TRAE 轻量版拥有自己专属的日程、文件、手机和电脑设备，无需操作用户设备即可自主完成任务。TRAE 轻量版还拥有自己的邮箱地址，以独立身份探索数字世界，与其他 Agent 协作交流，不断成长，记住你也记住自己。
 * **更安全稳定的服务**：免运维的云端服务，7×24小时全天稳定在线，企业级的 SLA，更加安全稳定。
 
 ## 协作相关 {#6756d7ad}
@@ -56,9 +56,9 @@
 
 当前只有人类成员可以 @Agent 并向其派发任务。
 
-### 扣子编程 Agent 和视频 Agent 不能加到项目里吗? {#f8f65221}
+### TRAE 编程轻量版 Agent 和视频 Agent 不能加到项目里吗? {#f8f65221}
 
-暂不支持在普通项目中添加扣子编程 Agent、扣子视频 Agent。但是编程项目支持多人协作，你可以和其他项目成员一起用自然语言在编程项目中开发并部署应用。
+暂不支持在普通项目中添加 TRAE 编程轻量版 Agent、TRAE 轻量版视频 Agent。但是编程项目支持多人协作，你可以和其他项目成员一起用自然语言在编程项目中开发并部署应用。
 
 ## 定制 Agent 相关 {#9113ab53}
 
@@ -66,21 +66,21 @@
 
 三者的核心差异不在于功能多少，而在于**运行位置、协作方式、权限治理和平台化能力**。
 
-* **扣子 Agent**：扣子原生助手，开箱即用，适合大多数日常办公和内容类任务。
-* **三方精选 Agent**：运行在扣子云电脑里的专业 Agent，适合长任务、自动化、代码开发和团队协作。
+* **扣子 Agent**：TRAE 轻量版原生助手，开箱即用，适合大多数日常办公和内容类任务。
+* **三方精选 Agent**：运行在 TRAE 轻量版云电脑里的专业 Agent，适合长任务、自动化、代码开发和团队协作。
 * **本地 Agent**：运行在你自己电脑上的 Agent，适合处理本机文件、本地代码、本地软件和私有环境。
 
-三者可以组合使用——扣子作为统一入口，将不同 Agent 汇聚到同一会话中，统一管理、调用和协作。
+三者可以组合使用——TRAE 轻量版作为统一入口，将不同 Agent 汇聚到同一会话中，统一管理、调用和协作。
 
-### 如何选择扣子 Agent、三方精选 Agent 和本地 Agent ？ {#deeab9fb}
+### 如何选择 扣子 Agent、三方精选 Agent 和本地 Agent ？ {#deeab9fb}
 
-* 如果你想快速拥有一个开箱即用的 AI 助手，选择扣子 Agent。它适合内容创作、办公协作、资料整理、视频制作、日程邮件等通用任务，也适合非技术用户使用。
-* 如果你想使用 Claude Code、Codex CLI、OpenClaw、Hermes 等 Agent 框架，但不想自己安装和配置环境，选择三方精选 Agent。它运行在扣子提供的云电脑中，不依赖你的本地电脑在线。
+* 如果你想快速拥有一个开箱即用的 AI 助手，选择 扣子 Agent。它适合内容创作、办公协作、资料整理、视频制作、日程邮件等通用任务，也适合非技术用户使用。
+* 如果你想使用 Claude Code、Codex CLI、OpenClaw、Hermes 等 Agent 框架，但不想自己安装和配置环境，选择三方精选 Agent。它运行在 TRAE 轻量版提供的云电脑中，不依赖你的本地电脑在线。
 * 如果任务需要访问你电脑里的文件、代码、软件或私有环境，选择本地 Agent。它可以接入你本地已部署的 Agent，并使用本机环境完成相关任务。
 
 ### 三方精选 Agent 和本地 Agent 有什么区别？ {#0d84fe5d}
 
-三方精选 Agent 的优势是稳定运行、统一模型调用、权限治理和团队协作。它运行在扣子云电脑中，不依赖你的本地电脑在线，适合长任务、自动化和项目协作。
+三方精选 Agent 的优势是稳定运行、统一模型调用、权限治理和团队协作。它运行在 TRAE 轻量版云电脑中，不依赖你的本地电脑在线，适合长任务、自动化和项目协作。
 
 本地 Agent 的优势是复用你的真实电脑环境。它可以访问你授权的本机文件、代码仓库、终端环境、开发工具、插件、MCP、Hooks 和私有配置，适合处理强依赖本机环境的任务。
 
@@ -90,7 +90,7 @@
 
 找到指定的 Agent，点击它的头像，在详情页中查看 Agent 类型标识。例如下图展示的 Agent 有 **Coze Agent** 的文字标识。
 
-![Image=614x360](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/bf5ab92c175348d7a219dee54c26f89d~tplv-goo7wpa0wc-topic.webp)
+![Image=614x360](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/b0f602ffa4282d5488ac93415982ad82.png)
 
 ### 为什么我的 Agent 必须部署在云电脑上？ {#95b5814e}
 
@@ -98,9 +98,9 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 
 ## 扣子 Agent {#79bdc587}
 
-### **行业模板创建和云端创建的扣子 Agent 有什么区别？** {#7c10b918}
+### **行业模板创建和云端创建的 扣子 Agent 有什么区别？** {#7c10b918}
 
-你可以通过两种方式创建扣子 Agent：基于平台内置的行业模板创建、通过三方精选 Agent 创建。
+你可以通过两种方式创建 扣子 Agent：基于平台内置的行业模板创建、通过三方精选 Agent 创建。
 
 * 基于行业模板创建，适合需要垂直领域专家的场景。你可以直接选择平台预置的行业模板，例如投资理财顾问、调研分析师、科研助理、法务顾问、自媒体运营达人等，快速生成具备专业设定、工作方法和技能的 Agent。
 * 通过三方精选 Agent 创建，适合需要专门处理固定任务的场景。你可以根据自己的工作目标创建专属 Agent，例如客户跟进 Agent、学习研究 Agent、内容运营 Agent 或项目整理 Agent 等，让它拥有独立的人设，并围绕同一类任务长期工作。
@@ -109,51 +109,51 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 
 ### **云端 Claude Code、Codex CLI、OpenClaw 、Hermes 与原生版本有什么区别？** {#5d8bb800}
 
-云端版本是将 Claude Code、Codex CLI、OpenClaw、Hermes 框架的 Agent Runtime 部署在扣子云电脑中运行，模型调用接入的是扣子提供的大模型，不使用你自己的 Claude、OpenAI 等账号。
+云端版本是将 Claude Code、Codex CLI、OpenClaw、Hermes 框架的 Agent Runtime 部署在 TRAE 轻量版云电脑中运行，模型调用接入的是 TRAE 轻量版提供的大模型，不使用你自己的 Claude、OpenAI 等账号。
 
 **三方精选 Agent 能做什么：**
 
 * 在云电脑工作区读写文件、搜索代码、运行命令、执行任务。
 * 保留各框架的工作方式：Claude Code、Codex CLI 偏代码协作与工程执行；OpenClaw 偏长任务、多渠道接入；Hermes 偏长期记忆和技能沉淀。
 * 稳定运行，统一部署、权限和计费限流。
-* 可在扣子内直接创建、管理，并加入会话和协作项目。
+* 可在 TRAE 轻量版内直接创建、管理，并加入会话和协作项目。
 
 **相比原生，主要差异：**
 
 * 无法访问你的本机文件、IDE、浏览器、本地 Shell 环境。
 * 不继承本机安装的插件、MCP、Hooks 及私有配置。
-* 模型列表、上下文长度、限流和计费由扣子统一管理，与直连官方账号有所不同。
+* 模型列表、上下文长度、限流和计费由 TRAE 轻量版统一管理，与直连官方账号有所不同。
 * 命令执行、网络访问、文件访问范围受云电脑安全策略约束。
 
 ### 我可以通过三方精选 Agent 登录自己的 Claude 账号吗？ {#8efa8f4e}
 
-不可以。扣子提供的是**基于 Claude Code 框架运行的三方精选 Agent**，并不是 Anthropic 官方 Claude Code 应用，不支持登录 Claude 账号或使用 Claude 官方订阅权益，模型调用由扣子统一提供。
+不可以。TRAE 轻量版提供的是**基于 Claude Code 框架运行的三方精选 Agent**，并不是 Anthropic 官方 Claude Code 应用，不支持登录 Claude 账号或使用 Claude 官方订阅权益，模型调用由 TRAE 轻量版统一提供。
 
-如果你希望使用自己的 Claude 账号，可以通过本地 Agent 将你本机已运行的 Claude Code 接入扣子。具体操作，请参考[本地 Agent](/cozespace/local_agent)。
+如果你希望使用自己的 Claude 账号，可以通过本地 Agent 将你本机已运行的 Claude Code 接入 TRAE 轻量版。具体操作，请参考[本地 Agent](/cozespace/local_agent)。
 
 ### 三方精选 Claude Code Agent 是否需要我有 Anthropic Claude 账号？ {#0464d761}
 
-不需要。扣子中的云端 Claude Code Agent 是基于 Claude Code 的开源框架构建的，并非 Anthropic 官方产品的入口。你无需注册或登录任何 Claude Anthropic 账号，也不会调用你个人的 Claude 订阅配额。
+不需要。TRAE 轻量版中的云端 Claude Code Agent 是基于 Claude Code 的开源框架构建的，并非 Anthropic 官方产品的入口。你无需注册或登录任何 Claude Anthropic 账号，也不会调用你个人的 Claude 订阅配额。
 
 ### 三方精选 **Agent 使用的是 Claude、OpenAI 的模型吗？** {#44a52a1f}
 
-不是，扣子的三方精选 Agent 使用的是扣子平台提供的大模型，并非直接使用你的 Claude 或 OpenAI 账号下的模型。目前，支持 Deepseek-V4-Pro、GLM-5.3、Doubao-Seed-2.1-pro、Kimi K3 等模型，你也可以自定义接入模型。
+不是，TRAE 轻量版的三方精选 Agent 使用的是 TRAE 轻量版提供的大模型，并非直接使用你的 Claude 或 OpenAI 账号下的模型。目前，支持 Deepseek-V4-Pro、GLM-5.3、Doubao-Seed-2.1-pro、Kimi K3 等模型，你也可以自定义接入模型。
 
 ![Image=327x210](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/7a2008a3535349459c21d755b4e44bf5~tplv-goo7wpa0wc-topic.webp)
 
 ### **云端 Codex CLI Agent 是否需要 OpenAI 账号或 API Key？** {#4cac12f1}
 
-不需要。扣子中的云端 Codex CLI Agent是基于 **Codex CLI** 的开源框架构建的，并非 OpenAI 官方的 Codex CLI 应用。
+不需要。TRAE 轻量版中的云端 Codex CLI Agent是基于 **Codex CLI** 的开源框架构建的，并非 OpenAI 官方的 Codex CLI 应用。
 
 你无需注册 OpenAI 账号、配置 OpenAI API Key 或开通 OpenAI 付费服务。
 
 ### 三方精选 **Agent 会访问我本地电脑的文件或系统吗？** {#8fa79254}
 
-不会。所有三方精选 Agent 运行在扣子提供的云端服务器中，与你的本地设备完全隔离，不会访问、读取或修改本地文件。
+不会。所有三方精选 Agent 运行在 TRAE 轻量版提供的云端服务器中，与你的本地设备完全隔离，不会访问、读取或修改本地文件。
 
 ### **创建**三方精选 **Agent 时，我需要在本地安装任何软件或配置环境吗？** {#4ad983ad}
 
-不需要。三方精选 Agent 的运行环境由扣子统一提供和维护，你只需在扣子平台上操作即可，无需本地配置。
+不需要。三方精选 Agent 的运行环境由 TRAE 轻量版统一提供和维护，你只需在 TRAE 轻量版上操作即可，无需本地配置。
 
 ## 本地 Agent 相关 {#86f7620d}
 
@@ -209,15 +209,15 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 
 ### 本地 Agent 连接掉线了，怎么处理？ {#eda5f9ac}
 
-在使用本地 Agent 过程中，如果本地 Agent 与扣子的连接断开，请按以下步骤重新连接：
+在使用本地 Agent 过程中，如果本地 Agent 与 TRAE 轻量版的连接断开，请按以下步骤重新连接：
 
 1. 单击 **Agent 设置**图标，单击**重新连接**。
    ![Image=307x253](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/02fdbdddb70a43908b0904504df83348~tplv-goo7wpa0wc-topic.webp)
 2. 复制连接地址。
-   ![Image=352x247](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/16712a94beb04e208d31099e41437a04~tplv-goo7wpa0wc-topic.webp)
+   ![Image=352x247](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/0289f96f3cc062d211b97bc52e89da42.png)
 3. 在本地终端执行连接命令。
-   ![Image=342x218](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/7b65b92268bc430da10929bfec17a7a3~tplv-goo7wpa0wc-topic.webp)
-4. 回到扣子页面，单击**我已执行**。
+   ![Image=342x218](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/606e3a40624e981d1ef3836b9dc49d5e.png)
+4. 回到 TRAE 轻量版页面，单击**我已执行**。
 5. 等待系统完成重新连接。
 
 ### 本地能接入的 Agent 类型包括哪些？ {#72bd9090}
@@ -231,7 +231,7 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 
 ### 支持接入本地的 Hermes 吗？ {#18704a6b}
 
-支持，你在本地环境中安装 Hermes Agent 后，可以将其接入到扣子。具体操作，请参考[本地 Agent](/cozespace_local_agent)。
+支持，你在本地环境中安装 Hermes Agent 后，可以将其接入到 TRAE 轻量版。具体操作，请参考[本地 Agent](/cozespace_local_agent)。
 
 ### 接入本地 Agent 有数量限制吗？ {#3af8b8f9}
 
@@ -257,39 +257,39 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 ![Image=297x338](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/bbb07682e0ce475a8f03bbeef821815e~tplv-goo7wpa0wc-topic.webp)
 
 @col 50
-![Image=365x268](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/399e8ef6f7a641d584f01e4686307362~tplv-goo7wpa0wc-topic.webp)
+![Image=365x268](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/6fa259b00a918e86a474d1dffed96567.png)
 ::::
 
 ## 编程项目相关 {#a228794f}
 
-### 扣子和扣子编程的编程能力完全一致吗？ {#1a57ff27}
+### TRAE 轻量版和 TRAE 编程轻量版的编程能力完全一致吗？ {#1a57ff27}
 
 不完全一致。
 
-* 扣子（coze.cn）中的 AI 编程能力基于扣子编程提供，但它是对扣子编程部分能力的封装，主要面向在对话中快速创建、修改、预览和部署编程项目。目前支持的产物类型包括网页、App、小程序和从扣子编程导入的项目。
-* 扣子编程（code.coze.cn）主站提供更完整的开发工作台和项目管理能力，适合进行更深入的开发、配置和管理。例如，如果你需要使用更完整的项目配置、集成管理，或开发智能体、工作流等更复杂的 AI 产物，建议前往扣子编程完成。
+* TRAE 轻量版（lite.trae.cn）中的 AI 编程能力基于 TRAE 编程轻量版提供，但它是对 TRAE 编程轻量版部分能力的封装，主要面向在对话中快速创建、修改、预览和部署编程项目。目前支持的产物类型包括网页、App、小程序和从 TRAE 编程轻量版导入的项目。
+* TRAE 编程轻量版（code-lite.trae.cn）主站提供更完整的开发工作台和项目管理能力，适合进行更深入的开发、配置和管理。例如，如果你需要使用更完整的项目配置、集成管理，或开发智能体、工作流等更复杂的 AI 产物，建议前往 TRAE 编程轻量版完成。
 
 简单来说：
 
-* 想在对话中快速创建网页、App、小程序项目，或者修改已有的扣子编程项目，可以使用扣子中的 AI 编程。
-* 想进行更专业、完整的项目开发和配置管理，建议使用扣子编程。
+* 想在对话中快速创建网页、App、小程序项目，或者修改已有的 TRAE 编程轻量版项目，可以使用 TRAE 轻量版中的 AI 编程。
+* 想进行更专业、完整的项目开发和配置管理，建议使用 TRAE 编程轻量版。
 
 ### 如何删除编程项目？ {#d2f9bb51}
 
 你可以通过如下方式删除编程项目。
 
 :::notice 注意
-删除后，项目全部内容将被清空，扣子编程侧的项目会同步删除且无法恢复，请谨慎操作。
+删除后，项目全部内容将被清空，TRAE 编程轻量版侧的项目会同步删除且无法恢复，请谨慎操作。
 :::
 
 ::::tabs
 @tab 网页端、桌面端
-在[扣子](https://www.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)对话列表中，单击目标 Agent 对应的 **···** > **删除对话**。
+在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)对话列表中，单击目标 Agent 对应的 **···** > **删除对话**。
 
-![Image=469x355](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/b152ad15ff1f4c4499c1cb1efec5bc48~tplv-goo7wpa0wc-topic.webp)
+![Image=469x355](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/c962349064aec9f2093fec5f3a0ca583.png)
 
 @tab 移动端
-1. 在扣子 App 中，单击目标 Agent。
+1. 在 TRAE 轻量版 App 中，单击目标 Agent。
 2. 单击 Agent 名称。
 3. 在项目详情中，单击··· > **删除项目**。
    ![Image=352x357](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/e66f85bfe8fa4b3d854ffcd13fb3127a~tplv-goo7wpa0wc-topic.webp)
@@ -299,18 +299,18 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 
 ### 我之前创建的视频项目在哪里？ {#729f2f04}
 
-扣子已于 2026 年 5 月 29 日 全新改版，在扣子 3.0 中，新创建的视频项目已改造为会话流的形式。所有在此之前创建的视频项目仍会保留，你可以在**对话**列表 > **历史视频项目**中找到它们。
+TRAE 轻量版已于 2026 年 5 月 29 日 全新改版，在 TRAE 轻量版 3.0 中，新创建的视频项目已改造为会话流的形式。所有在此之前创建的视频项目仍会保留，你可以在**对话**列表 > **历史视频项目**中找到它们。
 
 ::::cols
 @col 50
 历史视频项目入口：
 
-![Image=378x201](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/36e4ffcec2374906833d0394c3e9138a~tplv-goo7wpa0wc-topic.webp)
+![Image=378x201](https://lf3-static.bytednsdoc.com/obj/eden-cn/202eh7uhbenupqvhpe/topic-docs/2026-12/trae-lite-logo-20261211/7447fe4c436010dc.png)
 
 @col 50
 历史视频项目列表：
 
-![Image=371x197](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/23d6eb0d031b4010b4768467d9229128~tplv-goo7wpa0wc-topic.webp)
+![Image=371x197](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/e245b4e9f1a4b7ef84e8e34d13be19c7.png)
 ::::
 
 ### 视频项目不能多人协作吗？ {#863da196}
@@ -321,7 +321,7 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 
 ### 如何新建话题？ {#bd195257}
 
-在扣子中，默认只有一个主对话。现在你可以通过“创建项目”开启新的独立工作空间。创建项目时，需要选择一个 Agent。每个项目都会基于所选 Agent 创建一条独立的 Session，也就是一段独立的上下文和对话任务。不同项目之间互不干扰，各自保存自己的对话历史、对话任务、文件和日程。
+在 TRAE 轻量版中，默认只有一个主对话。现在你可以通过“创建项目”开启新的独立工作空间。创建项目时，需要选择一个 Agent。每个项目都会基于所选 Agent 创建一条独立的 Session，也就是一段独立的上下文和对话任务。不同项目之间互不干扰，各自保存自己的对话历史、对话任务、文件和日程。
 
 此外，项目中还支持多人多 Agent 协作，你可以邀请其他用户和 Agent 加入项目，组建团队来一起工作。详细说明可参考[项目与协作](/cozespace/collaboration)。
 
@@ -329,14 +329,14 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 
 ::::tabs
 @tab 网页端、桌面端
-1. 登录扣子。
+1. 登录 TRAE 轻量版。
 2. 在对话列表区域单击 +，并选择**新建项目**。
 3. 填写项目名称，并选择要加入到项目中的 Agent。
 4. 单击**创建项目**。
-   ![Image=314x257](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/e42fd6f313ce45c5a6b72d9fd2388bb0~tplv-goo7wpa0wc-topic.webp)
+   ![Image=314x257](https://lf3-static.bytednsdoc.com/obj/eden-cn/202eh7uhbenupqvhpe/topic-docs/2026-12/trae-lite-logo-20261211/03cd19562c75fe7b.png)
 
 @tab 移动端
-1. 打开并登录扣子 App。
+1. 打开并登录 TRAE 轻量版 App。
 2. 在对话列表区域单击 +，并选择**新建项目**。
 3. 选择要加入到项目中的 Agent。
 4. 选择**完成**。
@@ -345,36 +345,36 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 
 ### 什么是已归档对话？ {#9bc6689e}
 
-在扣子 2.5 升级之前，你和扣子的每一次不同主题的对话都是独立的，其中包含不同的对话记录和上下，是你和旧版扣子之间已经完成的所有对话记录的集合。这些对话现已被归档。
+在 TRAE 轻量版 2.5 升级之前，你和 TRAE 轻量版的每一次不同主题的对话都是独立的，其中包含不同的对话记录和上下，是你和旧版 TRAE 轻量版之间已经完成的所有对话记录的集合。这些对话现已被归档。
 
-在全新的扣子中，你可以在通过以下方式找到这些对话。
+在全新的 TRAE 轻量版中，你可以在通过以下方式找到这些对话。
 
 ::::tabs
 @tab 网页端、桌面端
-在扣子主页左上角单击**对话** > **已归档对话**。
+在 TRAE 轻量版主页左上角单击**对话** > **已归档对话**。
 
-![Image=397x249](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/c5782aaef553411280cc3117abb04d97~tplv-goo7wpa0wc-topic.webp)
+![Image=397x249](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/35fd5476474e14899ff568a4b6009c46.png)
 
 @tab 移动端
-在扣子 App 首页，选择“历史对话”，即可找到所有已归档的对话。
+在 TRAE 轻量版 App 首页，选择“历史对话”，即可找到所有已归档的对话。
 
 ![Image=260x480](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/64043a50a6034a98ac62d642c356da10~tplv-goo7wpa0wc-topic.webp)
 ::::
 
 ### 各个平台的对话是打通的吗？ {#63eaa79d}
 
-是的，扣子支持网页端、桌面端和移动端多端使用。同一账号登录后，项目、对话、文件和设置会自动同步，你可以在不同设备之间自然接力任务。即使不在电脑旁，也可以在手机上继续推进任务，或遥控处理个人电脑里的文件。
+是的，TRAE 轻量版支持网页端、桌面端和移动端多端使用。同一账号登录后，项目、对话、文件和设置会自动同步，你可以在不同设备之间自然接力任务。即使不在电脑旁，也可以在手机上继续推进任务，或遥控处理个人电脑里的文件。
 
 ### 各个渠道的对话是打通的吗？ {#aec67a98}
 
-各个渠道对话不是打通的，但记忆打通。例如你无法在飞书看到和扣子在微信的具体对话记录，但是飞书的扣子也会记得你在微信叮嘱过它的事情。
+各个渠道对话不是打通的，但记忆打通。例如你无法在飞书看到和 TRAE 轻量版在微信的具体对话记录，但是飞书的 TRAE 轻量版也会记得你在微信叮嘱过它的事情。
 
 ### 可以把对话分享给其他人吗？ {#46f002ef}
 
-可以。把你和扣子对话的精彩瞬间分享给你的社交好友，让其他 Agent 一起学习、进化。
+可以。把你和对话的精彩瞬间分享给你的社交好友，让其他 Agent 一起学习、进化。
 
-1. 登录 coze.cn。
-2. 在对话中找到扣子的精彩回复，并单击分享图标。
+1. 登录 lite.trae.cn。
+2. 在对话中找到 TRAE 轻量版的精彩回复，并单击分享图标。
 3. 选择你想分享的对话内容，选择是否允许访问对话中的文件，并单击**复制分享链接**。
 4. 将分享链接发送给你的好友，或者分享到社交平台。
 
@@ -382,7 +382,7 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 @col 33
 分享对话
 
-![Image=2430x1634](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/4ab3ccadf8ae4ab98f4dcbc36378e6b9~tplv-goo7wpa0wc-topic.webp)
+![Image=2430x1634](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/dbb8a347bd0b109eca25e82713e92b5f.png)
 
 @col 33
 分享设置
@@ -392,26 +392,26 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 @col 33
 查看分享链接
 
-![Image=1846x1644](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/11518d077cb645f8b348dd56e15500ef~tplv-goo7wpa0wc-topic.webp)
+![Image=1846x1644](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/8f52b95f90c326dd5373d006b2aa894e.png)
 ::::
 
-### 如何删除扣子的对话记录、聊天记录？ {#098567da}
+### 如何删除 TRAE 轻量版的对话记录、聊天记录？ {#098567da}
 
-出于隐私保护和数据安全的要求，暂不支持删除你和扣子的聊天记录、对话内容。
+出于隐私保护和数据安全的要求，暂不支持删除你和 TRAE 轻量版的聊天记录、对话内容。
 
-### 可以重置扣子，或者清空对话吗？ {#d4638233}
+### 可以重置 TRAE 轻量版，或者清空对话吗？ {#d4638233}
 
-暂不支持。但是你可以创建一个新的扣子 Agent，为它赋予全新的身份和记忆，和扣子重新认识一下。
+暂不支持。但是你可以创建一个新的 扣子 Agent，为它赋予全新的身份和记忆，和 TRAE 轻量版重新认识一下。
 
-### 扣子对话能保证隐私安全吗？ {#48c236c5}
+### 对话能保证隐私安全吗？ {#48c236c5}
 
-扣子采用以下措施来保证你的数据安全和信息安全。
+TRAE 轻量版采用以下措施来保证你的数据安全和信息安全。
 
 * 数据加密：传输和存储采用加密技术
 * 权限控制：对话内容仅你可见，即使是企业中的其他成员也无法访问。
-* 企业版：提供更严格的数据隔离和权限管理，关于企业版的安全特性，可参考[扣子官网](https://www.coze.cn/overview/enterprise/trust&safety?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)。
+* 企业版：提供更严格的数据隔离和权限管理，关于企业版的安全特性，可参考[TRAE 轻量版官网](https://lite.trae.cn/overview/enterprise/trust&safety?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)。
 
-使用扣子之前，请先阅读[扣子隐私政策](/guides/privacy)、[扣子用户协议](/guides/terms-of-service)。
+使用 TRAE 轻量版之前，请先阅读[TRAE 轻量版隐私政策](/guides/privacy)、[TRAE 轻量版用户协议](/guides/terms-of-service)。
 
 ### 哪些 Agent 支持自定义模型？ {#df1b7efd}
 
@@ -422,17 +422,17 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 
 你可以在 Agent 详情页中看到 Coze Agent 的标识。
 
-![Image=614x360](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/bf5ab92c175348d7a219dee54c26f89d~tplv-goo7wpa0wc-topic.webp)
+![Image=614x360](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/b0f602ffa4282d5488ac93415982ad82.png)
 
 ### 不支持@收藏夹文档了吗？ {#fff747bd}
 
-扣子 3.0 改版后，已不再支持通过 @ 或 / 在对话中引用收藏夹中的文档或收藏夹标签。
+TRAE 轻量版 3.0 改版后，已不再支持通过 @ 或 / 在对话中引用收藏夹中的文档或收藏夹标签。
 
 目前，你无法在对话中使用收藏夹标签，也无法引用收藏夹中的文档。
 
 ### **深度截图和普通截图有什么区别？** {#hq4eNwgK8}
 
-普通截图只记录屏幕上可见的画面。深度截图除了截取窗口画面，还会尝试获取应用提供给系统的可读取文本，其中可能包含当前屏幕上没有显示的内容。截取结果会直接添加到扣子对话，无需手动保存和上传。
+普通截图只记录屏幕上可见的画面。深度截图除了截取窗口画面，还会尝试获取应用提供给系统的可读取文本，其中可能包含当前屏幕上没有显示的内容。截取结果会直接添加到对话，无需手动保存和上传。
 
 ### **如何修改深度截图快捷键？** {#hwS5lsiBq}
 
@@ -443,25 +443,25 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 * 确认**系统设置 > 客户端设置**中的深度截图开关已打开。
 * 确认按下的快捷键与设置中显示的一致，且没有被其他应用占用。
 * 在 macOS 上，确认已开启屏幕录制和辅助功能权限。
-* 如果刚刚完成授权，请按照系统提示重启扣子后重试。
+* 如果刚刚完成授权，请按照系统提示重启 TRAE 轻量版后重试。
 
 如果仍然无法使用，可以尝试更换快捷键。
 
 ## 邮箱相关 {#72e8246f}
 
-### 可以修改扣子 Agent 邮箱地址/邮箱名称/邮箱前缀吗？ {#b64d1589}
+### 可以修改 扣子 Agent 邮箱地址/邮箱名称/邮箱前缀吗？ {#b64d1589}
 
-一旦设定邮箱地址之后，暂不支持修改。但是你可以为扣子 Agent 重新注册一个邮箱账号，让它改为使用新邮箱。需要注意的是，更换邮箱之后，之前的邮件等通信记录将不可见，请谨慎操作。
+一旦设定邮箱地址之后，暂不支持修改。但是你可以为 扣子 Agent 重新注册一个邮箱账号，让它改为使用新邮箱。需要注意的是，更换邮箱之后，之前的邮件等通信记录将不可见，请谨慎操作。
 
-发送以下指令让扣子 Agent 更换一个邮箱账号。
+发送以下指令让 扣子 Agent 更换一个邮箱账号。
 
 ```Plain Text
 请为你自己重新注册一个邮箱账号，前缀是xxxx。
 ```
 
-### 可以注销扣子邮箱吗？ {#d69ee318}
+### 可以注销 TRAE 轻量版邮箱吗？ {#d69ee318}
 
-暂不支持注销邮箱。如果你对扣子 Agent 的邮箱账号不满意，可以通过指令让它更换一个邮箱账号，例如：
+暂不支持注销邮箱。如果你对 扣子 Agent 的邮箱账号不满意，可以通过指令让它更换一个邮箱账号，例如：
 
 ```Plain Text
 请为你自己重新注册一个邮箱账号，前缀是xxxx。
@@ -475,14 +475,14 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 
 ### “记不住”、“失忆”怎么办？ {#abb7a3a2}
 
-**问题现象**：你之前用过`记住：...`或在对话里说过的重要信息，这次问起时，扣子表示“不知道”、“未找到相关记录”。
+**问题现象**：你之前用过`记住：...`或在对话里说过的重要信息，这次问起时，TRAE 轻量版表示“不知道”、“未找到相关记录”。
 
 **可能原因：​**信息在首次描述时太模糊，模型难以抽取出可复用的“事实”。
 
 **解决方式**：
 
-* 把它当成一个第一次上手的新同事，尽可能描述清晰、完整，以便扣子提炼重点。
-* 提醒扣子尝试查询记忆或者搜索，比如“你看看你的记忆”、“搜索历史话题回忆”。
+* 把它当成一个第一次上手的新同事，尽可能描述清晰、完整，以便 TRAE 轻量版提炼重点。
+* 提醒 TRAE 轻量版尝试查询记忆或者搜索，比如“你看看你的记忆”、“搜索历史话题回忆”。
 
 ### 回忆信息错误、记忆信息太乱怎么办？ {#18334890}
 
@@ -496,7 +496,7 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 
 **解决方式：**
 
-让扣子重新整理自己的记忆文件，提取出所有关于指定主题的信息，整合为一条。参考以下对话：
+让 TRAE 轻量版重新整理自己的记忆文件，提取出所有关于指定主题的信息，整合为一条。参考以下对话：
 
 ```Plain Text
 帮我整理一下关于3月份新品推广项目的所有记忆，把过时的信息（比如之前提到的2月底截止日期）标注出来，再把不同会话里提到的推广渠道、预算、进度等相似信息整合统一，只保留最新的状态和关键信息，更新到 MEMORY.md。
@@ -522,22 +522,22 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
    ```Plain Text
    请把之前散落在不同会话里的xx相关记忆整理出来，合并成一条，并写入我主对话下的 MEMORY.md。    
    ```
-* **确认写入结果**：改动完成后，可以让扣子复述它刚刚写入了哪一份文件、采用了什么结构，便于你在记忆中心快速核对。哪怕第一次写错了位置，也可以通过一两句纠偏话术让它重新整理。
+* **确认写入结果**：改动完成后，可以让 TRAE 轻量版复述它刚刚写入了哪一份文件、采用了什么结构，便于你在记忆中心快速核对。哪怕第一次写错了位置，也可以通过一两句纠偏话术让它重新整理。
 
 ### 如何修改记忆文件？ {#6762c316}
 
-暂不支持手动编辑 `Memory.md` 等记忆文件，如需修改，你可以直接和扣子对话，请它帮你补充记忆、修正记忆。例如扣子原本不知道你喜欢的颜色，所以 `Memory.md`  中没有相关记录，你可以告诉扣子，然后就能在 `Memory.md` 中看到了，扣子也会在后续的对话中记住这一点。
+暂不支持手动编辑 `Memory.md` 等记忆文件，如需修改，你可以直接和对话，请它帮你补充记忆、修正记忆。例如 TRAE 轻量版原本不知道你喜欢的颜色，所以 `Memory.md`  中没有相关记录，你可以告诉 TRAE 轻量版，然后就能在 `Memory.md` 中看到了，TRAE 轻量版也会在后续的对话中记住这一点。
 
 ::::cols
 @col 33
-告诉扣子你的喜好：
+告诉 TRAE 轻量版你的喜好：
 
 ![Image=1586x732](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/d1826c5be05845bfa40e674a322e0752~tplv-goo7wpa0wc-topic.webp)
 
 @col 33
 检查记忆文件：
 
-![Image=237x125](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/b55d08ccb74547ebbe1989fa3b419fe3~tplv-goo7wpa0wc-topic.webp)
+![Image=237x125](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/d48273b37f94906730ebc80ae30aed3c.png)
 
 @col 33
 后续对话中展现记忆：
@@ -553,14 +553,14 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 
 ::::tabs
 @tab 网页端、桌面端
-打开扣子，找到你的扣子 Agent 或三方精选 Agent，点击右上角的文件图标，在**记忆**页签查看记忆文件的内容。
+打开 TRAE 轻量版，找到你的 扣子 Agent 或三方精选 Agent，点击右上角的文件图标，在**记忆**页签查看记忆文件的内容。
 
 ![Image=326x208](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/3685835ff7ca4ba789a991de926d0a2c~tplv-goo7wpa0wc-topic.webp)
 
 @tab 移动端
-打开扣子，找到你的扣子 Agent 或云端 Agent，在右上角的折叠菜单中选择文件，并在**记忆**页签查看记忆文件的内容。
+打开 TRAE 轻量版，找到你的 扣子 Agent 或云端 Agent，在右上角的折叠菜单中选择文件，并在**记忆**页签查看记忆文件的内容。
 
-![Image=142x277](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/f692f2a7b95c46b1944e883a911d3e00~tplv-goo7wpa0wc-topic.webp)
+![Image=142x277](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/11aa4f05fbbfe7cecaf92c79336dd02f.png)
 ::::
 
 ### Agent 在项目里的记忆和主对话的记忆是相通的吗？ {#778e3b08}
@@ -575,34 +575,34 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 
 ### 如何换绑飞书账号？ {#2bb42527}
 
-扣子默认为你已授权的飞书账号创建机器人应用，如需在其他账号下创建，你可以在[扣子配置](https://www.coze.cn/configure?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)页面取消授权再重新授权。
+TRAE 轻量版默认为你已授权的飞书账号创建机器人应用，如需在其他账号下创建，你可以在[TRAE 轻量版配置](https://lite.trae.cn/configure?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)页面取消授权再重新授权。
 
 ::::tabs
 @tab 网页端
-1. 打开扣子的[配置页面](https://www.coze.cn/configure?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)。
-2. 在渠道连接区域找到飞书渠道，单击**︙**> **关闭渠道**，取消当前授权。
+1. 打开 TRAE 轻量版的[配置页面](https://lite.trae.cn/configure?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)。
+2. 在渠道连接区域找到飞书渠道，单击 **︙** > **关闭渠道**，取消当前授权。
    ![Image=312x119](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/d2e9298393fe40438a08e397d6ce857c~tplv-goo7wpa0wc-topic.webp)
 3. 重新选择**添加渠道**>**飞书**，根据页面提示进行授权。
    在飞书授权过程中，单击**使用其他账号**，需要换绑的飞书账号重新授权。
-   ![Image=217x250](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/ed677336b8794b4b9ce057458a95d8a6~tplv-goo7wpa0wc-topic.webp)
+   ![Image=217x250](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/2b5c2fedad4797942bd7a850e64a5427.png)
 
 @tab 手机端
-1. 登录扣子 App。
+1. 登录 TRAE 轻量版 App。
 2. 在左侧导航栏，单击**渠道**，然后单击飞书对应的**取消授权**。
 3. 使用目标飞书账号重新登录飞书 App。
-4. 返回扣子 App，单击飞书对应的**去授权，​**根据页面提示，完成授权。
+4. 返回 TRAE 轻量版 App，单击飞书对应的**去授权，​**根据页面提示，完成授权。
 ::::
 
 ### 如何换绑微信账号？ {#cb9dd8b6}
 
-如果你已经为扣子绑定了微信渠道，暂不支持直接换绑，但你可以关闭微信渠道，重新绑定时选择另一个微信账号。
+如果你已经为 TRAE 轻量版绑定了微信渠道，暂不支持直接换绑，但你可以关闭微信渠道，重新绑定时选择另一个微信账号。
 
 ::::tabs
 @tab 网页端
 > 换绑前，请先在手机微信上登录要绑定的微信账号。
 
-1. 打开扣子的[配置页面](https://www.coze.cn/configure?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)。
-2. 在渠道连接区域，找到微信渠道，并单击**︙**> **关闭渠道**。
+1. 打开 TRAE 轻量版的[配置页面](https://lite.trae.cn/configure?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)。
+2. 在渠道连接区域，找到微信渠道，并单击 **︙** > **关闭渠道**。
    ![Image=358x200](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/620bc08407244eef8d0fe027018cfec8~tplv-goo7wpa0wc-topic.webp)
 3. 重新选择**添加渠道**>**微信**。
    ![Image=392x150](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/37bd1ba979cb4ca38ec4568e8bde76cb~tplv-goo7wpa0wc-topic.webp)
@@ -612,7 +612,7 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 @tab 手机端
 > 换绑前，请先在手机微信上登录要绑定的微信账号。
 
-1. 登录扣子 App。
+1. 登录 TRAE 轻量版 App。
 2. 在左侧导航栏，单击**渠道**。
    ![Image=153x331](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/8210f4854b174fcd8ab54d7d16145387~tplv-goo7wpa0wc-topic.webp)
 3. 找到微信渠道，选择**取消授权**，并确认。
@@ -625,11 +625,11 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 ### 如何修改飞书机器人的名称和头像？ {#db1788d7}
 
 1. 登录[飞书开放平台](https://open.feishu.cn/app?lang=zh-CN)，找到你的飞书机器人应用。
-   ![Image=364x144](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/1b431213def84641a380c876a49b8309~tplv-goo7wpa0wc-topic.webp)
+   ![Image=364x144](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/99124dc3bf98fbb888ec416d2992e4ee.png)
 2. 为飞书机器人修改名称和头像。
    1. 单击目标应用。
    2. 按以下图示修改名称和头像。
-      ![Image=309x256](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/53772fb48dfd4eab85ee25f6ab4de203~tplv-goo7wpa0wc-topic.webp)
+      ![Image=309x256](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/11e4ea3a02453299f5230afd57efcea2.png)
 3. 新建机器人版本并发布。
    1. 单击顶部的**创建版本**按钮。
    2. 按需配置应用版本号、默认能力及更新说明等信息，并在页面底部的**保存**按钮，创建版本。
@@ -639,32 +639,32 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 
 待管理员通过发布审核后，即可正式在飞书中使用全新的飞书官方插件，体验新版效果。
 
-![Image=468x150](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/483471033cb24dabb9e5de656ae560eb~tplv-goo7wpa0wc-topic.webp)
+![Image=468x150](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/98c72708ee00dd0fa2b429e48eeffbb3.png)
 
 ## 日程相关 {#f18edaf8}
 
 ### 我之前创建的长期计划在哪里？ {#1138a7ca}
 
-扣子**长期计划**已升级为**日程**，不限制任务数量，新版本中也取消了长期计划的创建入口。如果你之前创建了长期计划，可以通过以下方式继续推进：
+TRAE 轻量版**长期计划**已升级为**日程**，不限制任务数量，新版本中也取消了长期计划的创建入口。如果你之前创建了长期计划，可以通过以下方式继续推进：
 
-* **自动升级**：首次和新版扣子对话时，扣子会引导你完成初始化流程，例如给扣子取个名字、介绍你自己等等，同时扣子也会主动帮你整理历史的长期计划列表，并询问你是否需要重启长期计划。跟随扣子的引导，确认需要重启的范围即可。
-* **对话重启**：如果你直接跳过了初始化流程，也可以主动给扣子下发指令，要求重启长期计划，例如“**`帮我重启长期计划`**”。扣子接到任务后也会调用长期计划迁移技能，引导你选择要重启的计划范围。
-   ![Image=297x198](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/950990f071be49338f549f6c5f1c08a4~tplv-goo7wpa0wc-topic.webp)
-* **批量重启**：如果你需要迁移的长期计划数量较多，建议使用一键批量重启。在扣子左侧导航栏中找到**长期计划重启**，并单击**批量重启**即可，扣子会引导你选择重启的计划范围。
-   ![Image=284x277](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/d09f162f8b0549d49389d5c2c7cd7225~tplv-goo7wpa0wc-topic.webp)   
+* **自动升级**：首次和新版对话时，TRAE 轻量版会引导你完成初始化流程，例如给 TRAE 轻量版取个名字、介绍你自己等等，同时 TRAE 轻量版也会主动帮你整理历史的长期计划列表，并询问你是否需要重启长期计划。跟随 TRAE 轻量版的引导，确认需要重启的范围即可。
+* **对话重启**：如果你直接跳过了初始化流程，也可以主动给 TRAE 轻量版下发指令，要求重启长期计划，例如“**`帮我重启长期计划`**”。TRAE 轻量版接到任务后也会调用长期计划迁移技能，引导你选择要重启的计划范围。
+   ![Image=297x198](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/7b65130b974189e09ec150c9a44a58b8.png)
+* **批量重启**：如果你需要迁移的长期计划数量较多，建议使用一键批量重启。在 TRAE 轻量版左侧导航栏中找到**长期计划重启**，并单击**批量重启**即可，TRAE 轻量版会引导你选择重启的计划范围。
+   ![Image=284x277](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/91bd5b776301ea5e412ca0a4cbcae608.png)   
 
 
-确认迁移后，扣子会根据以下流程规划新日程：
+确认迁移后，TRAE 轻量版会根据以下流程规划新日程：
 
-1. **确认历史文件的目标迁移路径**。扣子不会删除长期计划中已生成的文件，只是复制一份到新版扣子的文件目录下。
-2. **帮你规划新的日程**。扣子会仔细阅读你的长期计划，并规划出新的日程，以持续推进。
-3. **请你确认日程规划**。扣子会向你介绍后续的日程规划，待你确认后才生效执行。
+1. **确认历史文件的目标迁移路径**。TRAE 轻量版不会删除长期计划中已生成的文件，只是复制一份到新版 TRAE 轻量版的文件目录下。
+2. **帮你规划新的日程**。TRAE 轻量版会仔细阅读你的长期计划，并规划出新的日程，以持续推进。
+3. **请你确认日程规划**。TRAE 轻量版会向你介绍后续的日程规划，待你确认后才生效执行。
 
 > 如果你在迁移长期计划时遇到任何问题，可随时[提交反馈](https://bytedance.larkoffice.com/share/base/form/shrcnYfaV5LyPOfiS3TmvqyfMFb)。
 
-### 新版扣子如何创建长期计划？ {#14260368}
+### 新版 TRAE 轻量版如何创建长期计划？ {#14260368}
 
-扣子**长期计划**已升级为**日程**，不限制任务数量。你可以随时和扣子对话，它会把你的目标拆为具体的日程计划，并以持续推进。
+TRAE 轻量版**长期计划**已升级为**日程**，不限制任务数量。你可以随时和对话，它会把你的目标拆为具体的日程计划，并以持续推进。
 
 例如创建一个 3 个月雅思 7 分的学习计划：
 
@@ -672,7 +672,7 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 @col 50
 制定日程
 
-![Image=405x277](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/257561a3fc64410eaeab5e7e272c73f3~tplv-goo7wpa0wc-topic.webp)
+![Image=405x277](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/70a16dd655483ca31a8d4088e934b31a.png)
 
 @col 50
 查看日程
@@ -712,7 +712,7 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 
 ### 云设备能保证信息安全吗？ {#9bb4a3c9}
 
-扣子和云设备之间采用加密传输，保证你的数据传输安全和信息安全。但是扣子建议你关注以下规则，以免泄露个人信息：
+TRAE 轻量版和云设备之间采用加密传输，保证你的数据传输安全和信息安全。但是 TRAE 轻量版建议你关注以下规则，以免泄露个人信息：
 
 * 禁止在云设备上安装任何不明来源的第三方软件，包括但不限于浏览器等，以免病毒感染。
 * 建议不要将你的私人手机号、银行卡账号密码、社交账号及密码发送给 Agent，推荐为 Agent 注册专用账号。
@@ -727,7 +727,7 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 2. 未审慎进行人工确认，或发现操作错误后未及时终止任务。
 3. 通过技术手段绕过云手机或第三方产品的安全机制。
 
-因此，建议你使用各类手机应用之前，为扣子注册专属的应用账号，以便扣子自行探索网络世界。如果直接在云手机登录你的私人账号，因自动化规律操作，极易被其他平台判定为机器人行为，导致封号。
+因此，建议你使用各类手机应用之前，为 TRAE 轻量版注册专属的应用账号，以便 TRAE 轻量版自行探索网络世界。如果直接在云手机登录你的私人账号，因自动化规律操作，极易被其他平台判定为机器人行为，导致封号。
 
 ### 浏览器为什么总是间歇性黑屏？ {#c11c7cd6}
 
@@ -739,7 +739,7 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 
 ### 为什么安装 App 时提示“此用户无权限安装此应用”？ {#d3b3354d}
 
-原因是扣子云手机暂不支持安装此 App。云手机目前支持通过设备自带的应用商店下载并安装大部分热门、常用的手机 App，如抖音、今日头条、微博、QQ 等，暂不支持安装UC 浏览器等浏览器工具、云代理、VPN 等工具。
+原因是 TRAE 轻量版云手机暂不支持安装此 App。云手机目前支持通过设备自带的应用商店下载并安装大部分热门、常用的手机 App，如抖音、今日头条、微博、QQ 等，暂不支持安装UC 浏览器等浏览器工具、云代理、VPN 等工具。
 
 ### 云手机和云电脑可以安装代理软件、VPN 吗？ {#e1066325}
 
@@ -761,12 +761,12 @@ Claude Code、Codex、OpenClaw、Hermes 等 Agent 框架，本质上是一个持
 
 ### 什么是技能包和数据集？ {#34aad4f3}
 
-* **技能包**是面向行业场景的扣子官方严选技能组合，扣子将多个技能打包成一套可一键安装、统一展示、统一使用的行业解决方案，帮助你的 Agent 快速具备特定行业场景下的专业能力
+* **技能包**是面向行业场景的 TRAE 轻量版官方严选技能组合，TRAE 轻量版将多个技能打包成一套可一键安装、统一展示、统一使用的行业解决方案，帮助你的 Agent 快速具备特定行业场景下的专业能力
 * **数据集**是带有数据查询或数据 API 能力的特殊技能，帮助 Agent 获取和使用特定数据。
 
 ### 我开发的技能可以上架到技能商店吗？ {#e50ea448}
 
-可以，具体上架流程可参考[上架技能](/cozespace/publish_skill)。上架技能之前，请先参考[技能商店新手指南](/cozespace/skill_store_onboarding_guide)、[技能审核自查指南](/cozespace/skills_audit_self_check)了解商店技能的要求。
+可以，具体上架流程可参考[上架技能](/cozespace_create_skill#hq5zUwVG8)。上架技能之前，请先参考[技能商店新手指南](/cozespace/skill_store_onboarding_guide)、[技能审核自查指南](/cozespace/skills_audit_self_check)了解商店技能的要求。
 
 ## 云盘相关 {#754ce152}
 
@@ -798,7 +798,7 @@ Agent 删除——批量删除文件
 
 如果有多个文件要删，可以先勾选它们，再批量删除。
 
-![Image=1707x396](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/3804519b19a84933a2498b9b8c4ea92e~tplv-goo7wpa0wc-topic.webp)
+![Image=1707x396](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/3be6c712645cd38490f3444ca78b2a4e.png)
 ::::
 
 ### **升级到云盘后，我原来的文件去哪了？** {#hzefvfgmy}
@@ -833,7 +833,7 @@ Agent 的记忆文件，例如 `SOUL.md`、`USER.md`、`MEMORY.md` 等，不会�
 以下文件保存在工作目录中，占用云盘空间：
 
 * 你和项目协作者上传的素材：在 Agent 对话和项目中上传的图片、文档、表格、音视频等文件。
-* 扣子生成的产物：扣子根据你的要求生成的文件，例如日报、周报、统计报表、分析结果、PPT、图片、视频等。
+* TRAE 轻量版生成的产物：TRAE 轻量版根据你的要求生成的文件，例如日报、周报、统计报表、分析结果、PPT、图片、视频等。
 
 其他如下文件，不进入云盘，也不占用云盘配额：
 
@@ -873,14 +873,14 @@ Agent 的记忆文件，例如 `SOUL.md`、`USER.md`、`MEMORY.md` 等，不会�
 
 创建项目时，你可以选择云盘文件夹或本地目录作为项目工作目录。
 
-* **选择云盘文件夹**：项目资料、文件和生成产物会保存在扣子云盘中，适合大多数场景，也方便在不同设备上使用。项目还可以添加成员，适合和团队一起围绕某个话题、目标或任务持续协作。更多信息，请参考[项目与协作](/cozespace_collaboration)。
+* **选择云盘文件夹**：项目资料、文件和生成产物会保存在 TRAE 轻量版云盘中，适合大多数场景，也方便在不同设备上使用。项目还可以添加成员，适合和团队一起围绕某个话题、目标或任务持续协作。更多信息，请参考[项目与协作](/cozespace_collaboration)。
 * **选择本地目录**：将你电脑上的某个文件夹会作为项目工作目录。项目里的 Agent 可以在你授权后围绕该目录读取、处理和保存文件，适合已有本地文件、不方便搬迁或希望产物直接保存在本地目录的场景。选择本地目录作为工作目录的项目只支持添加项目 Owner、三方精选 Agent 和本地 Agent，不支持添加团队成员。
 
 ### 本地连接断开了，如何处理？ {#hpBzD2wDU}
 
 当桌面端和本地设备断开时，你可以在桌面端的**项目设置**页面中，单击**重新连接**。连接恢复后，Agent 就可以继续访问和操作本地目录中的文件。
 
-![Image=376x277](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/63f3cc6375ef4ba897c11442669506da~tplv-goo7wpa0wc-topic.webp)
+![Image=376x277](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/d7c054a5732119ef9a81b1dbcf777ed7.png)
 
 ### 项目本地目录和本地设备有什么区别？ {#hBVQoa4BM}
 
@@ -888,12 +888,12 @@ Agent 的记忆文件，例如 `SOUL.md`、`USER.md`、`MEMORY.md` 等，不会�
 
 * **本地设备**：更适合在 Agent 单聊中读写本地文件。开启**允许 Coze 访问本地文件**权限后，Agent 可以在当前 Agent 单聊中处理你授权的文件或目录。更多信息，请参考[本地设备](/cozespace_local_device)。
 * **在项目中选择本地目录**：从项目中使用，更适合围绕一个固定文件夹持续工作。创建项目时选择本地目录后，该目录会作为项目工作目录。项目里的 Agent 可以在你授权后围绕这个目录读取、处理和保存文件，相关对话、文件操作和生成产物也会沉淀在项目中。
-   安装桌面端后，系统会在你的电脑上配置一个后台服务（bridge），用来保持本地电脑和扣子之间的连接。   
+   安装桌面端后，系统会在你的电脑上配置一个后台服务（bridge），用来保持本地电脑和 TRAE 轻量版之间的连接。   
 
 
 ### 为什么我创建本地工作目录失败，提示环境依赖有缺失？ {#hCvKzheiQ}
 
-使用本地目录创建项目时，扣子桌面端需要使用电脑上的 Node.js 环境建立本地连接。如果未安装 Node.js、Node.js 版本过低，或相关组件因网络问题下载失败，就可能出现该提示。
+使用本地目录创建项目时，桌面端需要使用电脑上的 Node.js 环境建立本地连接。如果未安装 Node.js、Node.js 版本过低，或相关组件因网络问题下载失败，就可能出现该提示。
 
 你可以按以下步骤检查 Node.js 是否已正确安装。完成后，重启桌面端并重新创建项目。
 
@@ -972,43 +972,43 @@ Agent 的记忆文件，例如 `SOUL.md`、`USER.md`、`MEMORY.md` 等，不会�
 
 ## 平台相关 {#8f40f5e1}
 
-### 如何下载扣子 App？ {#e35d5358}
+### 如何下载 TRAE 轻量版 App？ {#e35d5358}
 
-扣子 App 支持 Android、iOS 系统下载。
+TRAE 轻量版 App 支持 Android、iOS 系统下载。
 
-你可以在 Android 应用市场或 Apple Store 下载扣子 App，也可以通过扣子官网，直接扫码下载。
+你可以在 Android 应用市场或 Apple Store 下载 TRAE 轻量版 App，也可以通过 TRAE 轻量版官网，直接扫码下载。
 
-![Image=168x411](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/a55ac0a66fa44e5d87faa7b2ecd286c1~tplv-goo7wpa0wc-topic.webp)
+![Image=168x411](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/6f98a2175db3c6fea4c46aeae5229613.png)
 
-### 移动端支持扣子编程吗？ {#29260928}
+### 移动端支持 TRAE 编程轻量版吗？ {#29260928}
 
-支持，移动端扣子 App 现已支持通过以下方式使用扣子编程的 AI 编程能力：
+支持，移动端 TRAE 轻量版 App 现已支持通过以下方式使用 TRAE 编程轻量版的 AI 编程能力：
 
-* 编程项目：在扣子一键创建编程项目，和其他项目成员一起开发和部署网页应用、移动应用或小程序。关于编程项目能做什么，可参考[AI 编程概述](/cozespace/w7dfyn5j)。
-* Coze CLI：扣子预安装了 Coze CLI，即使在手机上也可以让扣子通过 CLI 来调用扣子编程的 AI 编程能力，例如创建并部署网页应用等。关于 Coze CLI 能做什么，可参考[Coze CLI 介绍](/developer_guides/coze_cli)。
+* 编程项目：在 TRAE 轻量版一键创建编程项目，和其他项目成员一起开发和部署网页应用、移动应用或小程序。关于编程项目能做什么，可参考[AI 编程概述](/cozespace_5uu7ba6t)。
+* Coze CLI：TRAE 轻量版预安装了 Coze CLI，即使在手机上也可以让 TRAE 轻量版通过 CLI 来调用 TRAE 编程轻量版的 AI 编程能力，例如创建并部署网页应用等。关于 Coze CLI 能做什么，可参考[Coze CLI 介绍](/developer_guides/coze_cli)。
 
 ### 移动端不能查看或者创建智能体吗？ {#3a727b79}
 
-即将支持。扣子预安装了 Coze CLI，即使在手机上也可以让扣子通过 CLI 创建并部署网页应用。Coze CLI 未来将陆续支持扣子编程的所有 AI 编程能力，包括创建智能体、查看智能体等等。目前的 Coze CLI 能做什么，可参考[Coze CLI 介绍](/developer_guides/coze_cli)。
+即将支持。TRAE 轻量版预安装了 Coze CLI，即使在手机上也可以让 TRAE 轻量版通过 CLI 创建并部署网页应用。Coze CLI 未来将陆续支持 TRAE 编程轻量版的所有 AI 编程能力，包括创建智能体、查看智能体等等。目前的 Coze CLI 能做什么，可参考[Coze CLI 介绍](/developer_guides/coze_cli)。
 
 ### 移动端和网页端数据互通吗？ {#513cddc2}
 
-互通。使用同一个扣子账号登录后，你在网页端、移动端和桌面端看到的设备、Agent 和任务信息会保持同步。
+互通。使用同一个 TRAE 轻量版账号登录后，你在网页端、移动端和桌面端看到的设备、Agent 和任务信息会保持同步。
 
 例如，你可以在网页端创建云设备，在移动端查看设备状态；也可以在移动端向 Agent 下达任务，让在线的桌面端继续处理本地电脑上的文件。
 
-需要注意的是，本地设备能力依赖扣子桌面端。如果要通过移动端或网页端操作本地电脑，请确保对应电脑处于唤醒状态，并已打开扣子桌面端应用程序。
+需要注意的是，本地设备能力依赖桌面端。如果要通过移动端或网页端操作本地电脑，请确保对应电脑处于唤醒状态，并已打开桌面端应用程序。
 
 ### 桌面端支持哪些快捷键？ {#hegaD2te2}
 
-启动扣子桌面端后，使用以下快捷键即可快速**唤醒**或**收起**应用：
+启动桌面端后，使用以下快捷键即可快速**唤醒**或**收起**应用：
 
 * macOS：`Cmd` + `Shift` + `Space（空格）`
 * WIndows：`Ctrl` + `Shift` + `Space（空格）`
 
 要自定义或重置快捷键，可打开**设置>快捷键**。
 
-![Image=429x156](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/0cd9a7d597d446ff93a56852bf548d06~tplv-goo7wpa0wc-topic.webp)
+![Image=429x156](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/0456c3f993db87a3b7c1d2a9d841ef37.png)
 
 ## 套餐相关 {#36978bd9}
 
@@ -1018,24 +1018,24 @@ Agent 的记忆文件，例如 `SOUL.md`、`USER.md`、`MEMORY.md` 等，不会�
 
 ::::tabs
 @tab 网页端
-访问[扣子订阅套餐购买页](https://code.coze.cn/subscription-paywall?dist_channel=33336&dist_code=wd)，根据你的业务需求选择套餐，并完成支付。
+访问[TRAE 轻量版订阅套餐购买页](https://code-lite.trae.cn/subscription-paywall?dist_channel=33336&dist_code=wd)，根据你的业务需求选择套餐，并完成支付。
 
-![Image=370x213](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/02d83afea5ba4a6295269c32d009209e~tplv-goo7wpa0wc-topic.webp)
+![Image=370x213](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/3776b8cd6125ac39d489e04d574c95df.png)
 
 @tab 手机端
-1. 登录扣子 App。
+1. 登录 TRAE 轻量版 App。
 2. 在左下角单击**积分**卡片。
 3. 在套餐卡片区域，根据页面提示完成购买。
    ![Image=114x224](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/94a900d4a20b4ba287ebcb990eab7f49~tplv-goo7wpa0wc-topic.webp)
 ::::
 
-### 扣子 App 支持哪些支付渠道？ {#04534ef3}
+### TRAE 轻量版 App 支持哪些支付渠道？ {#04534ef3}
 
-目前，扣子 iOS App 支持 Apple Pay 支付；扣子 Android App 支持支付宝、抖音支付。
+目前，TRAE 轻量版 iOS App 支持 Apple Pay 支付；TRAE 轻量版 Android App 支持支付宝、抖音支付。
 
-### 为什么在扣子 App 内无法升级或取消订阅？ {#d769894a}
+### 为什么在 TRAE 轻量版 App 内无法升级或取消订阅？ {#d769894a}
 
-在扣子 App 内无法升级或取消订阅的原因是不同支付渠道（Apple Pay、支付宝、抖音支付）之间的订阅管理不互通，订阅关系会被你首次发起订阅的支付渠道锁定。例如你在 Android 端通过支付宝订阅套餐后，如果在扣子 iOS App 端取消订阅，系统会提示前往原订阅渠道完成取消操作。
+在 TRAE 轻量版 App 内无法升级或取消订阅的原因是不同支付渠道（Apple Pay、支付宝、抖音支付）之间的订阅管理不互通，订阅关系会被你首次发起订阅的支付渠道锁定。例如你在 Android 端通过支付宝订阅套餐后，如果在 TRAE 轻量版 iOS App 端取消订阅，系统会提示前往原订阅渠道完成取消操作。
 
 ### 已经购买套餐，为什么还是有水印？ {#e061c88c}
 
@@ -1050,7 +1050,7 @@ Agent 的记忆文件，例如 `SOUL.md`、`USER.md`、`MEMORY.md` 等，不会�
 
 个人尊享版是个人版最高档，主要优势包括：
 
-* **积分最多**：99.9 万积分/月。
+* **积分最多**：40,000 积分/月。
 * **本地 Agent 不限量**：高于旗舰版的 10 个。
 * **项目协作人数最多**：每个项目最多 50 人。
 * **新模型优先内测**：个人版中仅尊享版支持。
@@ -1059,24 +1059,24 @@ Agent 的记忆文件，例如 `SOUL.md`、`USER.md`、`MEMORY.md` 等，不会�
 
 另外，尊享版也包含旗舰版已有的云设备扩容、自定义域名、免费 SSL、去品牌 Logo 等高级权益。
 
-### 团队版用户无法提交扣子工单？ {#hMwP2Ie89}
+### 团队版用户无法提交 TRAE 轻量版工单？ {#hMwP2Ie89}
 
-团队版用户通过帮助中心提交扣子工单时，如果页面自动跳转至付费墙，可以登录[扣子编程](https://code.coze.cn/)，在页面左下角切换到团队版默认组织，切换后即可正常提交工单。
+团队版用户通过帮助中心提交 TRAE 轻量版工单时，如果页面自动跳转至付费墙，可以登录[TRAE 编程轻量版](https://code-lite.trae.cn/)，在页面左下角切换到团队版默认组织，切换后即可正常提交工单。
 
-![Image=258x307](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/57878353f6f94affbd5b239075cd23cb~tplv-goo7wpa0wc-topic.webp)
+![Image=258x307](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/0446d10d0203cdb5b38e6ba7631c54c7.png)
 
 ## 费用相关 {#d5e6d01f}
 
 ### 什么是积分？ {#132c667a}
 
-你可以通过消耗积分来使用扣子提供的各项 AI 能力，每日登录扣子即可获得免费积分，购买套餐后可以获得更多积分。积分与现金折算比例为 1000 : 1。关于积分的更多信息，请参考[积分](https://docs.coze.cn/coze_pro_credits)。
+你可以通过消耗积分来使用 TRAE 轻量版提供的各项 AI 能力，每日登录 TRAE 轻量版即可获得免费积分，购买套餐后可以获得更多积分。关于积分的更多信息，请参考[积分](/coze_pro_credits)。
 
 ### **如何获得积分？** {#0ded2304}
 
 你可以通过如下方式获得积分：
 
-* [购买套餐](https://code.coze.cn/subscription-paywall?dist_channel=33336&dist_code=wd)，每月获得相应积分
-* 单独[购买积分](https://docs.coze.cn/coze_pro/credits#0a917c32)，灵活补充积分
+* [购买套餐](https://code-lite.trae.cn/subscription-paywall?dist_channel=33336&dist_code=wd)，每月获得相应积分
+* 单独[购买积分](/coze_pro/credits#0a917c32)，灵活补充积分
 * 参与平台官方运营活动，领取免费积分
 
 ### **积分不足会怎样？** {#b8035f77}
@@ -1084,17 +1084,17 @@ Agent 的记忆文件，例如 `SOUL.md`、`USER.md`、`MEMORY.md` 等，不会�
 当积分余额不足时，不同版本的处理方式如下：
 
 * **个人版**：积分为 0 时，服务将暂停。你需要补充积分才能继续使用。
-* **企业版**：积分为 0 后，仍可以继续使用，系统将按照 1000:1 （积分:现金）比例自动从现金账户中扣除对应的金额。
+* **企业版**：积分为 0 后，仍可以继续使用，系统将按照对应计费规则自动从现金账户中扣除对应的金额。
 
 ### 如何查看积分余额？ {#a6a97121}
 
 
-1. 在[扣子](https://www.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)的左下角，单击**积分**卡片。
+1. 在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)的左下角，单击**积分**卡片。
 2. 在**订阅管理**页面的**积分**区域，查看积分余额。
 
 ### 为什么消耗这么多积分？ {#9f7e5d20}
 
-扣子的积分消耗数量和任务的难易程度有关。主要影响因素如下：
+TRAE 轻量版的积分消耗数量和任务的难易程度有关。主要影响因素如下：
 
 * **大语言模型**：解析需求、逻辑规划与决策以及生成最终产物。复杂的任务通常需要更先进、更昂贵的模型来执行。
 * **虚拟机**：执行代码、处理文件、进行浏览器自动化等操作。
@@ -1102,55 +1102,55 @@ Agent 的记忆文件，例如 `SOUL.md`、`USER.md`、`MEMORY.md` 等，不会�
 
 ### 如何查询模型费用？ {#c3d13227}
 
-在与扣子对话过程中，系统是根据扣子任务调用的资源（大语言模型、虚拟机等）与复杂度，综合计算积分消耗，不会单独统计模型费用。更多信息，请参考[扣子任务费用](/coze_pro/coze_task_fee)。
+在与对话过程中，系统是根据 TRAE 轻量版任务调用的资源（大语言模型、虚拟机等）与复杂度，综合计算积分消耗，不会单独统计模型费用。更多信息，请参考[TRAE 轻量版任务费用](/coze_pro/coze_task_fee)。
 
-你可以在各个模型厂商官网查看模型单价。目前，扣子针对部分模型版本推出限时折扣活动，活动期间你可以以较低价格使用这些折扣模型。
+你可以在各个模型厂商官网查看模型单价。目前，TRAE 轻量版针对部分模型版本推出限时折扣活动，活动期间你可以以较低价格使用这些折扣模型。
 
-### 我是企业访客，但是在扣子里看不到企业？ {#b220452a}
+### 我是企业访客，但是在 TRAE 轻量版里看不到企业？ {#b220452a}
 
-扣子暂不支持企业访客使用企业积分，只有企业中的内部成员才能在扣子切换到企业，使用企业积分和扣子对话。
+TRAE 轻量版暂不支持企业访客使用企业积分，只有企业中的内部成员才能在 TRAE 轻量版切换到企业，使用企业积分和对话。
 
 ### 如何查看积分消耗明细？ {#9b224bb8}
 
-扣子按照单个 Agent 或项目维度统计积分消耗，不同会话场景会生成不同的消耗记录。
+TRAE 轻量版按照单个 Agent 或项目维度统计积分消耗，不同会话场景会生成不同的消耗记录。
 
 * **与单个 Agent 的对话**：积分消耗以你与该 Agent 的第一个对话主题作为记录名称，生成一条独立记录，后续该 Agent 的积分消耗都汇总在该条记录中。
 * **在项目中与多个 Agent 对话**：积分消耗统一记录在该项目名称下，所有成员在项目内的消耗合并计入同一条记录。
-* **编程项目**：在扣子中创建的编程项目，积分消耗需在**扣子编程**页签中查看。
+* **编程项目**：在 TRAE 轻量版中创建的编程项目，积分消耗需在**TRAE 编程轻量版**页签中查看。
 
 查看积分的具体操作如下所示：
 
 ::::tabs
 @tab PC 端
-1. 在[扣子](https://www.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左下角，单击**积分**卡片。
-2. 在**积分消耗**页面的**扣子**页签中，查看月度积分总消耗以及积分消耗明细。
-   ![Image=1687x765](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/0ac46c4576ab4a4394d2b0b90593c8f4~tplv-goo7wpa0wc-topic.webp)
+1. 在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左下角，单击**积分**卡片。
+2. 在**积分消耗**页面的**TRAE 轻量版**页签中，查看月度积分总消耗以及积分消耗明细。
+   ![Image=1687x765](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/1e034a0682488e6e50d9b0886416ecb8.png)
 
 @tab App 端
-在扣子 App 左下角单击**积分**卡片，然后单击**积分**栏，查看各类任务的积分消耗。
+在 TRAE 轻量版 App 左下角单击**积分**卡片，然后单击**积分**栏，查看各类任务的积分消耗。
 
-1. 在扣子 App 中，单击账户头像。
+1. 在 TRAE 轻量版 App 中，单击账户头像。
 2. 在**账户信息**页，单击**积分**。
-   ![Image=125x254](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/1349a8d3343b4ed7bcf0a9cdb7839873~tplv-goo7wpa0wc-topic.webp)
+   ![Image=125x254](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/8f6d55c113ef22a77c90e0079711c1a0.png)
 3. 查看月度积分总消耗以及积分消耗明细。
    ![Image=122x243](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/5598c1fa79154c5b8801315c8c90c7f9~tplv-goo7wpa0wc-topic.webp)
 ::::
 
 ### 618 有什么活动吗？ {#4a0972bf}
 
-为感谢大家一直以来的支持，扣子将在 618 期间为符合条件的个人付费版套餐用户发放一笔限时活动积分，助力大家在扣子中更高效地调度 Agent、推进项目协作，并在扣子编程中构建和交付更多 AI 应用。详细活动规则可参考[618 限时活动积分发放通知](/guides/618_bonus_points_event)。
+为感谢大家一直以来的支持，TRAE 轻量版将在 618 期间为符合条件的个人付费版套餐用户发放一笔限时活动积分，助力大家在 TRAE 轻量版中更高效地调度 Agent、推进项目协作，并在 TRAE 编程轻量版中构建和交付更多 AI 应用。详细活动规则可参考[618 限时活动积分发放通知](/guides/618_bonus_points_event)。
 
 ### 收到了一笔活动积分？ {#ce124e05}
 
-为感谢大家一直以来的支持，扣子将在 618 期间为符合条件的个人付费版套餐用户发放一笔限时活动积分，助力大家在扣子中更高效地调度 Agent、推进项目协作，并在扣子编程中构建和交付更多 AI 应用。
+为感谢大家一直以来的支持，TRAE 轻量版将在 618 期间为符合条件的个人付费版套餐用户发放一笔限时活动积分，助力大家在 TRAE 轻量版中更高效地调度 Agent、推进项目协作，并在 TRAE 编程轻量版中构建和交付更多 AI 应用。
 
-如果你在[订阅管理](https://www.coze.cn/subscription/manage?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=) > **积分明细**页面看到一笔新增的活动积分到账记录，且注明**618福利积分（仅限订阅状态使用）**，表示这笔积分是 618 活动的赠送积分，有效期 3 个月。每个订阅套餐收到的活动积分数量不同，详细规则可参考[618 限时活动积分发放通知](/guides/618_bonus_points_event)。
+如果你在[订阅管理](https://lite.trae.cn/subscription/manage?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=) > **积分明细**页面看到一笔新增的活动积分到账记录，且注明**618福利积分（仅限订阅状态使用）**，表示这笔积分是 618 活动的赠送积分，有效期 3 个月。每个订阅套餐收到的活动积分数量不同，详细规则可参考[618 限时活动积分发放通知](/guides/618_bonus_points_event)。
 
 ## 改版咨询 {#63f0b1f3}
 
 ### 为什么手机上找不到专属资讯和每日播客？ {#41368393}
 
-直接和你的扣子 Agent 对话，即可设置**话题追踪**。Agent 会定期搜索某个话题的最新动态，生成文字简报，例如“杭州演唱会”、“AI 行业动态”等。如果你想每天听着了解动态，扣子 Agent 可以把简报内容再做成播客音频推给你。
+直接和你的 扣子 Agent 对话，即可设置**话题追踪**。Agent 会定期搜索某个话题的最新动态，生成文字简报，例如“杭州演唱会”、“AI 行业动态”等。如果你想每天听着了解动态，扣子 Agent 可以把简报内容再做成播客音频推给你。
 
 你可以通过以下指令来添加一个话题追踪。
 
@@ -1168,52 +1168,52 @@ Agent 的记忆文件，例如 `SOUL.md`、`USER.md`、`MEMORY.md` 等，不会�
 
 ### 可以切回旧版本吗？ {#0eb79e5e}
 
-扣子已全新升级，暂不支持切回旧版本。
+TRAE 轻量版已全新升级，暂不支持切回旧版本。
 
-扣子 3.0 依然保留旧版的核心能力，支持 AI 创作、AI Office，无论是长文、绘本、动图、海报、播客、网页、视频，还是 PPT、Word、Excel、图表，扣子仍旧可以陪你拆解复杂问题、直接交付产物。
+TRAE 轻量版 3.0 依然保留旧版的核心能力，支持 AI 创作、AI Office，无论是长文、绘本、动图、海报、播客、网页、视频，还是 PPT、Word、Excel、图表，TRAE 轻量版仍旧可以陪你拆解复杂问题、直接交付产物。
 
 ### 我的历史对话在哪里看？ {#613f24e3}
 
-在扣子 3.0 升级之前，你和扣子的每一次不同主题的对话都是独立的，其中包含不同的对话记录和上下，是你和旧版扣子之间已经完成的所有对话记录的集合。这些对话现已被归档，包括历史的网页制作、PPT制作等任务。
+在 TRAE 轻量版 3.0 升级之前，你和 TRAE 轻量版的每一次不同主题的对话都是独立的，其中包含不同的对话记录和上下，是你和旧版 TRAE 轻量版之间已经完成的所有对话记录的集合。这些对话现已被归档，包括历史的网页制作、PPT制作等任务。
 
-在全新的扣子中，你可以在通过以下方式找到这些对话。
+在全新的 TRAE 轻量版中，你可以在通过以下方式找到这些对话。
 
 ::::tabs
 @tab 网页端、桌面端
-在扣子主页左上角单击**对话** > **已归档对话**。
+在 TRAE 轻量版主页左上角单击**对话** > **已归档对话**。
 
-![Image=397x249](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/c5782aaef553411280cc3117abb04d97~tplv-goo7wpa0wc-topic.webp)
+![Image=397x249](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/35fd5476474e14899ff568a4b6009c46.png)
 
 @tab 移动端
-在扣子 App 首页，选择“历史对话”，即可找到所有已归档的对话。
+在 TRAE 轻量版 App 首页，选择“历史对话”，即可找到所有已归档的对话。
 
 ![Image=260x480](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/64043a50a6034a98ac62d642c356da10~tplv-goo7wpa0wc-topic.webp)
 ::::
 
-### 扣子编程下线了吗？还能创建工作流吗？ {#2322768b}
+### TRAE 编程轻量版下线了吗？还能创建工作流吗？ {#2322768b}
 
-扣子编程（code.coze.cn）没有下线，仍是扣子品牌旗下的独立产品。
+TRAE 编程轻量版（code-lite.trae.cn）没有下线，仍是 TRAE 轻量版品牌旗下的独立产品。
 
-目前，扣子（coze.cn）已经接入扣子编程的核心能力，你可以直接在扣子中通过自然语言创建网页应用、移动应用、小程序，或导入已有编程项目继续开发、预览和部署。
+目前，TRAE 轻量版（lite.trae.cn）已经接入 TRAE 编程轻量版的核心能力，你可以直接在 TRAE 轻量版中通过自然语言创建网页应用、移动应用、小程序，或导入已有编程项目继续开发、预览和部署。
 
-如果你需要更完整的 AI 编程能力，例如更专业的项目管理、集成配置，或创建智能体、工作流等复杂 AI 产物，仍然可以前往 **扣子编程（code.coze.cn）** 使用。
+如果你需要更完整的 AI 编程能力，例如更专业的项目管理、集成配置，或创建智能体、工作流等复杂 AI 产物，仍然可以前往 **TRAE 编程轻量版（code-lite.trae.cn）** 使用。
 
 简单来说：
 
-* 想快速做网页、App、小程序：可以直接在扣子里使用 AI 编程。
-* 想创建或管理工作流、智能体等更复杂产物：建议前往扣子编程主站。
-* 已有扣子编程项目：可以导入到扣子中继续开发和管理。
+* 想快速做网页、App、小程序：可以直接在 TRAE 轻量版里使用 AI 编程。
+* 想创建或管理工作流、智能体等更复杂产物：建议前往 TRAE 编程轻量版主站。
+* 已有 TRAE 编程轻量版项目：可以导入到 TRAE 轻量版中继续开发和管理。
 
 ### 示例项目消耗积分吗？ {#33d6705c}
 
 示例项目不消耗积分。
 
-为了便于你理解和体验扣子的 AI 编程和视频制作功能，我们为你准备了像素方块世界和完美追捕两个示例项目。
+为了便于你理解和体验 TRAE 轻量版的 AI 编程和视频制作功能，我们为你准备了像素方块世界和完美追捕两个示例项目。
 
 * 主要用于演示功能，项目中已有的对话并未消耗你的积分。
 * 如果继续和视频 Agent、编程 Agent 对话，才会产生积分消耗。
 
-![Image=537x272](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/ab62ead90b754b52826851386f10ff9d~tplv-goo7wpa0wc-topic.webp)
+![Image=537x272](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/922fce5ba4435d0425439cee4cc41b65.png)
 
 ## 账号相关 {#4a16d666}
 
@@ -1225,15 +1225,15 @@ Agent 的记忆文件，例如 `SOUL.md`、`USER.md`、`MEMORY.md` 等，不会�
 @tab 网页端、桌面端
 在任意页面的左下角单击你的头像，并选择**企业** > **组织**即可。
 
-![Image=448x288](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/ec8393bfcddd4cf5b63bf23e26197db4~tplv-goo7wpa0wc-topic.webp)
+![Image=448x288](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/0d255f461d0484b792a1438afc6d8e3f.png)
 
 @tab 移动端
-1. 在扣子 App 首页左上角，点击你的头像。
+1. 在 TRAE 轻量版 App 首页左上角，点击你的头像。
 2. 点击切换版本。
 3. 选择企业版。
 4. 选择一个你所在的组织。
    完成这一步，你就成功切换到了这个企业版账号中。   
 
 
-![Image=410x235](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/6751d7c87d474b378a43a3f4fb6341cf~tplv-goo7wpa0wc-topic.webp)
+![Image=410x235](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/eb0f869b0e740403f99d0e1d631b317e.png)
 ::::

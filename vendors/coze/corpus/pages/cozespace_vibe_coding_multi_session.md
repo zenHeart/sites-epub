@@ -2,7 +2,7 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-扣子 AI 编程项目支持创建多个会话，让你可以在同一个项目中并发处理多项独立的开发任务。
+TRAE 轻量版 AI 编程项目支持创建多个会话，让你可以在同一个项目中并发处理多项独立的开发任务。
 
 ## 什么时候使用多会话 {#42750e80}
 
@@ -41,16 +41,16 @@
 
 创建一个完全独立的会话，新会话不会继承任何历史对话上下文。
 
-1. 在[扣子](https://www.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)的会话列表中，单击目标 AI 编程项目。
+1. 在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)的会话列表中，单击目标 AI 编程项目。
 2. 在左侧导航栏中，单击**新建对话**。
-   ![Image=504x325](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/2160a002dade4b5eae663f7edb5fa95d~tplv-goo7wpa0wc-topic.webp)   
+   ![Image=504x325](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/ed9fdb310829a915cd77d095938e0582.png)   
 
 
 ### 复制会话 {#d9520f8b}
 
 复制一个现有的会话，新会话会继承原会话的全部上下文。
 
-1. 在[扣子](https://www.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)的会话列表中，单击目标 AI 编程项目。
+1. 在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)的会话列表中，单击目标 AI 编程项目。
 2. 在会话列表中，单击目标会话对应的 **···** > **复制**，复制一个新的会话。
    ![Image=362x296](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/ad83ebb9a44d4f3e8e50052399edd390~tplv-goo7wpa0wc-topic.webp)   
 
@@ -59,10 +59,10 @@
 
 基于某个会话中的某一条对话新建，新会话会继承该条对话之前的所有上下文。
 
-1. 在[扣子](https://www.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)的会话列表中，单击目标 AI 编程项目。
+1. 在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)的会话列表中，单击目标 AI 编程项目。
 2. 在目标会话中，单击某条对话中的**复制上下文到新**会话。
    系统会新建一个会话，并将整条对话内容复制到新会话中。
-   ![Image=271x241](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/785f65c70736426ba42b82b8ba128879~tplv-goo7wpa0wc-topic.webp)   
+   ![Image=271x241](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/62eecb1f6b7d8559a0d364c4d52fcd0f.png)   
 
 
 ## 在新会话中开发 {#bc4c9b77}
@@ -80,16 +80,16 @@
    ```Plain Text
    单击生成卡片没有反应
    ```
-   ![Image=391x441](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/52334badad3f4449b9c53981da630f69~tplv-goo7wpa0wc-topic.webp)
+   ![Image=391x441](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/d1e802e93f91c508447960d2b0473608.png)
 2. 在**新会话**中调整 UI 风格。
    例如，输入指令：
    ```Plain Text
    将 UI 配色改成浅色系
    ```
-   ![Image=405x461](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/6433368b3a01417aa34a8b23cbc17b09~tplv-goo7wpa0wc-topic.webp)
+   ![Image=405x461](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/fb5eb1039347cb67494df72d559f8bd2.png)
 3. 预览开发结果。
    所有会话共用一份项目代码和同一个预览环境。你可以在任意一个会话中，预览开发结果。
-   ![Image=550x314](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/2d0a3a1e80764f53acd9c7da1c36b60d~tplv-goo7wpa0wc-topic.webp)   
+   ![Image=550x314](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/14bd9904928df26a31e8a45c621c298a.png)   
 
 
 ## 相关操作 {#829bce4b}

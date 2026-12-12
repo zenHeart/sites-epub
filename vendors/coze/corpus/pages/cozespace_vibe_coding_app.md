@@ -6,7 +6,7 @@
 
 ## 功能概述 {#fe43b1cb}
 
-扣子已将扣子编程平台封装为编程 Agent，提供了一个 AI 编程开发环境，你可以直接与编程 Agent 对话，描述你想要开发的应用的功能、界面、逻辑等需求，编程 Agent 会自动完成应用的开发、测试、迭代和发布。
+TRAE 轻量版已将 TRAE 编程轻量版平台封装为编程 Agent，提供了一个 AI 编程开发环境，你可以直接与编程 Agent 对话，描述你想要开发的应用的功能、界面、逻辑等需求，编程 Agent 会自动完成应用的开发、测试、迭代和发布。
 
 支持开发各类移动应用，例如工具类应用（如待办清单、健康打卡）、互动类应用（如小游戏、社交聊天）、内容类应用（如资讯阅读、短视频社区）、电商类应用（如商品展示、电商订单管理）等。
 
@@ -17,10 +17,10 @@
 
 ## 费用说明 {#901867c0}
 
-开发、测试、部署、线上使用应用时，以下操作将消耗你的扣子积分。
+开发、测试、部署、线上使用应用时，以下操作将消耗你的积分。
 
-* [编程任务](https://docs.coze.cn/coze_pro/task_fee)：与编程 Agent 的每轮对话。
-* [内置集成](https://docs.coze.cn/coze_pro/internal_integrations_fee)：调用大语言模型、联网搜索、图像生成等内置集成服务。
+* [编程任务](/coze_pro/task_fee)：与编程 Agent 的每轮对话。
+* [内置集成](/coze_pro/internal_integrations_fee)：调用大语言模型、联网搜索、图像生成等内置集成服务。
 * [服务托管费用](/coze_pro_service_hosting_fee)：部署为线上服务，将产生服务托管费。
 
 ## 配额与限制 {#6fe941f3}
@@ -31,12 +31,12 @@
 
 ::::tabs
 @tab 网页端、桌面端
-1. 在扣子左侧导航栏中，单击 + >**新建编程项目**。
+1. 在 TRAE 轻量版左侧导航栏中，单击 + >**新建编程项目**。
 2. （可选）团队版或企业版需要选择项目所属的工作空间，然后单击**确认**。
-   ![Image=421x244](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/9829629728224bdf94a935f1774fa505~tplv-goo7wpa0wc-topic.webp)
+   ![Image=421x244](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/67da39b0c8f7254f914165683851cddd.png)
 
 @tab 移动端
-1. 在扣子 App 顶部，单击 + >**新建编程项目**。
+1. 在 TRAE 轻量版 App 顶部，单击 + >**新建编程项目**。
    ![Image=140x273](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/4d5e0b014ef94d64867baaefde9dce35~tplv-goo7wpa0wc-topic.webp)
 2. （可选）团队版或企业版需要选择项目所属的工作空间，然后单击**确认**。
    ![Image=127x250](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/e68c80221f4d4f70a7d24386319e327d~tplv-goo7wpa0wc-topic.webp)
@@ -65,11 +65,11 @@
    * 上传附件
       酌情上传一些图片或文件，作为附加信息提供给编程 Agent，以便编程 Agent 能更理解你的需求。例如上传一张你想参考的网站截图、想要的风格示例图片等，这些都能帮助编程 Agent 更精准地把握细节要求。
    * 选择协作模式
-      默认情况下为 **Agent 模式**，如果你对需求不确定，可以先切换到**问答模式**讨论方案，待方案确认后，再切换到**Agent 模式**，由编程 Agent 根据此前的讨论结论执行开发任务。更多信息，请参考[如何选择协作模式？](https://docs.coze.cn/guides/vibe_coding_faq#3069a332)。
+      默认情况下为 **Agent 模式**，如果你对需求不确定，可以先切换到**问答模式**讨论方案，待方案确认后，再切换到**Agent 模式**，由编程 Agent 根据此前的讨论结论执行开发任务。更多信息，请参考[如何选择协作模式？](/guides/vibe_coding_faq#3069a332)。
    * 添加技能
-      在执行编程任务时，编程 Agent 可以按需加载技能，从而具备相应的专业领域知识和能力。例如，前端设计技能可以有效指导模型如何排版、设计配色和动画效果、处理背景等等，能显著提升模型的 UI 生成能力，减少产物视觉效果的“AI 味”。  更多信息，请参考[在扣子编程中使用技能](/guides/using_skill#3456ebc7)。
+      在执行编程任务时，编程 Agent 可以按需加载技能，从而具备相应的专业领域知识和能力。例如，前端设计技能可以有效指导模型如何排版、设计配色和动画效果、处理背景等等，能显著提升模型的 UI 生成能力，减少产物视觉效果的“AI 味”。  更多信息，请参考[在 TRAE 编程轻量版中使用技能](/guides/using_skill#3456ebc7)。
    * 选择编程模型
-      扣子编程已集成 Doubao、GLM、Kimi、DeepSeek 等主流的编程模型，用于开发应用。为了达到较好的开发效果，系统会自动为你选择适合当前场景的模型，你也可以根据模型的官方介绍自行选择。
+      TRAE 编程轻量版已集成 Doubao、GLM、Kimi、DeepSeek 等主流的编程模型，用于开发应用。为了达到较好的开发效果，系统会自动为你选择适合当前场景的模型，你也可以根据模型的官方介绍自行选择。
 3. 单击**运行**图标，开始开发你的项目。
    编程 Agent 会根据你输入的提示词来开始设计应用、创建项目，并自动为项目设置应用名称。
 
@@ -87,16 +87,16 @@
       - 界面设计：首页仅展示“+记账”主按钮（占屏幕下方固定位置）、今日收支概览，无复杂菜单栏。
       - 交互逻辑：记账时默认选中“支出”类型，金额输入支持数字键盘快速录入，备注可选填，点击“完成”即记账成功并给出“已保存”的视觉反馈。
       ```
-      ![Image=135x274](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/6e6e3bc8073c4fafa23591e73248075d~tplv-goo7wpa0wc-topic.webp)
+      ![Image=135x274](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/c4bb19e9924af7f765f6319e18ca3d6a.png)
 2. （可选）进阶配置：通过上传附件、选择协作模式、添加技能、选择编程模型，让编程 Agent 生成的结果更精准、更符合你的预期。
-   ![Image=140x284](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/1262add726c54c3592f393e36b3c3cc0~tplv-goo7wpa0wc-topic.webp)
+   ![Image=140x284](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/8fd00ec56fe1d18c4e74aa8f3fbf1f49.png)
    * 上传附件和添加技能
       * 酌情上传一些图片或文件，作为附加信息提供给编程 Agent，以便编程 Agent 能更理解你的需求。例如上传一张你想参考的网站截图、想要的风格示例图片等，这些都能帮助编程 Agent 更精准地把握细节要求。
-      * 在执行编程任务时，编程 Agent 可以按需加载技能，从而具备相应的专业领域知识和能力。例如，前端设计技能可以有效指导模型如何排版、设计配色和动画效果、处理背景等等，能显著提升模型的 UI 生成能力，减少产物视觉效果的“AI 味”。  更多信息，请参考[在扣子编程中使用技能](/guides/using_skill#3456ebc7)。
+      * 在执行编程任务时，编程 Agent 可以按需加载技能，从而具备相应的专业领域知识和能力。例如，前端设计技能可以有效指导模型如何排版、设计配色和动画效果、处理背景等等，能显著提升模型的 UI 生成能力，减少产物视觉效果的“AI 味”。  更多信息，请参考[在 TRAE 编程轻量版中使用技能](/guides/using_skill#3456ebc7)。
    * 选择协作模式
-      默认情况下为 **Agent 模式**，如果你对需求不确定，可以先切换到**问答模式**讨论方案，待方案确认后，再切换到**Agent 模式**，由编程 Agent 根据此前的讨论结论执行开发任务。更多信息，请参考[如何选择协作模式？](https://docs.coze.cn/guides/vibe_coding_faq#3069a332)。
+      默认情况下为 **Agent 模式**，如果你对需求不确定，可以先切换到**问答模式**讨论方案，待方案确认后，再切换到**Agent 模式**，由编程 Agent 根据此前的讨论结论执行开发任务。更多信息，请参考[如何选择协作模式？](/guides/vibe_coding_faq#3069a332)。
    * 选择编程模型
-      扣子编程已集成 Doubao、GLM、Kimi、DeepSeek 等主流的编程模型，用于开发应用。为了达到较好的开发效果，系统会自动为你选择适合当前场景的模型，你也可以根据模型的官方介绍自行选择。
+      TRAE 编程轻量版已集成 Doubao、GLM、Kimi、DeepSeek 等主流的编程模型，用于开发应用。为了达到较好的开发效果，系统会自动为你选择适合当前场景的模型，你也可以根据模型的官方介绍自行选择。
 3. 单击**运行**图标，开始开发你的项目。
    编程 Agent 会根据你输入的提示词来开始设计应用、创建项目，并自动为项目设置应用名称。
 ::::
@@ -109,7 +109,7 @@
 
 ::::tabs
 @tab 网页端、桌面端
-![Image=418x281](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/10140e791aaa4148bd971a0c0cfaf957~tplv-goo7wpa0wc-topic.webp)
+![Image=418x281](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/d293e612697cd220dc863987eea055ec.png)
 
 @tab 移动端
 ![Image=209x419](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/22aaec7587e94da8993e4726bf7ac546~tplv-goo7wpa0wc-topic.webp)
@@ -123,7 +123,7 @@
 @tab 网页端、桌面端
 你可以在右侧**预览页面**查看实际运行效果。 应用预览界面如下：
 
-![Image=346x354](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/21d6c5f0e71749e885e7cfcfbb566ba0~tplv-goo7wpa0wc-topic.webp)
+![Image=346x354](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/b1b19acbfc7765ec8bd08a97c3418c8c.png)
 
 
 
@@ -144,13 +144,13 @@
 | |* **功能是否可用**：验证应用的核心链路是否完整可操作、数据的增删改查是否能成功执行。 |\
 | |* **交互是否完善**：检查页面元素是否完整显示、布局是否合理、样式是否符合设计要求、各个按钮是否都能正确触发。 |\
 | |* **AI 能力是否正常**：如果你的应用集成了 AI 能力，例如文本生成、图片生成等，验证 AI 模型的输出是否符合预期。 |* 网页端、桌面端 |\
-| | |   ![Image=1135x1115](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/b2f35eef92894003a40378028a97dcc4~tplv-goo7wpa0wc-topic.webp) |\
+| | |   ![Image=1135x1115](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/f4f1dce11557dd63b99a5729375cc2cd.png) |\
 | | |* 移动端 |\
 | | |   ![Image=89x179](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/3f55f496a18d4587989c5cee335fb015~tplv-goo7wpa0wc-topic.webp) |
 |修复故障 |通常情况下，编程 Agent 会自动识别并提示你修复故障，你可以根据页面提示，单击一键修复，允许编程 Agent 尝试修复这些问题。 |\
 | | |\
 | |如果你在体验应用的过程中触发页面报错，但编程 Agent 没有提示你修复，你也可以主动复制报错信息并粘贴到对话中，将其发送给编程 Agent，要求它修复故障。 |* 网页端、桌面端 |\
-| | |   ![Image=2140x1149](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/71ee6d7e464041cb9c26b418471d1c09~tplv-goo7wpa0wc-topic.webp) |\
+| | |   ![Image=2140x1149](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/5e6a630bf137653bcac204b30cad269f.png) |\
 | | |* 移动端 |\
 | | |   ![Image=102x200](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/606088f1415144c4961409182ada535b~tplv-goo7wpa0wc-topic.webp) |
 
@@ -160,9 +160,9 @@
 
 ::::tabs
 @tab 网页端、移动端
-在**预览**页面，单击右下角二维码的**操作说明**，使用扣子 App 扫码预览您的应用。
+在**预览**页面，单击右下角二维码的**操作说明**，使用 TRAE 轻量版 App 扫码预览您的应用。
 
-![Image=221x243](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/3908e335e87f434f8a763b8b9ef8080a~tplv-goo7wpa0wc-topic.webp)
+![Image=221x243](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/1c32e269125bc231d3fc630d70500822.png)
 
 @tab 移动端
 在**预览**页面，单击**手机**图标，预览应用。
@@ -172,7 +172,7 @@
 
 ## 步骤五：部署应用 {#11eedef7}
 
-对于 Android 用户，完成应用的开发与测试之后，你可以将扣子编程搭建的应用部署为 APK 安装包。用户可自行下载安装使用，也可将 APK 安装包提交至 Android 应用市场。详细说明，请参考[部署移动应用](/guides/deploy_a_mobile_app)。
+对于 Android 用户，完成应用的开发与测试之后，你可以将 TRAE 编程轻量版搭建的应用部署为 APK 安装包。用户可自行下载安装使用，也可将 APK 安装包提交至 Android 应用市场。详细说明，请参考[部署移动应用](/guides/deploy_a_mobile_app)。
 
 ::::tabs
 @tab 网页端、移动端
@@ -180,13 +180,13 @@
 2. 按需配置部署信息。
 3. 你可以使用默认配置，快速完成部署，也可以按需配置可见性、数据库、环境变量等配置。
 4. 单击**开始部署**。
-   ![Image=348x189](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/7218072fb1a24ba7bb857a89f3629a50~tplv-goo7wpa0wc-topic.webp)
+   ![Image=348x189](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/fe9a69875417ef65f0abdafe15f09c77.png)
 
 @tab 移动端
 1. 单击页面右上角的 **···** > **部署**，然后单击**开始部署**。
    ![Image=177x355](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/4238354a5c2141368b4289c25db47766~tplv-goo7wpa0wc-topic.webp)
 2. 按需配置部署信息。
-   你可以使用默认配置，快速完成部署，也可以前往扣子网页版进行配置。
+   你可以使用默认配置，快速完成部署，也可以前往 TRAE 轻量版网页版进行配置。
    ![Image=191x383](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/c67fb8bddd004ae5a025e622639f29ff~tplv-goo7wpa0wc-topic.webp)
 3. 单击**部署**。
 ::::

@@ -2,7 +2,7 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-扣子为 Agent 提供专属的云手机，当任务需要打开手机 App、浏览手机内容或操作手机界面时，Agent 可以通过云手机完成。你只需要在对话中下达指令，扣子会像人一样操作这部手机，比如打开抖音、在小红书搜索笔记、手机签到等。遇到需要你判断、登录、输入验证码、确认支付等环节时，Agent 会提示你接管。
+TRAE 轻量版为 Agent 提供专属的云手机，当任务需要打开手机 App、浏览手机内容或操作手机界面时，Agent 可以通过云手机完成。你只需要在对话中下达指令，TRAE 轻量版会像人一样操作这部手机，比如打开抖音、在小红书搜索笔记、手机签到等。遇到需要你判断、登录、输入验证码、确认支付等环节时，Agent 会提示你接管。
 
 ## 什么是云手机 {#htJZBjRrp}
 
@@ -36,7 +36,7 @@
 ## 费用与套餐权益 {#hjnZr2USS}
 
 
-* 云手机的详细费用说明可参考[云设备费用](https://docs.coze.cn/coze_pro/cloud_device_fee)。
+* 云手机的详细费用说明可参考[云设备费用](/coze_pro/cloud_device_fee)。
 * **套餐限制**：个人高阶版 / 旗舰版 / 尊享版、团队高阶版 / 旗舰版 / 尊享版、企业标准版 / 旗舰版
 * **数量限制**：包含企业成员在内，每个用户最多 1 台云手机。
 * **权限要求**：企业成员不能自行添加、扩容或删除企业云手机，如需调整，请联系企业超管或管理员。
@@ -44,7 +44,7 @@
 ## 安全使用准则 {#hG4KTwoyi}
 
 
-* **账号隔离**：为了保障你的账号安全，建议为扣子注册专用的 App 或网页账号，避免使用你的个人账号。这可以防止因自动化操作被平台识别为机器人，而导致你的个人账号被封禁。
+* **账号隔离**：为了保障你的账号安全，建议为 TRAE 轻量版注册专用的 App 或网页账号，避免使用你的个人账号。这可以防止因自动化操作被平台识别为机器人，而导致你的个人账号被封禁。
 * **安全下载**： 请仅通过设备自带的应用商店下载 App，不要安装来源不明的程序。目前支持下载大部分热门、常用的手机 App，如抖音、今日头条、微博、QQ 等。
 * **信息保护**：请勿在云手机中存储或处理任何敏感个人信息（如身份证号、银行卡、密码等），以防信息泄露。
 * **使用限制**：请注意，云手机存在以下使用限制：
@@ -58,11 +58,11 @@
 
 ::::tabs
 @tab 网页端、桌面端
-1. 打开扣子[设备管理](https://www.coze.cn/device?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)页面。
+1. 打开 TRAE 轻量版[设备管理](https://lite.trae.cn/device?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)页面。
 2. 在页面右上角单击**添加设备**。
 3. 选择设备类型和规格。
    * **设备类型**：选择云手机。
-   * **设备规格**：根据你要执行的任务选择合适的设备规格，目前扣子提供多种规格可选。
+   * **设备规格**：根据你要执行的任务选择合适的设备规格，目前 TRAE 轻量版提供多种规格可选。
    * **使用模式**：仅云手机需要选择。支持快速模式和经济模式。设备创建后**无法切换使用模式**，请谨慎选择。
       * **快速模式**：Agent 执行任务时，可秒级打开手机应用，任务执行速度更快。
       * **经济模式**：Agent 执行任务时，打开手机应用所需时间更久，但积分价格更实惠，适合对启动速度要求不高的任务。
@@ -71,12 +71,12 @@
 5. 单击**确认创建**。
 
 @tab 移动端
-1. 登录扣子 App，在底部单击**更多**。
+1. 登录 TRAE 轻量版 App，在底部单击**更多**。
 2. 在**页面中部**位置，单击**设备**。
 3. 在页面右上角，单击➕。
 4. 选择设备类型和规格。
    * **设备类型**：选择云手机。
-   * **设备规格**：根据你要执行的任务选择合适的设备规格，目前扣子提供多种规格可选。
+   * **设备规格**：根据你要执行的任务选择合适的设备规格，目前 TRAE 轻量版提供多种规格可选。
    * **使用模式**：仅云手机需要选择。支持快速模式和经济模式。设备创建后**无法切换使用模式**，请谨慎选择。
       * **快速模式**：Agent 执行任务时，可秒级打开手机应用，任务执行速度更快。
       * **经济模式**：Agent 执行任务时，打开手机应用所需时间更久，但积分价格更实惠，适合对启动速度要求不高的任务。
@@ -93,12 +93,12 @@
 
 #### 添加云手机 {#htzOgARvs}
 
-1. 企业超管或管理员打开[企业管理](https://admin.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=) > **企业云设备管理**页面。
+1. 企业超管或管理员打开[企业管理](https://admin-lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=) > **企业云设备管理**页面。
 2. 在页面右上角单击**添加设备**。
-   ![Image=389x203](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/1cdc4b9366e9482ab2c982b0830f70c3~tplv-goo7wpa0wc-topic.webp)
+   ![Image=389x203](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/c9eda189c27a46b5c5fde510ddd0b132.png)
 3. 选择设备类型和规格，并设置设备名称。
    * **设备类型**：选择云手机。
-   * **设备规格**：根据你要执行的任务选择合适的云手机规格，目前扣子提供多种规格可选。
+   * **设备规格**：根据你要执行的任务选择合适的云手机规格，目前 TRAE 轻量版提供多种规格可选。
    * **使用模式**：仅云手机需要选择。支持快速模式和经济模式。设备创建后**无法切换使用模式**，请谨慎选择。
       * **快速模式**：Agent 执行任务时，可秒级打开手机应用，任务执行速度更快。
       * **经济模式**：Agent 执行任务时，打开手机应用所需时间更久，但积分价格更实惠，适合对启动速度要求不高的任务。
@@ -111,7 +111,7 @@
 
 云手机由管理员统一添加并分配，未分配时任何成员均不可用。
 
-1. 企业超管或管理员在[企业管理](https://admin.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=) > **企业云设备管理**页面找到要分配的云手机。
+1. 企业超管或管理员在[企业管理](https://admin-lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=) > **企业云设备管理**页面找到要分配的云手机。
 2. 在**操作**列单击**分配使用者**。
    如果此设备已分配给员工，需要重新分配给其他员工，则在**操作**列单击**更改使用者**。
    :::warning 注意
@@ -119,7 +119,7 @@
    :::
 3. 确认要分配的设备名称和规格。
 4. 选择使用者所在的**组织**、使用者的名称，并单击**确认分配**。
-   ![Image=418x297](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/f3f6ff429f1a4fb3bf3adbe7b17fefa6~tplv-goo7wpa0wc-topic.webp)
+   ![Image=418x297](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/e0de9f6e7491c81d0e0d84bd3e3d0e3b.png)
 5. 分配成功后，企业员工可以在自己的设备管理页面看到并开始使用云手机。
    ![Image=421x237](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/bdffea7afb52475f9c03766ec4c36509~tplv-goo7wpa0wc-topic.webp)   
 
@@ -140,7 +140,7 @@
 @tab 网页端、桌面端
 ### 个人版 {#hMz6K6kMi}
 
-1. 打开扣子[设备管理](https://www.coze.cn/device?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)页面。
+1. 打开 TRAE 轻量版[设备管理](https://lite.trae.cn/device?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)页面。
 2. 打开要扩容的云手机。
 3. 在页面右下角单击**立即扩容**。
 4. 选择新的设备规格，并单击**确认扩容**。
@@ -148,13 +148,13 @@
 ### 团队版、企业版 {#hP4LIiGZ0}
 
 
-1. 企业超管或管理员打开[企业管理](https://admin.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=) > **企业云设备管理**页面。
+1. 企业超管或管理员打开[企业管理](https://admin-lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=) > **企业云设备管理**页面。
 2. 找到要扩容的云手机，在操作列单击**编辑设备**。
 3. 选择新的设备规格，并单击**确认修改**。
    ![Image=319x228](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/c08b153c43404a55aaaf9913007aa011~tplv-goo7wpa0wc-topic.webp)
 
 @tab 移动端
-1. 登录扣子 App，在底部单击**更多**。
+1. 登录 TRAE 轻量版 App，在底部单击**更多**。
 2. 在**页面中部**位置，单击**设备**。
 3. 在设备列表中选择要扩容的云手机。
 4. 在**容量使用**区域单击**扩容**。
@@ -168,13 +168,13 @@
 
 ::::tabs
 @tab 桌面端、网页端
-1. 下载并安装[扣子桌面端](https://docs.coze.cn/what_is_coze#1ad3c90d)，或访问[扣子网页端](https://www.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)。
+1. 下载并安装[桌面端](/what_is_coze#1ad3c90d)，或访问[网页端](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)。
 2. 打开你要使用的 Agent，在对话框中单击➕，选择**插件** > **添加插件**。
    ![Image=309x238](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/6baed2a08a584902af7db9fcbe42f989~tplv-goo7wpa0wc-topic.webp)
 3. 找到云手机插件，单击**添加**。
 
 @tab 移动端
-1. 登录扣子 App。
+1. 登录 TRAE 轻量版 App。
 2. 打开你要使用的 Agent，在对话框中单击➕，选择**插件**。找到**云手机插件**，单击**添加**。
 ::::
 
@@ -188,13 +188,13 @@
 
 ### 步骤三：Agent 自主操作 {#hzgt69U98}
 
-扣子收到指令后，会自动规划步骤并操作云设备。例如打开应用市场下载 App、填写表单等。你可以在 Agent 对话页面右侧打开云手机插件 Panel，实时查看Agent 操作云手机的过程。
+TRAE 轻量版收到指令后，会自动规划步骤并操作云设备。例如打开应用市场下载 App、填写表单等。你可以在 Agent 对话页面右侧打开云手机插件 Panel，实时查看Agent 操作云手机的过程。
 
 ![Image=439x229](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/f620ba7b333842cfac18cb599f21c206~tplv-goo7wpa0wc-topic.webp)
 
 ### 步骤四：用户手动接管 {#hBXol2GPc}
 
-当遇到以下情况时，扣子会提示你接管设备，完成后点击 “**完成接管**”，Agent 继续执行后续步骤：
+当遇到以下情况时，TRAE 轻量版会提示你接管设备，完成后点击 “**完成接管**”，Agent 继续执行后续步骤：
 
 * 输入验证码、完成人机验证。
 * 涉及资金决策（如选择商品套餐、支付操作）。
@@ -223,7 +223,7 @@ Agent 执行完所有步骤后，会通过对话提示任务完成，并反馈�
 
 适合电商、直播运营、达人助理等需要持续关注直播表现的人群。你可以让 Agent 打开直播 App 或店铺后台，定时查看直播间在线人数、互动、商品点击、成交等数据，并整理变化趋势。
 
-你可以这样告诉扣子
+你可以这样告诉 TRAE 轻量版
 
 ```Plain Text
 @云手机 打开直播后台，每 30 分钟查看一次直播间数据，记录在线人数、互动量、商品点击和成交情况。如果数据明显下降，请提醒我并总结可能原因。

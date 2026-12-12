@@ -2,7 +2,7 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-扣子为每个用户配备一个云盘，你可以把常用文件集中放在这里，让项目或 Agent 直接使用同一批资料。开启本地同步后，你还可以在电脑上继续处理这些文件。
+TRAE 轻量版为每个用户配备一个云盘，你可以把常用文件集中放在这里，让项目或 Agent 直接使用同一批资料。开启本地同步后，你还可以在电脑上继续处理这些文件。
 
 :::tip 说明
 新版云盘上线后，原「文件」中的内容将统一纳入云盘容量管理。已有文件的用户可享受过渡期，期间仍可按原容量规则正常使用。**过渡期将于 2026 年 9 月 13 日结束，相关容量限制预计自 9 月 14 日起陆续生效。**
@@ -12,13 +12,13 @@
 
 ## 什么是云盘 {#hg5j27LTW}
 
-扣子云盘是你、项目和 Agent 共用的文件空间。你上传的素材、项目里的资料、Agent 生成的内容，都会保存在这里。你可以随时查找、整理，也可以继续让项目或 Agent 基于这些文件工作。
+TRAE 轻量版云盘是你、项目和 Agent 共用的文件空间。你上传的素材、项目里的资料、Agent 生成的内容，都会保存在这里。你可以随时查找、整理，也可以继续让项目或 Agent 基于这些文件工作。
 
 你可以这样理解云盘：
 
 * **作为你的线上文件库**：你可以像使用普通网盘一样，新建文件夹、上传文件、预览文件、重命名、删除、搜索和下载文件。例如根据项目、客户、时间或主题，把运营复盘、客户方案、课程资料、市场调研等分别存放在不同的文件夹下，方便后续查找和复用
 * **作为项目、Agent 的工作目录**：创建项目或 Agent 时，你可以指定一个云盘文件夹作为工作目录。之后，项目或 Agent 会在这里读取资料、保存产物。
-* **同步到电脑本地使用**：使用扣子桌面端时，你可以把云盘文件同步到电脑本地。这样你在电脑上修改文件后，内容会自动同步回云盘。
+* **同步到电脑本地使用**：使用桌面端时，你可以把云盘文件同步到电脑本地。这样你在电脑上修改文件后，内容会自动同步回云盘。
 
 ## 云盘能帮你做什么 {#hpY8l1IzQ}
 
@@ -84,12 +84,12 @@
 @col 50
 运营助手
 
-![Image=1227x712](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/4464628df18a4ea1a67846f20e9a1435~tplv-goo7wpa0wc-topic.webp)
+![Image=1227x712](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/7a573a418cfda3a38c09a6567c87ea31.png)
 
 @col 50
 复盘助手
 
-![Image=1224x757](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/257b3353e7ac48ddb7a27d3a34325a22~tplv-goo7wpa0wc-topic.webp)
+![Image=1224x757](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/1dffbf55ecdb018f5c444b33bc42fd1e.png)
 ::::
 
 ## 桌面端本地同步 {#hndcQFapb}
@@ -113,7 +113,7 @@
 ![Image=972x833](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/b3500346177d42e9a4078d75d6dc474d~tplv-goo7wpa0wc-topic.webp)
 
 @col 50
-![Image=900x311](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/427146f510e64b708c574549b60004e0~tplv-goo7wpa0wc-topic.webp)
+![Image=900x311](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/3c2177a168a321d08c4af6b4e7e7ca40.png)
 ::::
 
 ## 管理云盘 {#hJ3NoXeYK}
@@ -125,16 +125,16 @@
 <!-- @cols-width: 172,533,170 -->
 | **操作**  | **说明**  | **图示**  |
 | --- | --- | --- |
-| 新建文件夹  | 你可以在**云盘**页面，单击**新建文件夹**，输入文件夹名称，创建一个文件夹。  | ![Image=352x171](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/92becf8d311345f1a6cf3e5fa806a456~tplv-goo7wpa0wc-topic.webp)  |
+| 新建文件夹  | 你可以在**云盘**页面，单击**新建文件夹**，输入文件夹名称，创建一个文件夹。  | ![Image=352x171](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/0c0a5445046973d7d3b8691b7858a176.png)  |
 | 上传文件夹或文件  | 你可以在**云盘**页面，单击**上传**，然后选择上传本地文件或文件夹。  | ![Image=1057x219](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/3b929234a9a0497082aa7efcbe002c64~tplv-goo7wpa0wc-topic.webp)  |
-| 预览文件  | 在指定的文件夹中，单击目标文件，即可在线预览。支持 Markdown、图片、PDF 等常见格式的文件预览。 | ![Image=168x91](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/19a0cd17fea34e5bb837dd479ee72389~tplv-goo7wpa0wc-topic.webp)  | \
+| 预览文件  | 在指定的文件夹中，单击目标文件，即可在线预览。支持 Markdown、图片、PDF 等常见格式的文件预览。 | ![Image=168x91](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/8ca3579ead56fb13f4ab1dd7f1ce3514.png)  | \
 | | | | \
 | | 在预览页面，你还可以下载、转发、复制、收藏文件。  | |
-| 在本地打开  | 在桌面端开启本地同步后，将鼠标悬停在目标文件上，单击··· > **在本地打开**，即可用本地工具打开并编辑文件。  | ![Image=340x95](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/9950a482516a4c96b1bf7f65943eeb17~tplv-goo7wpa0wc-topic.webp)  |
-| 查看同步历史  | 在桌面端开启本地同步后，你可以在**云盘**页面中单击**同步管理**按钮，然后在**同步历史**区域，单击**查看**，查看同步历史。  | ![Image=348x106](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/26255cd80d2d49188f5e82cc3c880f44~tplv-goo7wpa0wc-topic.webp)  |
-| 查看上传、下载进度  | 上传或下载文件后，你可以在**云盘**页面的右下角，查看进度与状态。  | ![Image=347x155](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/347f0717ad4446b5bf664c81e2076e20~tplv-goo7wpa0wc-topic.webp)  |
-| 恢复文件  | 删除后的文件或文件夹会先移至垃圾箱。你在**垃圾箱**页面中，找到待恢复的文件夹或文件，单击**恢复**图标，将其恢复至原始位置。  | ![Image=338x115](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/69ac19b16d12457485f3265937917886~tplv-goo7wpa0wc-topic.webp)  |
-| 在对话中引用文件  | 在 Agent 对话或项目中，你可以找到目标文件，单击**引用**图标，然后说出需求，扣子会自动结合文件内容进行响应。  | ![Image=337x148](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/fc939a38f48a45149f818cf5e11d0171~tplv-goo7wpa0wc-topic.webp)  |
+| 在本地打开  | 在桌面端开启本地同步后，将鼠标悬停在目标文件上，单击··· > **在本地打开**，即可用本地工具打开并编辑文件。  | ![Image=340x95](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/ec69b9a44ba2e8e1de828f2d90f84f5d.png)  |
+| 查看同步历史  | 在桌面端开启本地同步后，你可以在**云盘**页面中单击**同步管理**按钮，然后在**同步历史**区域，单击**查看**，查看同步历史。  | ![Image=348x106](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/7b57e80980434d947211b12f57989afb.png)  |
+| 查看上传、下载进度  | 上传或下载文件后，你可以在**云盘**页面的右下角，查看进度与状态。  | ![Image=347x155](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/34bfa7a74a54bc29e29f68baba850c16.png)  |
+| 恢复文件  | 删除后的文件或文件夹会先移至垃圾箱。你在**垃圾箱**页面中，找到待恢复的文件夹或文件，单击**恢复**图标，将其恢复至原始位置。  | ![Image=338x115](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/34ed55880ec4e859c97cc0d802895853.png)  |
+| 在对话中引用文件  | 在 Agent 对话或项目中，你可以找到目标文件，单击**引用**图标，然后说出需求，TRAE 轻量版会自动结合文件内容进行响应。  | ![Image=337x148](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/bced0838cc87557951e90ded301a733d.png)  |
 
 ### 查看云盘用量 {#hnRDZHlJh}
 
@@ -160,11 +160,11 @@
 
 释放云盘空间的操作步骤如下：
 
-1. 在[云盘](https://www.coze.cn/cloud-drive?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)页面，找到待删除的目标文件夹或文件，单击··· > **删除**。
+1. 在[云盘](https://lite.trae.cn/cloud-drive?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)页面，找到待删除的目标文件夹或文件，单击··· > **删除**。
    你也可以在左侧的文件夹列表中，右键单击文件夹，删除整个文件夹。
-   ![Image=432x153](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/cf34c6ac3c1f4bcdaa4c4bbd8bf612d5~tplv-goo7wpa0wc-topic.webp)
+   ![Image=432x153](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/edd57819e02268a0d4c4052cf01a930c.png)
 2. 在**垃圾箱**页面，找到待删除的文件夹或文件，单击**删除**。
-   ![Image=432x193](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/56f25ee1e8784096a303ec6683c015aa~tplv-goo7wpa0wc-topic.webp)   
+   ![Image=432x193](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/3e5f21f599de3dc59e708dd3a0c6eb06.png)   
 
 
 ## 常见问题 {#hvSLhTjQL}

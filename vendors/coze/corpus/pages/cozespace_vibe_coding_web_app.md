@@ -6,9 +6,9 @@
 
 ## 功能概述 {#dfca3665}
 
-扣子已将扣子编程平台封装为编程 Agent，提供了一个 AI 编程开发环境。你可以创建一个编程项目，然后在对话区描述应用需求，例如应用功能、页面风格、业务逻辑、用户流程等。编程 Agent 会根据你的描述分析需求，规划开发步骤，并生成应用所需的前端和后端代码。代码生成后，系统会自动构建并启动服务，你可以直接在预览区体验应用效果。
+TRAE 轻量版已将 TRAE 编程轻量版平台封装为编程 Agent，提供了一个 AI 编程开发环境。你可以创建一个编程项目，然后在对话区描述应用需求，例如应用功能、页面风格、业务逻辑、用户流程等。编程 Agent 会根据你的描述分析需求，规划开发步骤，并生成应用所需的前端和后端代码。代码生成后，系统会自动构建并启动服务，你可以直接在预览区体验应用效果。
 
-如果应用需要数据库、对象存储、用户登录、AI 生成、联网搜索等能力，编程 Agent 也可以根据需求添加扣子编程的内置集成，并引导你完成必要配置。
+如果应用需要数据库、对象存储、用户登录、AI 生成、联网搜索等能力，编程 Agent 也可以根据需求添加 TRAE 编程轻量版的内置集成，并引导你完成必要配置。
 
 :::tip 说明
 在团队版和企业版中，企业超级管理员可以通过**功能访问控制**和**空间资源可见性**，控制成员可见的功能入口和空间资源范围。如果你未看到预期的功能和资源，请联系企业超级管理员确认。更多信息，请参考[功能访问控制](/guides_team_config#hnd1HfjfQ)和[空间资源访问控制](/guides_team_config#hCId5unoV)。
@@ -16,10 +16,10 @@
 
 ## 费用说明 {#8d9b70d9}
 
-开发、测试、部署、线上使用应用时，以下操作将消耗你的扣子积分。
+开发、测试、部署、线上使用应用时，以下操作将消耗你的积分。
 
-* [编程任务](https://docs.coze.cn/coze_pro/task_fee)：与编程 Agent 的每轮对话。
-* [内置集成](https://docs.coze.cn/coze_pro/internal_integrations_fee)：调用大语言模型、联网搜索、图像生成等内置集成服务。
+* [编程任务](/coze_pro/task_fee)：与编程 Agent 的每轮对话。
+* [内置集成](/coze_pro/internal_integrations_fee)：调用大语言模型、联网搜索、图像生成等内置集成服务。
 * [服务托管费用](/coze_pro_service_hosting_fee)：部署为线上服务，将产生服务托管费。
 
 ## 配额与限制 {#hk9m7vftt}
@@ -34,12 +34,12 @@
 
 ::::tabs
 @tab 网页端、桌面端
-1. 在扣子左侧导航栏中，单击 + >**新建编程项目**。
+1. 在 TRAE 轻量版左侧导航栏中，单击 + >**新建编程项目**。
 2. （可选）团队版或企业版需要选择项目所属的工作空间，然后单击**确认**。
-   ![Image=452x262](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/9829629728224bdf94a935f1774fa505~tplv-goo7wpa0wc-topic.webp)
+   ![Image=452x262](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/67da39b0c8f7254f914165683851cddd.png)
 
 @tab 移动端
-1. 在扣子 App 顶部，单击 + >**新建编程项目**。
+1. 在 TRAE 轻量版 App 顶部，单击 + >**新建编程项目**。
    ![Image=129x251](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/4d5e0b014ef94d64867baaefde9dce35~tplv-goo7wpa0wc-topic.webp)
 2. （可选）团队版或企业版需要选择项目所属的工作空间，然后单击**确认**。
    ![Image=131x258](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/e68c80221f4d4f70a7d24386319e327d~tplv-goo7wpa0wc-topic.webp)
@@ -60,17 +60,17 @@
       3. 支持图片生成功能，为每条新闻生成1张比例为3:4的4K信息卡片，以图片形式概述新闻内容。
       4. 提供图片管理功能，允许用户查看、整理生成的10张信息卡片，用于发布小红书"每日信息差"主题的新闻图片合集。
       ```
-      ![Image=422x273](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/56c40750d1b24042879c57789c04d634~tplv-goo7wpa0wc-topic.webp)
+      ![Image=422x273](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/b9e2547aa6324745415ae7e806ef088b.png)
 2. （可选）进阶配置：通过上传附件、选择协作模式、添加技能、选择编程模型，让编程 Agent 生成的结果更精准、更符合你的预期。
    ![Image=434x127](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/c4d7687f81ce43029a23f92918ba8214~tplv-goo7wpa0wc-topic.webp)
    * 上传附件
       酌情上传一些图片或文件，作为附加信息提供给编程 Agent，以便编程 Agent 能更理解你的需求。例如上传一张你想参考的网站截图、想要的风格示例图片等，这些都能帮助编程 Agent 更精准地把握细节要求。
    * 选择协作模式
-      默认情况下为 **Agent 模式**，如果你对需求不确定，可以先切换到**问答模式**讨论方案，待方案确认后，再切换到**Agent 模式**，由编程 Agent 根据此前的讨论结论执行开发任务。更多信息，请参考[如何选择协作模式？](https://docs.coze.cn/guides/vibe_coding_faq#3069a332)。
+      默认情况下为 **Agent 模式**，如果你对需求不确定，可以先切换到**问答模式**讨论方案，待方案确认后，再切换到**Agent 模式**，由编程 Agent 根据此前的讨论结论执行开发任务。更多信息，请参考[如何选择协作模式？](/guides/vibe_coding_faq#3069a332)。
    * 添加技能
-      在执行编程任务时，编程 Agent 可以按需加载技能，从而具备相应的专业领域知识和能力。例如，前端设计技能可以有效指导模型如何排版、设计配色和动画效果、处理背景等等，能显著提升模型的 UI 生成能力，减少产物视觉效果的“AI 味”。 更多信息，请参考[在扣子编程中使用技能](/guides/using_skill#3456ebc7)。
+      在执行编程任务时，编程 Agent 可以按需加载技能，从而具备相应的专业领域知识和能力。例如，前端设计技能可以有效指导模型如何排版、设计配色和动画效果、处理背景等等，能显著提升模型的 UI 生成能力，减少产物视觉效果的“AI 味”。 更多信息，请参考[在 TRAE 编程轻量版中使用技能](/guides/using_skill#3456ebc7)。
    * 选择编程模型
-      扣子编程已集成 Doubao、GLM、Kimi、DeepSeek 等主流的编程模型，用于开发应用。为了达到较好的开发效果，系统会自动为你选择适合当前场景的模型，你也可以根据模型的官方介绍自行选择。
+      TRAE 编程轻量版已集成 Doubao、GLM、Kimi、DeepSeek 等主流的编程模型，用于开发应用。为了达到较好的开发效果，系统会自动为你选择适合当前场景的模型，你也可以根据模型的官方介绍自行选择。
 3. 单击**运行**图标，开始开发你的项目。
    编程 Agent 会根据你输入的提示词来开始设计应用、创建项目，并自动为项目设置应用名称。
 
@@ -86,16 +86,16 @@
       3. 支持图片生成功能，为每条新闻生成1张比例为3:4的4K信息卡片，以图片形式概述新闻内容。
       4. 提供图片管理功能，允许用户查看、整理生成的10张信息卡片，用于发布小红书"每日信息差"主题的新闻图片合集。
       ```
-      ![Image=129x252](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/cdfee553a1e04d4986b08d7e348527a7~tplv-goo7wpa0wc-topic.webp)
+      ![Image=129x252](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/d8f72b697293197d691801cf43828014.png)
 2. （可选）进阶配置：通过上传附件、选择协作模式、添加技能、选择编程模型，让编程 Agent 生成的结果更精准、更符合你的预期。
-   ![Image=161x315](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/7cd88ae5ae5c4a2db06a8dcf57e7c0f3~tplv-goo7wpa0wc-topic.webp)
+   ![Image=161x315](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/92d18c9a4261b2dca82c114f074bbf9c.png)
    * 上传附件和添加技能
       * 酌情上传一些图片或文件，作为附加信息提供给编程 Agent，以便编程 Agent 能更理解你的需求。例如上传一张你想参考的网站截图、想要的风格示例图片等，这些都能帮助编程 Agent 更精准地把握细节要求。
-      * 在执行编程任务时，编程 Agent 可以按需加载技能，从而具备相应的专业领域知识和能力。例如，前端设计技能可以有效指导模型如何排版、设计配色和动画效果、处理背景等等，能显著提升模型的 UI 生成能力，减少产物视觉效果的“AI 味”。 更多信息，请参考[在扣子编程中使用技能](/guides/using_skill#3456ebc7)。
+      * 在执行编程任务时，编程 Agent 可以按需加载技能，从而具备相应的专业领域知识和能力。例如，前端设计技能可以有效指导模型如何排版、设计配色和动画效果、处理背景等等，能显著提升模型的 UI 生成能力，减少产物视觉效果的“AI 味”。 更多信息，请参考[在 TRAE 编程轻量版中使用技能](/guides/using_skill#3456ebc7)。
    * 选择协作模式
-      默认情况下为 **Agent 模式**，如果你对需求不确定，可以先切换到**问答模式**讨论方案，待方案确认后，再切换到**Agent 模式**，由编程 Agent 根据此前的讨论结论执行开发任务。更多信息，请参考[如何选择协作模式？](https://docs.coze.cn/guides/vibe_coding_faq#3069a332)。
+      默认情况下为 **Agent 模式**，如果你对需求不确定，可以先切换到**问答模式**讨论方案，待方案确认后，再切换到**Agent 模式**，由编程 Agent 根据此前的讨论结论执行开发任务。更多信息，请参考[如何选择协作模式？](/guides/vibe_coding_faq#3069a332)。
 * 选择编程模型
-   扣子编程已集成 Doubao、GLM、Kimi、DeepSeek 等主流的编程模型，用于开发应用。为了达到较好的开发效果，系统会自动为你选择适合当前场景的模型，你也可以根据模型的官方介绍自行选择。
+   TRAE 编程轻量版已集成 Doubao、GLM、Kimi、DeepSeek 等主流的编程模型，用于开发应用。为了达到较好的开发效果，系统会自动为你选择适合当前场景的模型，你也可以根据模型的官方介绍自行选择。
 3. 单击**运行**图标，开始开发你的项目。
    编程 Agent 会根据你输入的提示词来开始设计应用、创建项目，并自动为项目设置应用名称。
 ::::
@@ -108,7 +108,7 @@
 
 ::::tabs
 @tab 网页端、桌面端
-![Image=456x298](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/5fa80b3ac8dd4819b9a2db12cecf3014~tplv-goo7wpa0wc-topic.webp)
+![Image=456x298](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/ee76d50cf419b604148b1475af3ba2e3.png)
 
 @tab 移动端
 ![Image=160x319](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/6ac10233a0d740ff8882fda5f068379c~tplv-goo7wpa0wc-topic.webp)
@@ -161,14 +161,14 @@
 2. 按需配置部署信息。
    你可以使用默认配置，快速完成部署，也可以按需使用自定义域名，配置可见性、数据库、环境变量等配置。
 3. 单击**开始部署**。
-   ![Image=384x234](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/7b758d2759904b67b3cb0a3e1002dc56~tplv-goo7wpa0wc-topic.webp)
+   ![Image=384x234](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/6c109c44944a0f5d8af25abba8d5ff9e.png)
 
 @tab 移动端
 1. 单击页面右上角的 **···** > **部署**，然后单击**开始部署**。
    ![Image=125x249](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/0c40f46ef7e9489faccdce8a8ac1f4f6~tplv-goo7wpa0wc-topic.webp)
 2. 按需配置部署信息。
-   你可以使用默认配置，快速完成部署，也可以前往扣子网页版进行配置。
-   ![Image=127x254](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/ddb6ce545424472a80990b0a6aa40aeb~tplv-goo7wpa0wc-topic.webp)
+   你可以使用默认配置，快速完成部署，也可以前往 TRAE 轻量版网页版进行配置。
+   ![Image=127x254](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/535e22508b63fff5b9de0913c27773b8.png)
 3. 单击**部署**。
 ::::
 

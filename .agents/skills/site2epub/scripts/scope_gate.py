@@ -427,6 +427,7 @@ REVIEWED_REMOVALS: dict[str, dict[str, str]] = {
         "grok/powerpoint": "upstream moved the product page to grok.com/product/grok/powerpoint (route product/grok/powerpoint); same page, new route name",
         "grok/word": "upstream moved the product page to grok.com/product/grok/word (route product/grok/word); same page, new route name",
         "grok/workspace": "upstream moved the product page to grok.com/product/grok/workspace (route product/grok/workspace); same page, new route name",
+        "grok-bot/security-faq": "upstream merged the standalone FAQ page into its parent (docs.grok.com/grok-bot/security-faq now 308s to /grok-bot/security#faq, and the live parent page carries the whole FAQ section); the parent route grok-bot/security was re-fetched so the FAQ text stays in the book",
     },}
 
 

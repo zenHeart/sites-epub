@@ -2,21 +2,21 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-在扣子中，你可以不只拥有一个 Agent，而是组建一支真正能协作的 AI 团队。无论是一个人调度多个 Agent，还是团队成员和多个 Agent 一起推进项目，都可以在同一个项目空间里共享上下文、分工执行、沉淀成果。
+在 TRAE 轻量版中，你可以不只拥有一个 Agent，而是组建一支真正能协作的 AI 团队。无论是一个人调度多个 Agent，还是团队成员和多个 Agent 一起推进项目，都可以在同一个项目空间里共享上下文、分工执行、沉淀成果。
 
 ## 1 分钟了解 AI 团队 {#102a4ee8}
 
-在扣子中，AI 不再只是一个单独的助手，而是一支可以被你调度、分工和协作的团队。你可以一个人指挥多个 Agent，也可以邀请团队成员一起进入项目，让人和 Agent 围绕同一个目标共同推进任务。
+在 TRAE 轻量版中，AI 不再只是一个单独的助手，而是一支可以被你调度、分工和协作的团队。你可以一个人指挥多个 Agent，也可以邀请团队成员一起进入项目，让人和 Agent 围绕同一个目标共同推进任务。
 
 * **多人多 Agent 协作**：支持一人+多 Agent、多人+多 Agent 等协作模式。需要谁加入，@ 一下即可就位。
 * **项目化工作空间**：每个项目都有独立的对话、文件和资产空间，任务背景、过程和成果会持续沉淀。
 * **Agent 分工执行**：不同 Agent 可以各司其职，分别负责资料整理、方案撰写、行业分析、代码实现、视频生成等任务。
-* **云端与本地统一托管**：你可以创建云端 Agent，也可以接入 Claude Code、Codex CLI、OpenClaw 等本地 Agent，在扣子中统一调度。
+* **云端与本地统一托管**：你可以创建云端 Agent，也可以接入 Claude Code、Codex CLI、OpenClaw 等本地 Agent，在 TRAE 轻量版中统一调度。
 * **团队协作更清晰**：真人成员和 Agent 共享上下文、同步进度，减少反复沟通和重复交接，让复杂项目持续向前推进。
 
-## 下载扣子 {#hoToIWJn1}
+## 下载 TRAE 轻量版 {#hoToIWJn1}
 
-目前扣子提供网页端、桌面端和移动端供你选择，对话和数据在各端互通。
+目前 TRAE 轻量版提供网页端、桌面端和移动端供你选择，对话和数据在各端互通。
 
 各端下载方式如下：
 
@@ -24,9 +24,9 @@
 @col 28
 **网页端**
 
-单击访问 [coze.cn](coze.cn?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)。
+单击访问 [lite.trae.cn](https://lite.trae.cn?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)。
 
-![Image=2382x1322](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/aa4223161a6b42b3972b67ecbc735635~tplv-goo7wpa0wc-topic.webp)
+![Image=2382x1322](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/cd3411ea419739519207332eb74ac181.png)
 
 
 
@@ -35,9 +35,9 @@
 
 * 方式一：单击以下链接下载
    [macOS（）](https://ugapk.com/FJvCs) **|** [macOS（Intel）](https://ugapk.com/N752o)**|** [Windows](https://ugapk.com/FJvCs)
-* 方式二：在 [coze.cn/overview](https://www.coze.cn/overview?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=) 中选择版本并下载
+* 方式二：在 [lite.trae.cn/overview](https://lite.trae.cn/overview?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=) 中选择版本并下载
 
-![Image=341x170](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/b6a1096ffdde484582179e81c9c727ac~tplv-goo7wpa0wc-topic.webp)
+![Image=341x170](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/b80dce7b3ef30c6dbbe90d2e7d541c28.png)
 
 @col 28
 **移动端**
@@ -50,7 +50,7 @@
 
 ## 打造行业专家 Agent {#f5c4ccc3}
 
-在扣子中，你可以基于行业模板快速创建行业专家 Agent，让它成为法务、内容、互联网等领域的专业伙伴，例如小红书创作达人、公众号创作达人、数据分析师、投资理财顾问、法务助手等，让它开箱即用地处理专业任务。
+在 TRAE 轻量版中，你可以基于行业模板快速创建行业专家 Agent，让它成为法务、内容、互联网等领域的专业伙伴，例如小红书创作达人、公众号创作达人、数据分析师、投资理财顾问、法务助手等，让它开箱即用地处理专业任务。
 
 相比从零培养，一个行业专家 Agent 可以直接带着职业设定、专业技能和工作方法加入项目，帮你更快处理复杂问题。
 
@@ -58,8 +58,8 @@
 
 ::::tabs
 @tab 网页端、桌面端
-1. 在[扣子网页端](https://www.coze.cn/overview?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)的对话列表中，单击➕ > **新增 Agent**。
-   ![Image=396x215](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/0eba517402b746258657b086a2094405~tplv-goo7wpa0wc-topic.webp)
+1. 在[网页端](https://lite.trae.cn/overview?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)的对话列表中，单击➕ > **新增 Agent**。
+   ![Image=396x215](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/40c7281b62f2e51474033c0caeee5c02.png)
 2. 单击**选择职业模板**对应的➕图标。
 3. 选择职业模板，单击**下一步**。
    浏览模板库，选择匹配 Agent 需求的模板。
@@ -69,7 +69,7 @@
    * 部署设备：选择该 Agent 运行环境。支持多个 Agent 部署在同一台云电脑上。
 
 @tab 移动端
-1. 在扣子 App 顶部，单击➕ > **新增 Agent**。
+1. 在 TRAE 轻量版 App 顶部，单击➕ > **新增 Agent**。
    ![Image=141x275](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/f431524b43fb4a2e8d555b0ccd028cc4~tplv-goo7wpa0wc-topic.webp)
 2. 单击**选择职业模板**对应的➕图标。
 3. 选择职业模板，单击**下一步**。
@@ -92,16 +92,16 @@
 
 ::::tabs
 @tab 网页端、桌面端
-1. 登录[扣子](https://www.coze.cn/overview?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)。
+1. 登录[TRAE 轻量版](https://lite.trae.cn/overview?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)。
 2. 在左侧导航栏附近单击加号（+）。
 3. 单击**新建项目**。
-   ![Image=385x220](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/8bb5a901e7be4cb3b3ebea0cf700dffb~tplv-goo7wpa0wc-topic.webp)
+   ![Image=385x220](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/f679a67ded04507d24383dc0cc0f53df.png)
 4. 填写项目名称，选择你想对话的 Agent，并单击创建项目。
    如果没有设置名称，这个项目默认名为“xx的新项目”，XX 为 Agent 名称。你也可以在创建项目后手动修改名称。
    ![Image=195x202](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/bb4cd688da5941a886200f72b1f3e69c~tplv-goo7wpa0wc-topic.webp)
 
 @tab 移动端
-1. 打开扣子 App。
+1. 打开 TRAE 轻量版 App。
 2. 在首页右上角单击加号（+）。
 3. 选择**新建项目**。
 4. 选择你想对话的 Agent，并单击创建项目。
@@ -115,49 +115,49 @@
 * **邀请人类成员**：
    ::::tabs
    @tab 网页端、桌面端
-   1. 登录[扣子](https://www.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)。
+   1. 登录[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)。
    2. 在左侧对话列表中找到指定项目。
    3. 在项目页面左上角单击项目名称。
-      扣子会在右侧自动展开。
+      TRAE 轻量版会在右侧自动展开。
    4. 在**项目设置**页面，找到**成员管理**区域，单击**添加**。
-   5. 输入扣子用户的身份信息，单击**查询并添加**。
-      目前支持通过手机号、扣子用户名、扣子 UID 来查询并添加用户。
+   5. 输入 TRAE 轻量版用户的身份信息，单击**查询并添加**。
+      目前支持通过手机号、TRAE 轻量版用户名、TRAE 轻量版 UID 来查询并添加用户。
    6. 找到目标用户，单击加号（+）发送项目邀请。
       ![Image=294x171](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/ceef2a2de05f491682d09ee934653ed8~tplv-goo7wpa0wc-topic.webp)
       在目标用户加入项目前，你随时可以在项目成员列表中单击减号（-）撤销邀请。
    7. 被邀请的用户会收到一条提醒消息，确认邀请即可加入项目。
-      ![Image=302x178](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/1cec0f6444be4e0ab482de57f44cfb28~tplv-goo7wpa0wc-topic.webp)
+      ![Image=302x178](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/a20fa5f1db2610e4be6f94f6ed38f16b.png)
    
    @tab 移动端
-   1. 打开扣子 App。
+   1. 打开 TRAE 轻量版 App。
    2. 在对话列表中选择指定的项目。
    3. 在项目页面左上角点击项目名称，进入**项目详情**页面。
    4. 在**项目设置**页面，找到**成员管理**区域，点击加号（+）。
-   5. 输入扣子用户的身份信息，单击**查询并添加**。
-      目前支持通过手机号、扣子用户名、扣子 UID 来查询并添加用户。
+   5. 输入 TRAE 轻量版用户的身份信息，单击**查询并添加**。
+      目前支持通过手机号、TRAE 轻量版用户名、TRAE 轻量版 UID 来查询并添加用户。
    6. 选中目标用户，点击**完成**发送项目邀请。
       ![Image=239x243](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/1dac625380704bd993e7349c850c6034~tplv-goo7wpa0wc-topic.webp)
    ::::
 * 添加 Agent：
    ::::tabs
    @tab 网页端、桌面端
-   1. 登录[扣子](https://www.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)。
+   1. 登录[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)。
    2. 在左侧对话列表中找到指定项目。
    3. 在项目页面左上角单击项目名称。
-      扣子会在右侧自动展开项目设置区域。
+      TRAE 轻量版会在右侧自动展开项目设置区域。
    4. 在**项目设置**页面，找到**Agent管理**区域，单击**添加**。
       ![Image=265x188](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/2bbfeae262e34aad9dc1bfed7024cd1f~tplv-goo7wpa0wc-topic.webp)
    5. 在**我的Agent列表**中找到要添加的 Agent，打开开关。
-      ![Image=163x216](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/b060e7b4d5ae49f998147fa20283c6bd~tplv-goo7wpa0wc-topic.webp)
+      ![Image=163x216](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/3f61f5c534b74ae9ce4fd3ae4f271f81.png)
    
    @tab 移动端
-   1. 打开扣子 App。
+   1. 打开 TRAE 轻量版 App。
    2. 在对话列表中选择指定的项目。
    3. 在项目页面左上角点击项目名称，进入**项目详情**页面。
    4. 在**项目设置**页面，找到**Agent管理**区域，点击加号（+）。
    5. 在**我的Agent列表**中找到要添加的 Agent，打开开关。
       Agent 会立即加入项目。加入后，项目成员可以通过 @Agent 向它下达任务。
-      ![Image=298x212](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/c2c87460c9194280a73dd678367108bc~tplv-goo7wpa0wc-topic.webp)
+      ![Image=298x212](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/5622a608623381d4fbe42f0897dcbfb4.png)
    ::::   
 
 
@@ -185,12 +185,12 @@
 
 ::::cols
 @col 50
-![Image=368x295](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/11eaf5faea1b4f53aac7f8ca28a83650~tplv-goo7wpa0wc-topic.webp)
+![Image=368x295](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/fef8ad9324f302fafded2b5cc9eaa114.png)
 
 <div style="text-align: center">编写初稿</div>
 
 @col 50
-![Image=373x293](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/90677bfcb77f49bb85fb5d0ae8231765~tplv-goo7wpa0wc-topic.webp)
+![Image=373x293](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/a49052dba5095675669498117803edf8.png)
 
 <div style="text-align: center">审核稿件</div>
 ::::
@@ -235,11 +235,11 @@ A：可以。你可以根据任务需要，把多个 Agent 加入同一个项目
 
 ### Q：团队成员和 Agent 可以一起协作吗？ {#ee4a6d3c}
 
-A：可以。扣子支持人和 Agent 在同一个项目中协作。团队成员可以补充背景、提出需求、评审结果和做关键决策，Agent 则负责执行具体任务。
+A：可以。TRAE 轻量版支持人和 Agent 在同一个项目中协作。团队成员可以补充背景、提出需求、评审结果和做关键决策，Agent 则负责执行具体任务。
 
 ### Q：我的本地 Agent 能一起协作吗？ {#1d9a882f}
 
-A：可以。Claude Code、Codex CLI、OpenClaw 等本地 Agent 可以接入扣子，在同一个入口统一托管和调度，并加入项目参与协作。
+A：可以。Claude Code、Codex CLI、OpenClaw 等本地 Agent 可以接入 TRAE 轻量版，在同一个入口统一托管和调度，并加入项目参与协作。
 
 ### Q：项目里的内容会保存吗？ {#9034ae25}
 

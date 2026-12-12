@@ -2,9 +2,9 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-扣子桌面端可以直接连接你的电脑，让 Agent 在获得授权后处理本地文件、使用本地软件和插件，并完成开发、整理、分析等需要本地环境的任务。项目、对话、文件和任务进度会与移动端和网页端同步，离开电脑后也能继续查看和推进。
+桌面端可以直接连接你的电脑，让 Agent 在获得授权后处理本地文件、使用本地软件和插件，并完成开发、整理、分析等需要本地环境的任务。项目、对话、文件和任务进度会与移动端和网页端同步，离开电脑后也能继续查看和推进。
 
-扣子桌面端支持 macOS 和 Windows。访问[扣子官网](https://www.coze.cn/)，下载并安装适合你电脑系统的版本。
+桌面端支持 macOS 和 Windows。访问[TRAE 轻量版官网](https://lite.trae.cn/)，下载并安装适合你电脑系统的版本。
 
 ::::cols
 @col 33
@@ -23,7 +23,7 @@
 项目、对话、文件和任务进度可以多端同步。离开电脑后，你仍可以通过移动端继续查看和调度任务。
 ::::
 
-<img src="https://lf3-static.bytednsdoc.com/obj/eden-cn/%E5%AD%90%E6%89%A3/ljhwZthlaukjlkulzlp/coze-docs/quick-start-desktop/cover.png" width="600" alt="扣子桌面端界面" />
+<img src="https://lf3-static.bytednsdoc.com/obj/eden-cn/%E5%AD%90%E6%89%A3/ljhwZthlaukjlkulzlp/coze-docs/quick-start-desktop/cover.png" width="600" alt="桌面端界面" />
 
 ## 快速开始 {#快速开始}
 
@@ -31,10 +31,10 @@
 
 ### 步骤一：下载并登录桌面端 {#步骤一：下载并登录桌面端}
 
-1. 访问[扣子官网](https://www.coze.cn/overview/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)，下载适合你电脑系统的桌面端。鼠标指向**下载桌面端**，下载并安装。
+1. 访问[TRAE 轻量版官网](https://lite.trae.cn/overview/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)，下载适合你电脑系统的桌面端。鼠标指向**下载桌面端**，下载并安装。
    你也可以直接下载安装包：[macOS（）](https://ugapk.com/FJvCs) | [macOS（Intel）](https://ugapk.com/N752o) | [Windows](https://ugapk.com/FJvCs)
-2. 完成安装并启动扣子。
-3. 登录扣子账号。
+2. 完成安装并启动 TRAE 轻量版。
+3. 登录 TRAE 轻量版账号。
 
 ### 步骤二：发起新任务 {#步骤二：发起新任务}
 
@@ -78,11 +78,11 @@ Agent 完成桌面文件盘点后，会列出整理方案和文件移动清单�
 
 ## 接下来你可以 {#接下来你可以}
 
-* [添加插件](https://docs.coze.cn/plugin)：连接 WPS、浏览器等软件，扩展 Agent 可以完成的工作。
-* [操作本地设备](https://docs.coze.cn/cozespace_local_device)：将当前电脑连接到扣子，让 Agent 在授权范围内读取和处理电脑中的文件。
-* [创建项目](https://docs.coze.cn/cozespace_create_projects)：集中管理长期任务所需的 Agent、成员、对话、文件和成果。
-* [组建 AI 团队](https://docs.coze.cn/cozespace_coze_ai_team_quickstart)：让多个 Agent 分工处理同一个项目中的不同任务。
-* [切换移动端或网页端](https://docs.coze.cn/what_is_coze#1ad3c90d)：在其他设备上继续查看和处理已有任务。
+* [添加插件](/plugin)：连接 WPS、浏览器等软件，扩展 Agent 可以完成的工作。
+* [操作本地设备](/cozespace_local_device)：将当前电脑连接到 TRAE 轻量版，让 Agent 在授权范围内读取和处理电脑中的文件。
+* [创建项目](/cozespace_create_projects)：集中管理长期任务所需的 Agent、成员、对话、文件和成果。
+* [组建 AI 团队](/cozespace_coze_ai_team_quickstart)：让多个 Agent 分工处理同一个项目中的不同任务。
+* [切换移动端或网页端](/what_is_coze#1ad3c90d)：在其他设备上继续查看和处理已有任务。
 
 ## 桌面端能做什么 {#桌面端能做什么}
 
@@ -102,8 +102,8 @@ Agent 完成桌面文件盘点后，会列出整理方案和文件移动清单�
 
 通过插件，Agent 可以连接 WPS 等桌面端插件、内置浏览器，在你熟悉的工作环境中读取内容、生成文件或继续编辑结果。首次使用相关能力时，请按照页面提示完成安装、连接或授权。
 
-1. 登录扣子桌面端。
-2. 在左侧单击**扩展 > 插件**，找到 [WPS 插件](https://www.coze.cn/skills?tab=space&capability=plugin&plugin_share_pid=7676731098465845298)，然后单击**连接 > 去连接**。
+1. 登录桌面端。
+2. 在左侧单击**扩展 > 插件**，找到 [WPS 插件](https://lite.trae.cn/skills?tab=space&capability=plugin&plugin_share_pid=7676731098465845298)，然后单击**连接 > 去连接**。
 3. 根据页面提示，选择需要添加插件的 Agent，单击**添加**。
 4. 向 Agent 发送指令。例如：
 

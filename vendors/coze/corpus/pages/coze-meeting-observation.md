@@ -2,11 +2,11 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-开会时顾不上记重点，散会后还要补纪要？在扣子 App 中开启会议旁听，Agent 就能全程记录你的线下会议，实时将发言转成文字，并在会议结束后自动整理纪要、结论和待办，帮你把注意力留给讨论本身。
+开会时顾不上记重点，散会后还要补纪要？在 TRAE 轻量版 App 中开启会议旁听，Agent 就能全程记录你的线下会议，实时将发言转成文字，并在会议结束后自动整理纪要、结论和待办，帮你把注意力留给讨论本身。
 
 ## 支持哪些能力 {#hURqbR1VY}
 
-会议旁听是扣子 App 提供的会议辅助功能。开启后，Agent 会通过手机麦克风全程收听会议，实时理解并转写讨论内容；会议结束后，还会自动整理会议纪要。除了帮你记录，Agent 也能结合会议上下文回答问题、识别重点，并协助跟进会上产生的待办。
+会议旁听是 TRAE 轻量版 App 提供的会议辅助功能。开启后，Agent 会通过手机麦克风全程收听会议，实时理解并转写讨论内容；会议结束后，还会自动整理会议纪要。除了帮你记录，Agent 也能结合会议上下文回答问题、识别重点，并协助跟进会上产生的待办。
 
 * **全程旁听：​**通过手机麦克风记录会议内容，切换到其他应用后也可继续运行。
 * **实时字幕：​**将会议发言实时转成文字，像是给会议添加了字幕，没听清的内容也可以随时回看。
@@ -28,7 +28,7 @@
 @col 25
 随时提问：
 
-![Image=218x376](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/7e9a93146cb04c80b9533356de3c9626~tplv-goo7wpa0wc-topic.webp)
+![Image=218x376](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/37dd9471a1206add276f1d1a86def260.png)
 
 @col 25
 一键创建日程：
@@ -38,8 +38,8 @@
 
 ## 使用前须知 {#hCvt3UCbO}
 
-* **平台限制**：仅支持在扣子 App 中发起会议旁听。旁听结束后，可在网页端和桌面端查看、分享会议纪要或下载录音。
-* **麦克风权限**：会议旁听需要使用手机麦克风收音。首次使用时，请按照页面提示允许扣子 App 使用麦克风；如果未开启权限，将无法开始旁听。
+* **平台限制**：仅支持在 TRAE 轻量版 App 中发起会议旁听。旁听结束后，可在网页端和桌面端查看、分享会议纪要或下载录音。
+* **麦克风权限**：会议旁听需要使用手机麦克风收音。首次使用时，请按照页面提示允许 TRAE 轻量版 App 使用麦克风；如果未开启权限，将无法开始旁听。
 * **Agent 限制**：所有类型的 Agent 均支持会议旁听，但项目中暂不支持发起旁听。
 * **积分限制**：账号积分为 0 或处于欠费状态时，无法开启会议旁听。
 * **套餐限制**：不同版本支持的单场旁听时长和声纹数量如下：
@@ -54,28 +54,28 @@
 
 ### 步骤一：打开会议旁听 {#hdEmPkHq4}
 
-会议开始前，先在扣子 App 中开启旁听，并确保手机能够正常收音。建议在会议开始前提前开启，避免漏掉开场内容。
+会议开始前，先在 TRAE 轻量版 App 中开启旁听，并确保手机能够正常收音。建议在会议开始前提前开启，避免漏掉开场内容。
 
 1. 选择以下任一方式打开旁听：
-   * **从 Agent 会话进入：​**打开扣子 App，进入需要使用的 Agent 单聊会话，点击输入框中的加号（+），再点击菜单中的**旁听录音**。
-   * **从手机桌面进入：​**长按扣子 App 图标，在快捷菜单中点击启动旁听录音的入口。
-      首次使用时，请按照页面提示为扣子 App 授予麦克风权限。
+   * **从 Agent 会话进入：​**打开 TRAE 轻量版 App，进入需要使用的 Agent 单聊会话，点击输入框中的加号（+），再点击菜单中的**旁听录音**。
+   * **从手机桌面进入：​**长按 TRAE 轻量版 App 图标，在快捷菜单中点击启动旁听录音的入口。
+      首次使用时，请按照页面提示为 TRAE 轻量版 App 授予麦克风权限。
    ::::cols
    @col 33
    **从 Agent 会话进入**
    
-   ![Image=134x254](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/c73cc44ed8374ceab01d43b921d72807~tplv-goo7wpa0wc-topic.webp)
+   ![Image=134x254](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/44cfbec51bfe64eacf329a551fd58097.png)
    
    @col 33
    **从手机桌面进入**
    
-   ![Image=139x251](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/a5bf26fac85a4095a457c6b001c4bbf5~tplv-goo7wpa0wc-topic.webp)
+   ![Image=139x251](https://lf3-static.bytednsdoc.com/obj/eden-cn/202eh7uhbenupqvhpe/topic-docs/2026-12/trae-lite-logo-20261211/5d90b3135c318d19.png)
    
    @col 33
    
    ::::
 2. （可选）如需让 Agent 更准确地识别你的发言，可以先点击**添加我的声纹**，按照提示完成录入。
-   后续如需继续添加、删除或重新录入声纹，可在扣子 App 中前往**我的 > 声纹管理**进行操作。网页端和桌面端暂不支持添加或管理声纹。
+   后续如需继续添加、删除或重新录入声纹，可在 TRAE 轻量版 App 中前往**我的 > 声纹管理**进行操作。网页端和桌面端暂不支持添加或管理声纹。
 3. 点击**直接开始旁听**，Agent 立即开始旁听。
 
 ### 步骤二：正常参加会议 {#hSqjixcZy}
@@ -88,7 +88,7 @@
 * **会中标记**：听到重要结论、待确认问题或关键发言时，点击**标记**，方便会后快速定位。
 * **实时字幕**：在旁听页面查看实时字幕和说话人信息，没听清的内容可以随时回看。
 * **会中智能问答**：需要了解会议进展时，可以通过文字或语音向 Agent 提问。
-* **后台运行**：如需使用其他应用，可以将扣子切换至后台，旁听会继续运行。
+* **后台运行**：如需使用其他应用，可以将 TRAE 轻量版切换至后台，旁听会继续运行。
 
 ::::cols
 @col 33
@@ -104,7 +104,7 @@
 @col 33
 智能问答：
 
-![Image=226x390](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/552a3c22e8404e0bad664111aa62eef3~tplv-goo7wpa0wc-topic.webp)
+![Image=226x390](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/6b0b895d4078de9d14400554934a6541.png)
 ::::
 
 ### 步骤三：结束会议并查看纪要 {#hfOVV2Gns}
@@ -161,7 +161,7 @@
 @col 33
 发送问题：
 
-![Image=211x364](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/0db3949709594180a95450b73c548702~tplv-goo7wpa0wc-topic.webp)
+![Image=211x364](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/56ca5187c8b5dce17254bd481d95663e.png)
 
 @col 33
 
@@ -177,9 +177,9 @@
 
 ::::cols
 @col 25
-1. 在扣子 App 右下角单击**更多**，然后单击**旁听**：
+1. 在 TRAE 轻量版 App 右下角单击**更多**，然后单击**旁听**：
 
-![Image=141x284](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/5bfad00247a3442b921b2fd48e465db3~tplv-goo7wpa0wc-topic.webp)
+![Image=141x284](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/0c7b75014b5efb1df915a4ed1a13f53c.png)
 
 @col 24
 2. 完成授权并选择**添加声纹**：
@@ -301,7 +301,7 @@ Agent 帮你记录、执行待办：
 
 ### 网络不好时还能使用吗？ {#hNuE9Frc8}
 
-可以。进入弱网或无网状态后，扣子会先在手机本地继续录音，但此时不会实时转写。恢复网络后，扣子会校验免费额度和积分，再上传并处理录音。
+可以。进入弱网或无网状态后，TRAE 轻量版会先在手机本地继续录音，但此时不会实时转写。恢复网络后，TRAE 轻量版会校验免费额度和积分，再上传并处理录音。
 
 ### Agent 会在会议中发声吗？ {#hUVBzHGQN}
 
@@ -317,7 +317,7 @@ Agent 不会以参会人的身份加入会议，其他人也不会收到 Agent �
 
 ### 能旁听飞书会议或腾讯会议吗？ {#hTuZZcaxH}
 
-可以旁听，但不建议在同一部手机上同时参会并开启旁听。旁听期间，扣子会占用手机麦克风，且无法直接收录同一部手机扬声器播放的会议声音，可能导致会议发言或旁听收音异常。
+可以旁听，但不建议在同一部手机上同时参会并开启旁听。旁听期间，TRAE 轻量版会占用手机麦克风，且无法直接收录同一部手机扬声器播放的会议声音，可能导致会议发言或旁听收音异常。
 
 建议使用另一台设备参加飞书会议或腾讯会议，并将开启旁听的手机放在能够清楚收音的位置。
 

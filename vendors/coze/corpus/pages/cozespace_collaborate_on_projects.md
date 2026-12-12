@@ -119,7 +119,7 @@ Agent 可以 @人类成员，但是无法直接 @其他 Agent。目前只有人�
 * **一起评审一份输出**：针对 Agent 输出的产品方案，项目成员分别从产品、设计、前后端研发、运营等角度提出意见，再让 Agent 汇总修改成下一版。
 * **一起写产品规划**：产品团队的不同成员分别补充自己负责模块的规划，例如用户增长、商业化、GTM 等。Agent 可以将各个模块的内容汇总成一份完整规划，再交给大家一起确认和修改。
 
-![Image=373x293](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/90677bfcb77f49bb85fb5d0ae8231765~tplv-goo7wpa0wc-topic.webp)
+![Image=373x293](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/a49052dba5095675669498117803edf8.png)
 
 ### 场景三：多个 Agent 分工处理复杂任务 {#c42864d2}
 

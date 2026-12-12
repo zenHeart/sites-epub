@@ -50,6 +50,8 @@
 - [What's new in Gemini 3.5 (generateContent)](https://aistudio.google.com/docs/whats-new-gemini-3.5.md?generate-content=true): Learn about the new features and migration guidance for Gemini 3.5 Flash.
 - [Gemini 4 Live](https://aistudio.google.com/docs/models/gemini-4-live.md): Learn about Gemini 4 Live, our real-time multimodal audio model with configurable thinking levels, over 2,000 preset voices, and Proactive Video.
 - [Gemini 4 Live Translate](https://aistudio.google.com/docs/models/gemini-4-live-translate.md): Learn about Gemini 4 Live Translate, our real-time speech-to-speech translation model supporting over 70 languages and 2,000+ preset voices.
+- [Gemini Transcribe 1](https://aistudio.google.com/docs/models/gemini-transcribe-1.md): Speech-to-text model for audio up to 8 hours, word-level timestamps, 8-speaker diarization, and custom vocabulary.
+- [Gemini Transcribe Live 1](https://aistudio.google.com/docs/models/gemini-transcribe-live-1.md): Low-latency real-time streaming speech-to-text model for voice agents and 8 kHz or 16 kHz audio.
 - [Gemini 4 Neon specs](https://aistudio.google.com/docs/models/gemini-4-neon.md): Explore Gemini 4 Neon (gemini-4-neon), bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows.
 - [Gemini 4 Hydrogen specs](https://aistudio.google.com/docs/models/gemini-4-hydrogen.md): Explore Gemini 4 Hydrogen (gemini-4-hydrogen), bringing cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows.
 - [Gemini 4 Carbon specs](https://aistudio.google.com/docs/models/gemini-4-carbon.md): Explore Gemini 4 Carbon (gemini-4-carbon), Google's latest Gemini 4 model for coding, reasoning, science, and agents, featuring a 1M context window and long decode.
@@ -125,8 +127,8 @@
 - [Text-to-speech — Voice replication (generateContent)](https://aistudio.google.com/docs/voice-replication.md?generate-content=true): Replicate a speaker's voice with persistent voice IDs or stateless client keys in the Gemini API.
 - [Text-to-speech — Voice remixing](https://aistudio.google.com/docs/voice-remixing.md): Edit and remix prebuilt or designed voices using natural-language instructions for Gemini 3.8 TTS models.
 - [Text-to-speech — Voice remixing (generateContent)](https://aistudio.google.com/docs/voice-remixing.md?generate-content=true): Edit and remix prebuilt or designed voices using natural-language instructions for Gemini 3.8 TTS models.
-- [Transcribe](https://aistudio.google.com/docs/transcribe.md): Get started transcribing audio with the Gemini 3.5 Transcribe model in the Gemini API
-- [Transcribe (generateContent)](https://aistudio.google.com/docs/transcribe.md?generate-content=true): Get started transcribing audio with the Gemini 3.5 Transcribe model in the Gemini API
+- [Transcribe](https://aistudio.google.com/docs/transcribe.md): Get started transcribing audio with Gemini Transcribe 1 in the Gemini API
+- [Transcribe (generateContent)](https://aistudio.google.com/docs/transcribe.md?generate-content=true): Get started transcribing audio with Gemini Transcribe 1 in the Gemini API
 - [Embeddings](https://aistudio.google.com/docs/embeddings.md): Generate vector embeddings for semantic search and classification using Gemini.
 - [Lyria 3.5 — Lyria 3.5 & Lyria Clip](https://aistudio.google.com/docs/music-generation.md): Generate music with the Gemini API using Lyria 3 Clip and Lyria 3.5.
 - [Lyria 3.5 — Lyria 3.5 & Lyria Clip (generateContent)](https://aistudio.google.com/docs/music-generation.md?generate-content=true): Generate music with the Gemini API using Lyria 3 Clip and Lyria 3.5
@@ -206,7 +208,7 @@
 - [Get started — Using WebSockets](https://aistudio.google.com/docs/live-api/get-started-websocket.md): Build bidirectional Live API applications directly using raw WebSockets.
 - [Capabilities](https://aistudio.google.com/docs/live-api/capabilities.md): Explore the capabilities and configuration options of the Gemini Live API.
 - [Thinking](https://aistudio.google.com/docs/live-api/thinking.md): Learn about Thinking in the Gemini Live API, including architectural differences, interaction status tracking, and non-blocking tools.
-- [Live transcription](https://aistudio.google.com/docs/live-api/live-transcribe.md): Low-latency, real-time speech-to-text transcription using the gemini-3.5-transcribe-live model.
+- [Live transcription](https://aistudio.google.com/docs/live-api/live-transcribe.md): Low-latency, real-time speech-to-text transcription using the gemini-transcribe-live-1 model.
 - [Tool use](https://aistudio.google.com/docs/live-api/tools.md): Use tools with the Gemini Live API to enable external actions in real time.
 - [Session management](https://aistudio.google.com/docs/live-api/session-management.md): Manage real-time persistent sessions and connection states in the Live API.
 - [Ephemeral tokens](https://aistudio.google.com/docs/live-api/ephemeral-tokens.md): Learn how to generate short-lived ephemeral tokens for client-side authentication in the Live API.
@@ -253,13 +255,15 @@
 ## Google AI Studio
 - [Overview](https://aistudio.google.com/docs/ai-studio.md): Prototype prompts and agents, build and publish web and Android apps, and manage your Gemini API account in Google AI Studio.
 - [Playground quickstart](https://aistudio.google.com/docs/ai-studio-quickstart.md): Get started with prompt engineering and prototyping in Google AI Studio.
-- [Agents in AI Studio](https://aistudio.google.com/docs/aistudio-agents.md): Learn how to use Agents in AI Studio
+- [Agents in AI Studio](https://aistudio.google.com/docs/aistudio-agents.md): Observe, configure, trigger, and prototype Gemini Managed Agents in Google AI Studio using the Managed Agents Dashboard and Playground.
 - [Build apps — Overview](https://aistudio.google.com/docs/aistudio-build-mode.md): Learn how to build full-stack applications using the vibe coding experience in Google AI Studio.
 - [Build apps — Full-stack web apps](https://aistudio.google.com/docs/aistudio-fullstack.md): Learn how to develop full-stack applications with server-side logic in Google AI Studio.
 - [Build apps — Android apps](https://aistudio.google.com/docs/aistudio-android.md): Learn how to build native Android apps with Kotlin and Jetpack Compose in Google AI Studio.
 - [Build apps — Publish your app](https://aistudio.google.com/docs/aistudio-deploying.md): Publish full-stack generative AI apps directly from Google AI Studio.
 - [Build apps — Custom domains](https://aistudio.google.com/docs/aistudio-custom-domains.md): Buy, connect, and manage custom domains for web apps published in Google AI Studio.
 - [Plans and access — Google AI plans](https://aistudio.google.com/docs/google-ai-plans.md): Use your Google AI subscription plan in Google AI Studio and claim monthly Gemini API credits directly in AI Studio.
+- [Plans and access — Google AI Ultra in coding agents](https://aistudio.google.com/docs/google-ai-plan-in-other-apps.md): Connect your personal Google AI Ultra plan to eligible third-party coding tools and agents to try Gemini 4 models with an added monthly allowance.
+- [Plans and access — Connect with Gemini interest form](https://aistudio.google.com/docs/google-ai-ultra-coding-app-interest.md): Integrate Google AI Ultra plans on the Gemini API
 - [Plans and access — Google Workspace access](https://aistudio.google.com/docs/workspace.md): Access Google AI Studio and manage settings with a Workspace account.
 - [Troubleshoot AI Studio](https://aistudio.google.com/docs/troubleshoot-ai-studio.md): Diagnose and fix access errors, age and account verification blocks, quota issues, Build sharing errors, and Google Cloud IAM permissions in Google AI Studio.
 - [Try out LearnLM](https://aistudio.google.com/docs/learnlm.md): Use pedagogical learning capabilities with standard Gemini models in AI Studio.
@@ -340,13 +344,21 @@
 - [Triggers — update](https://aistudio.google.com/api-reference/triggers/update-trigger.md): Updates a trigger.
 - [Triggers — delete](https://aistudio.google.com/api-reference/triggers/delete-trigger.md): Deletes a trigger.
 - [Webhooks — Overview](https://aistudio.google.com/api-reference/webhooks.md): Webhooks allow the Gemini API to push real-time notifications to your server when asynchronous or Long-Running Operations (LROs) complete.
+- [Webhooks — Overview (v1)](https://aistudio.google.com/api-reference/webhooks.md?api-version=v1): Webhooks allow the Gemini API to push real-time notifications to your server when asynchronous or Long-Running Operations (LROs) complete.
 - [Webhooks — create](https://aistudio.google.com/api-reference/webhooks/create-webhook.md): Creates a new Webhook.
+- [Webhooks — create (v1)](https://aistudio.google.com/api-reference/webhooks/create-webhook.md?api-version=v1): Creates a new Webhook.
 - [Webhooks — pingWebhook](https://aistudio.google.com/api-reference/webhooks/ping-webhook.md): Sends a ping event to a Webhook.
+- [Webhooks — pingWebhook (v1)](https://aistudio.google.com/api-reference/webhooks/ping-webhook.md?api-version=v1): Sends a ping event to a Webhook.
 - [Webhooks — rotateSigningSecret](https://aistudio.google.com/api-reference/webhooks/rotate-signing-secret.md): Generates a new signing secret for a Webhook.
+- [Webhooks — rotateSigningSecret (v1)](https://aistudio.google.com/api-reference/webhooks/rotate-signing-secret.md?api-version=v1): Generates a new signing secret for a Webhook.
 - [Webhooks — list](https://aistudio.google.com/api-reference/webhooks/list-webhooks.md): Lists all Webhooks.
+- [Webhooks — list (v1)](https://aistudio.google.com/api-reference/webhooks/list-webhooks.md?api-version=v1): Lists all Webhooks.
 - [Webhooks — get](https://aistudio.google.com/api-reference/webhooks/get-webhook.md): Gets a specific Webhook.
+- [Webhooks — get (v1)](https://aistudio.google.com/api-reference/webhooks/get-webhook.md?api-version=v1): Gets a specific Webhook.
 - [Webhooks — update](https://aistudio.google.com/api-reference/webhooks/update-webhook.md): Updates an existing Webhook.
+- [Webhooks — update (v1)](https://aistudio.google.com/api-reference/webhooks/update-webhook.md?api-version=v1): Updates an existing Webhook.
 - [Webhooks — delete](https://aistudio.google.com/api-reference/webhooks/delete-webhook.md): Deletes a Webhook.
+- [Webhooks — delete (v1)](https://aistudio.google.com/api-reference/webhooks/delete-webhook.md?api-version=v1): Deletes a Webhook.
 - [Credentials — Overview](https://aistudio.google.com/api-reference/credentials.md): The Credentials API allows you to create, retrieve, update, list, and delete server-managed credentials (such as API keys, OAuth2 tokens, HTTP Bearer tokens, and environment variables) to authenticate tool calls and MCP servers.
 - [Credentials — create](https://aistudio.google.com/api-reference/credentials/create-credential.md): Creates a new credential.
 - [Credentials — list](https://aistudio.google.com/api-reference/credentials/list-credentials.md): Lists credentials.

@@ -2,15 +2,15 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-扣子网页端无需下载安装，打开浏览器即可使用。你可以向 Agent 发起任务、创建和管理项目，与团队成员及多个 Agent 协作，也可以添加技能、MCP 和插件，完成办公、研究、编程、内容创作等工作。
+网页端无需下载安装，打开浏览器即可使用。你可以向 Agent 发起任务、创建和管理项目，与团队成员及多个 Agent 协作，也可以添加技能、MCP 和插件，完成办公、研究、编程、内容创作等工作。
 
-[打开扣子网页端](https://www.coze.cn/overview/)
+[打开网页端](https://lite.trae.cn/overview/)
 
 ::::cols
 @col 33
 **打开浏览器即可使用**
 
-无需下载安装客户端，登录扣子账号后即可发起任务。项目、对话、文件和设置会与其他客户端同步。
+无需下载安装客户端，登录 TRAE 轻量版账号后即可发起任务。项目、对话、文件和设置会与其他客户端同步。
 
 @col 33
 **集中管理项目和协作内容**
@@ -25,21 +25,21 @@
 
 ::::cols
 @col 44
-<img src="https://lf3-static.bytednsdoc.com/obj/eden-cn/%E5%AD%90%E6%89%A3/ljhwZthlaukjlkulzlp/coze-docs/quick-start-web/overview-home.png" width="360" alt="扣子网页端首页" />
+<img src="https://lf3-static.bytednsdoc.com/obj/eden-cn/%E5%AD%90%E6%89%A3/ljhwZthlaukjlkulzlp/coze-docs/quick-start-web/overview-home.png" width="360" alt="网页端首页" />
 
 @col 56
-<img src="https://lf3-static.bytednsdoc.com/obj/eden-cn/%E5%AD%90%E6%89%A3/ljhwZthlaukjlkulzlp/coze-docs/quick-start-web/overview-work.png" width="460" alt="扣子网页端工作界面" />
+<img src="https://lf3-static.bytednsdoc.com/obj/eden-cn/%E5%AD%90%E6%89%A3/ljhwZthlaukjlkulzlp/coze-docs/quick-start-web/overview-work.png" width="460" alt="网页端工作界面" />
 ::::
 
 ## 快速开始
 
-完成以下步骤，使用扣子网页端发起第一个任务。
+完成以下步骤，使用网页端发起第一个任务。
 
 ### 步骤一：打开网页端并登录
 
-1. 在浏览器中打开[扣子](https://www.coze.cn/overview/)。
-2. 注册或登录扣子账号。
-3. 登录后，进入扣子首页。
+1. 在浏览器中打开[TRAE 轻量版](https://lite.trae.cn/overview/)。
+2. 注册或登录 TRAE 轻量版账号。
+3. 登录后，进入 TRAE 轻量版首页。
 
 ### 步骤二：选择工作方式
 
@@ -86,10 +86,10 @@ Agent 完成任务后，你可以直接提出修改意见。例如：
 
 ## 接下来你可以
 
-- [**创建项目**](https://docs.coze.cn/cozespace/create_projects)：将同一项工作的 Agent、成员、对话、文件和成果集中管理。
-- [**组建 AI 团队**](https://docs.coze.cn/cozespace/agent_overview)：创建或添加多个 Agent，让它们分别承担资料收集、分析、写作、设计或开发等任务。
-- [**邀请成员协作**](https://docs.coze.cn/cozespace/invite_members)：与团队成员共享项目上下文，共同查看和推进任务。
-- [**添加扩展能力**](https://docs.coze.cn/plugin)：从扩展中心添加技能、MCP 和插件，让 Agent 获得专业方法、外部工具和工作界面。
+- [**创建项目**](/cozespace/create_projects)：将同一项工作的 Agent、成员、对话、文件和成果集中管理。
+- [**组建 AI 团队**](/cozespace/agent_overview)：创建或添加多个 Agent，让它们分别承担资料收集、分析、写作、设计或开发等任务。
+- [**邀请成员协作**](/cozespace/invite_members)：与团队成员共享项目上下文，共同查看和推进任务。
+- [**添加扩展能力**](/plugin)：从扩展中心添加技能、MCP 和插件，让 Agent 获得专业方法、外部工具和工作界面。
 - **切换其他客户端**：在桌面端或移动端登录同一账号，继续查看和处理已有任务。
 
 ## 网页端能做什么
@@ -103,13 +103,13 @@ Agent 完成任务后，你可以直接提出修改意见。例如：
 **示例指令**
 
 ```text
-@Pages 这是扣子的产品介绍 https://docs.coze.cn/，根据产品的定位与能力，制作一个扣子的产品落地页。
+@Pages 这是 TRAE 轻量版的产品介绍 https://docs-lite.trae.cn/，根据产品的定位与能力，制作一个 TRAE 轻量版的产品落地页。
 ```
 
 @col 50
 **效果演示**
 
-<img src="https://lf3-static.bytednsdoc.com/obj/eden-cn/%E5%AD%90%E6%89%A3/ljhwZthlaukjlkulzlp/coze-docs/quick-start-web/pages-result.png" width="420" alt="Pages 插件生成产品落地页" />
+<img src="https://lf3-static.bytednsdoc.com/obj/eden-cn/202eh7uhbenupqvhpe/topic-docs/2026-12/trae-lite-logo-20261211/3c3e85bad543df32.png" width="420" alt="Pages 插件生成产品落地页" />
 ::::
 
 ### 制作视频
@@ -121,7 +121,7 @@ Agent 完成任务后，你可以直接提出修改意见。例如：
 **示例指令**
 
 ```text
-@视频创作 制作一支 30 秒的扣子宣传视频，先根据产品介绍 https://docs.coze.cn/ 生成脚本和分镜，再生成视频。整体风格简洁、有科技感。
+@视频创作 制作一支 30 秒的 TRAE 轻量版宣传视频，先根据产品介绍 https://docs-lite.trae.cn/ 生成脚本和分镜，再生成视频。整体风格简洁、有科技感。
 ```
 
 @col 50
@@ -145,7 +145,7 @@ Agent 完成任务后，你可以直接提出修改意见。例如：
 @col 33
 **效果演示**
 
-<img src="https://lf3-static.bytednsdoc.com/obj/eden-cn/%E5%AD%90%E6%89%A3/ljhwZthlaukjlkulzlp/coze-docs/quick-start-web/app-result.png" width="300" alt="编程开发效果" />
+<img src="https://lf3-static.bytednsdoc.com/obj/eden-cn/202eh7uhbenupqvhpe/topic-docs/2026-12/trae-lite-logo-20261211/d376f667d5b68b26.png" width="300" alt="编程开发效果" />
 
 @col 33
 **部署结果**
@@ -162,7 +162,7 @@ Agent 完成任务后，你可以直接提出修改意见。例如：
 **示例指令**
 
 ```text
-@扣子 分析项目中的调研资料，整理主要结论、待确认问题和下一步行动。
+@TRAE 轻量版 分析项目中的调研资料，整理主要结论、待确认问题和下一步行动。
 ```
 
 @col 50

@@ -2,7 +2,7 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-扣子项目默认使用云盘文件夹作为工作目录，用来存放项目中的资料、文件和生成产物。现在，创建项目时也支持选择你电脑上的本地目录作为工作目录。选择本地目录后，项目里的 Agent 可以围绕这个目录读取、分析、编辑文件，并将生成结果保存到这个目录中，无需先把文件上传到云端。
+TRAE 轻量版项目默认使用云盘文件夹作为工作目录，用来存放项目中的资料、文件和生成产物。现在，创建项目时也支持选择你电脑上的本地目录作为工作目录。选择本地目录后，项目里的 Agent 可以围绕这个目录读取、分析、编辑文件，并将生成结果保存到这个目录中，无需先把文件上传到云端。
 
 ## 什么时候在项目中选择本地目录 {#hAAMXuJmE}
 
@@ -30,16 +30,16 @@
 | | * 目前只能在桌面端创建使用本地目录作为工作目录的项目。手机端和网页端可以查看、使用已有项目，但不能新建。 | \
 | | * 使用本地目录作为工作目录时，项目中只能添加本地 Agent 或云端 Agent，不支持添加人类成员。 | \
 | | * 如果你删除、移动或重命名了本地目录，项目不会被同步删除，但会导致项目文件相关功能不可用。 | \
-| | * 创建项目后，建议开启“合盖不休眠”。电脑关机、断网、进入休眠状态，或 bridge 服务停止运行，电脑与扣子的连接会断开。  |
+| | * 创建项目后，建议开启“合盖不休眠”。电脑关机、断网、进入休眠状态，或 bridge 服务停止运行，电脑与 TRAE 轻量版的连接会断开。  |
 | 安全提醒  | * 本地目录文件始终在你电脑上，不会上传到云端。 | \
 | | * **你始终拥有最终控制权**：Agent 在访问本地文件夹、执行敏感指令前，会先请求你的授权。你可以随时查看、修改或撤销已授予的权限。 | \
 | | * **默认最小权限**：Agent 只能在项目绑定的工作目录中操作文件，并会按任务需要申请必要权限。不建议让 Agent 处理高度敏感、涉密或受严格合规限制的数据。  |
 
 ## 前提条件 {#hFPT2lzJH}
 
-创建使用本地目录作为工作目录的项目时，需要通过**扣子桌面端**与你的电脑建立连接。安装并登录桌面端后，系统会自动在你电脑上运行一个后台服务（coze-bridge）。通常情况下，你不需要额外配置，连接会自动建立并保持。
+创建使用本地目录作为工作目录的项目时，需要通过**桌面端**与你的电脑建立连接。安装并登录桌面端后，系统会自动在你电脑上运行一个后台服务（coze-bridge）。通常情况下，你不需要额外配置，连接会自动建立并保持。
 
-> coze-bridge 是运行在你电脑本地的连接组件，用于在授权后连接扣子云端服务，完成任务下发、执行状态同步等必要通信。它是扣子桌面端用于支持本地目录项目的基础服务。
+> coze-bridge 是运行在你电脑本地的连接组件，用于在授权后连接 TRAE 轻量版云端服务，完成任务下发、执行状态同步等必要通信。它是桌面端用于支持本地目录项目的基础服务。
 
 ## 选择工作目录 {#hDltT09s0}
 
@@ -50,13 +50,13 @@
 3. 单击**创建项目**。
    ::::cols
    @col 49
-   ![Image=313x263](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/9bdc8768a7a54bcdb9eb74ccea732251~tplv-goo7wpa0wc-topic.webp)
+   ![Image=313x263](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/c77119521c098e4bf67ad1862c71f4e5.png)
    
    @col 50
    ![Image=325x221](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/646fcaff33b64ef094a3209c1defe83f~tplv-goo7wpa0wc-topic.webp)
    ::::
    创建完成后，进入项目的**文件**页签。你将看到所选本地目录中的文件和文件夹。后续 Agent 会围绕这个本地目录工作，读取、处理文件以及保存生成的产物。
-   ![Image=346x262](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/7855ae4e4b7142e49c5dc1f80a66c306~tplv-goo7wpa0wc-topic.webp)   
+   ![Image=346x262](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/5528128669dac628645ac0c6abdd020e.png)   
 
 
 ## 怎么使用本地工作目录 {#hC38K5qqv}
@@ -71,7 +71,7 @@
 
 当 agent 首次操作一个未授权的文件夹时，对话中会出现授权卡片。授权卡片会说明本次请求的操作内容、目标设备、目标文件夹和请求原因。你同意后，Agent 才会继续执行对应文件操作。
 
-![Image=300x279](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/3b729414f8a2498e888bc6ce347dfe71~tplv-goo7wpa0wc-topic.webp)
+![Image=300x279](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/090c89aa9bf9af873c246306728145eb.png)
 
 ### 操作本地文件 {#hWVwxo6v2}
 
@@ -84,7 +84,7 @@
 * **创建和编辑文件**：“`帮我把整理结果保存到指定文件夹。`”
 * **移动和整理文件**：“`帮我把图片文件移动到 images 文件夹中。`”
 
-![Image=300x279](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/3b729414f8a2498e888bc6ce347dfe71~tplv-goo7wpa0wc-topic.webp)
+![Image=300x279](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/090c89aa9bf9af873c246306728145eb.png)
 
 :::notice 注意
 对于移动文件等敏感操作，Agent 执行前会根据权限情况向你发起确认请求；你同意后，任务才会继续。
@@ -102,10 +102,10 @@
 
 ::::cols
 @col 50
-![Image=332x214](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/5de0cc103333498c8176a5cae3615ca4~tplv-goo7wpa0wc-topic.webp)
+![Image=332x214](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/d6bd1e7a8333c8af5bdd8fd186f31911.png)
 
 @col 50
-![Image=980x528](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/ff0981e8bc134c45b5ba9942d597a851~tplv-goo7wpa0wc-topic.webp)
+![Image=980x528](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/9954e8550ef6f33ed8689168d3ee6a10.png)
 ::::
 
 ### 执行 Shell 命令 {#hzNFK8dUK}
@@ -120,7 +120,7 @@ Shell 命令可以理解为本地电脑上的命令行操作。创建项目后�
 * **网络相关**：通过 curl 请求 API，下载文件，进行简单的网络连通性测试。
 * **数据处理**：清洗数据、转换格式、统计计算，或生成图表。
 
-![Image=383x244](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/17b5818fee074ab4a963ad41751ee455~tplv-goo7wpa0wc-topic.webp)
+![Image=383x244](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/118165a1bf6b09c7596e50a93027dbd3.png)
 
 以下命令或操作会受到限制：
 
@@ -129,7 +129,7 @@ Shell 命令可以理解为本地电脑上的命令行操作。创建项目后�
 * 访问未授权路径的命令。
 * 可能影响文件安全、系统设置或网络安全的高风险命令。
 
-对于受限制或高风险的命令，扣子会根据实际情况提示你补充信息、完成授权或确认是否继续。只有在满足权限要求后，Agent 才会继续执行。
+对于受限制或高风险的命令，TRAE 轻量版会根据实际情况提示你补充信息、完成授权或确认是否继续。只有在满足权限要求后，Agent 才会继续执行。
 
 如果你不确定某条命令的影响，可以选择拒绝，并让 Agent 解释命令的作用或换一种更安全的处理方式。
 
@@ -137,7 +137,7 @@ Shell 命令可以理解为本地电脑上的命令行操作。创建项目后�
 
 ### 场景1：​继续开发本地代码项目 {#hWOi53ez1}
 
-小李在本地电脑上开发一个代码项目，并在扣子项目中选择该代码仓库作为工作目录。离开电脑后，他突然想到某个 Bug 的解决方案，可以打开手机上的扣子 App，进入对应的扣子项目，把修复思路告诉 Agent。Agent 会在本地工作目录中读取代码、修改文件，并根据需要运行测试。
+小李在本地电脑上开发一个代码项目，并在 TRAE 轻量版项目中选择该代码仓库作为工作目录。离开电脑后，他突然想到某个 Bug 的解决方案，可以打开手机上的 TRAE 轻量版 App，进入对应的 TRAE 轻量版项目，把修复思路告诉 Agent。Agent 会在本地工作目录中读取代码、修改文件，并根据需要运行测试。
 
 ::::cols
 @col 50
@@ -146,7 +146,7 @@ Shell 命令可以理解为本地电脑上的命令行操作。创建项目后�
 ```
 
 @col 50
-![Image=1351x986](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/7a7f9f6353194b8abd69c95800c2ab32~tplv-goo7wpa0wc-topic.webp)
+![Image=1351x986](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/a023547adb3f0e95c0c419de2105ed7e.png)
 ::::
 
 ### 场景2：​分析本地运营数据并生成活动方案 {#hu1W9dcWS}
@@ -160,12 +160,12 @@ Shell 命令可以理解为本地电脑上的命令行操作。创建项目后�
 ```
 
 @col 48
-![Image=1076x554](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/e0f7e540f132488597593cf2ea75ca3e~tplv-goo7wpa0wc-topic.webp)
+![Image=1076x554](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/7d5c0a5614c7d8d304e8095bad826293.png)
 ::::
 
 ### 场景3：​多个 Agent 分工协作 {#hZ4iUP5P9}
 
-一个扣子项目可以加入多个 Agent，让它们围绕同一个工作目录配合完成任务。
+一个 TRAE 轻量版项目可以加入多个 Agent，让它们围绕同一个工作目录配合完成任务。
 
 ::::cols
 @col 50
@@ -174,7 +174,7 @@ Shell 命令可以理解为本地电脑上的命令行操作。创建项目后�
 ```
 
 @col 50
-![Image=1324x778](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/07944e0551c148038812ac59494963e9~tplv-goo7wpa0wc-topic.webp)
+![Image=1324x778](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/03098d1072d7d436b680fec1a272c79c.png)
 ::::
 
 ## 常见问题 {#hjoxU32rY}

@@ -10,7 +10,7 @@
 
 请仅添加你信任的命令。
 
-![Image=321x195](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/49d5532ebf8e4ba2979e0dedb219db0d~tplv-goo7wpa0wc-topic.webp)
+![Image=321x195](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/f0215d8719d6d5085a6e6aa8a83b241a.png)
 
 ## 电脑操控 {#hTTm9DjuB}
 
@@ -38,12 +38,12 @@
    @col 50
    开启后的效果
    
-   ![Image=2246x1598](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/b8da278bbbc04c47ba769c7dffa74f88~tplv-goo7wpa0wc-raw.image)
+   ![Image=2246x1598](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/f018f5ad9cc49cfba9514d235aebbfbd.png)
    
    @col 50
    关闭后的效果
    
-   ![Image=2036x1596](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/025be6a14fe045f9945365120d58a20d~tplv-goo7wpa0wc-raw.image)
+   ![Image=2036x1596](https://lf3-static.bytednsdoc.com/obj/eden-cn/202eh7uhbenupqvhpe/topic-docs/2026-12/trae-lite-logo-20261211/f5921b5e5001247b.png)
    ::::   
 
 
@@ -57,7 +57,7 @@
 
 ## 本机免操作确认 {#hk3omCTw2}
 
-在网页端创建 Agent 后，默认运行在云端环境中。安装并登录扣子桌面端后，你可以将运行环境切换为**本地电脑**。切换后，系统会在本地电脑的 `~/Coze/Drive` 目录中同步生成 Agent 工作目录。
+在网页端创建 Agent 后，默认运行在云端环境中。安装并登录桌面端后，你可以将运行环境切换为**本地电脑**。切换后，系统会在本地电脑的 `~/Coze/Drive` 目录中同步生成 Agent 工作目录。
 
 如果你是在桌面端创建 Agent，则默认运行在**本地电脑**上。
 
@@ -76,6 +76,6 @@
 
 ## 本地工作目录 {#hKSsaRmIs}
 
-扣子项目默认使用云盘文件夹作为工作目录，用来存放项目中的资料、文件和生成产物。现在，创建项目时也支持选择你电脑上的本地目录作为工作目录。选择本地目录后，项目里的 Agent 可以围绕这个目录读取、分析、编辑文件，并将生成结果保存到这个目录中，无需先把文件上传到云端。
+TRAE 轻量版项目默认使用云盘文件夹作为工作目录，用来存放项目中的资料、文件和生成产物。现在，创建项目时也支持选择你电脑上的本地目录作为工作目录。选择本地目录后，项目里的 Agent 可以围绕这个目录读取、分析、编辑文件，并将生成结果保存到这个目录中，无需先把文件上传到云端。
 
-更多信息，请参考[本地工作目录](https://docs.coze.cn/local-project)。
+更多信息，请参考[本地工作目录](/local-project)。

@@ -9,6 +9,14 @@
   },
   {
     "group": "Products",
+    "title": "kimi app",
+    "md_url": "https://www.kimi.com/products/kimi-app",
+    "html_url": "https://www.kimi.com/products/kimi-app",
+    "route": "products/kimi-app",
+    "kind": "doc"
+  },
+  {
+    "group": "Products",
     "title": "kimi browser extension",
     "md_url": "https://www.kimi.com/products/kimi-browser-extension",
     "html_url": "https://www.kimi.com/products/kimi-browser-extension",

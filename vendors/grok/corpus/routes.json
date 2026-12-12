@@ -1,7 +1,7 @@
 [
   {
     "group": "Overview",
-    "title": "Get Started \u2014 Overview",
+    "title": "Get started \u2014 Overview",
     "md_url": "https://docs.grok.com/overview.md",
     "html_url": "https://docs.grok.com/overview",
     "route": "overview",
@@ -9,7 +9,7 @@
   },
   {
     "group": "Build",
-    "title": "Get started",
+    "title": "Get started \u2014 Overview",
     "md_url": "https://docs.grok.com/build.md",
     "html_url": "https://docs.grok.com/build",
     "route": "build",
@@ -17,7 +17,7 @@
   },
   {
     "group": "Build",
-    "title": "Get started",
+    "title": "Get started \u2014 Getting started",
     "md_url": "https://docs.grok.com/build/overview.md",
     "html_url": "https://docs.grok.com/build/overview",
     "route": "build/overview",
@@ -25,7 +25,7 @@
   },
   {
     "group": "Build",
-    "title": "Get started \u2014 What's new",
+    "title": "Get started \u2014 What\u2019s new",
     "md_url": "https://docs.grok.com/build/whats-new.md",
     "html_url": "https://docs.grok.com/build/whats-new",
     "route": "build/whats-new",
@@ -33,7 +33,7 @@
   },
   {
     "group": "Build",
-    "title": "Use the Terminal UI",
+    "title": "Everyday use \u2014 Modes and commands",
     "md_url": "https://docs.grok.com/build/modes-and-commands.md",
     "html_url": "https://docs.grok.com/build/modes-and-commands",
     "route": "build/modes-and-commands",
@@ -41,7 +41,7 @@
   },
   {
     "group": "Build",
-    "title": "Use the Terminal UI \u2014 Keyboard shortcuts",
+    "title": "Everyday use \u2014 Keyboard shortcuts",
     "md_url": "https://docs.grok.com/build/keyboard-shortcuts.md",
     "html_url": "https://docs.grok.com/build/keyboard-shortcuts",
     "route": "build/keyboard-shortcuts",
@@ -49,7 +49,7 @@
   },
   {
     "group": "Build",
-    "title": "Use the Terminal UI \u2014 Plan mode",
+    "title": "Everyday use \u2014 Plan mode",
     "md_url": "https://docs.grok.com/build/features/plan-mode.md",
     "html_url": "https://docs.grok.com/build/features/plan-mode",
     "route": "build/features/plan-mode",
@@ -57,7 +57,7 @@
   },
   {
     "group": "Build",
-    "title": "Use the Terminal UI \u2014 Sessions",
+    "title": "Everyday use \u2014 Sessions",
     "md_url": "https://docs.grok.com/build/features/sessions.md",
     "html_url": "https://docs.grok.com/build/features/sessions",
     "route": "build/features/sessions",
@@ -65,7 +65,7 @@
   },
   {
     "group": "Build",
-    "title": "Use the Terminal UI \u2014 Background tasks",
+    "title": "Everyday use \u2014 Background tasks",
     "md_url": "https://docs.grok.com/build/features/background-tasks.md",
     "html_url": "https://docs.grok.com/build/features/background-tasks",
     "route": "build/features/background-tasks",
@@ -73,7 +73,7 @@
   },
   {
     "group": "Build",
-    "title": "Use the Terminal UI \u2014 Agent dashboard",
+    "title": "Everyday use \u2014 Agent dashboard",
     "md_url": "https://docs.grok.com/build/features/dashboard.md",
     "html_url": "https://docs.grok.com/build/features/dashboard",
     "route": "build/features/dashboard",
@@ -81,7 +81,7 @@
   },
   {
     "group": "Build",
-    "title": "Use the Terminal UI \u2014 Remote control",
+    "title": "Everyday use \u2014 Remote control",
     "md_url": "https://docs.grok.com/build/features/remote-control.md",
     "html_url": "https://docs.grok.com/build/features/remote-control",
     "route": "build/features/remote-control",
@@ -89,7 +89,7 @@
   },
   {
     "group": "Build",
-    "title": "Agents and automation",
+    "title": "Agents and automation \u2014 Subagents",
     "md_url": "https://docs.grok.com/build/features/subagents.md",
     "html_url": "https://docs.grok.com/build/features/subagents",
     "route": "build/features/subagents",
@@ -137,7 +137,7 @@
   },
   {
     "group": "Build",
-    "title": "Customize",
+    "title": "Customize \u2014 AGENTS.md",
     "md_url": "https://docs.grok.com/build/features/project-rules.md",
     "html_url": "https://docs.grok.com/build/features/project-rules",
     "route": "build/features/project-rules",
@@ -145,7 +145,7 @@
   },
   {
     "group": "Build",
-    "title": "Customize \u2014 Skills, plugins, and marketplaces",
+    "title": "Customize \u2014 Skills and plugins",
     "md_url": "https://docs.grok.com/build/features/skills-plugins-marketplaces.md",
     "html_url": "https://docs.grok.com/build/features/skills-plugins-marketplaces",
     "route": "build/features/skills-plugins-marketplaces",
@@ -185,7 +185,7 @@
   },
   {
     "group": "Build",
-    "title": "Security",
+    "title": "Security and enterprise \u2014 Permissions",
     "md_url": "https://docs.grok.com/build/features/permissions.md",
     "html_url": "https://docs.grok.com/build/features/permissions",
     "route": "build/features/permissions",
@@ -193,7 +193,7 @@
   },
   {
     "group": "Build",
-    "title": "Security \u2014 Sandbox",
+    "title": "Security and enterprise \u2014 Sandbox",
     "md_url": "https://docs.grok.com/build/features/sandbox.md",
     "html_url": "https://docs.grok.com/build/features/sandbox",
     "route": "build/features/sandbox",
@@ -201,7 +201,23 @@
   },
   {
     "group": "Build",
-    "title": "Reference",
+    "title": "Security and enterprise \u2014 Enterprise deployments",
+    "md_url": "https://docs.grok.com/build/enterprise.md",
+    "html_url": "https://docs.grok.com/build/enterprise",
+    "route": "build/enterprise",
+    "kind": "doc"
+  },
+  {
+    "group": "Build",
+    "title": "Security and enterprise \u2014 ZDR video storage",
+    "md_url": "https://docs.grok.com/build/settings/zdr-video-storage.md",
+    "html_url": "https://docs.grok.com/build/settings/zdr-video-storage",
+    "route": "build/settings/zdr-video-storage",
+    "kind": "doc"
+  },
+  {
+    "group": "Build",
+    "title": "Reference \u2014 Settings",
     "md_url": "https://docs.grok.com/build/settings.md",
     "html_url": "https://docs.grok.com/build/settings",
     "route": "build/settings",
@@ -209,7 +225,7 @@
   },
   {
     "group": "Build",
-    "title": "Reference \u2014 Terminal UI settings reference",
+    "title": "Reference \u2014 Settings \u2014 Settings reference",
     "md_url": "https://docs.grok.com/build/settings/reference.md",
     "html_url": "https://docs.grok.com/build/settings/reference",
     "route": "build/settings/reference",
@@ -232,24 +248,8 @@
     "kind": "doc"
   },
   {
-    "group": "Build",
-    "title": "Enterprise",
-    "md_url": "https://docs.grok.com/build/enterprise.md",
-    "html_url": "https://docs.grok.com/build/enterprise",
-    "route": "build/enterprise",
-    "kind": "doc"
-  },
-  {
-    "group": "Build",
-    "title": "Enterprise \u2014 ZDR video storage",
-    "md_url": "https://docs.grok.com/build/settings/zdr-video-storage.md",
-    "html_url": "https://docs.grok.com/build/settings/zdr-video-storage",
-    "route": "build/settings/zdr-video-storage",
-    "kind": "doc"
-  },
-  {
     "group": "Grok Bot",
-    "title": "Get started",
+    "title": "Get started \u2014 Overview",
     "md_url": "https://docs.grok.com/grok-bot/overview.md",
     "html_url": "https://docs.grok.com/grok-bot/overview",
     "route": "grok-bot/overview",
@@ -281,7 +281,7 @@
   },
   {
     "group": "Grok Bot",
-    "title": "Use Grok Bot",
+    "title": "Work with your Bot \u2014 Create and manage Bots",
     "md_url": "https://docs.grok.com/grok-bot/bots.md",
     "html_url": "https://docs.grok.com/grok-bot/bots",
     "route": "grok-bot/bots",
@@ -289,7 +289,7 @@
   },
   {
     "group": "Grok Bot",
-    "title": "Use Grok Bot \u2014 Message and collaborate",
+    "title": "Work with your Bot \u2014 Message and collaborate",
     "md_url": "https://docs.grok.com/grok-bot/chat-and-collaboration.md",
     "html_url": "https://docs.grok.com/grok-bot/chat-and-collaboration",
     "route": "grok-bot/chat-and-collaboration",
@@ -297,7 +297,7 @@
   },
   {
     "group": "Grok Bot",
-    "title": "Use Grok Bot \u2014 Files and results",
+    "title": "Work with your Bot \u2014 Files and results",
     "md_url": "https://docs.grok.com/grok-bot/files-and-results.md",
     "html_url": "https://docs.grok.com/grok-bot/files-and-results",
     "route": "grok-bot/files-and-results",
@@ -305,7 +305,7 @@
   },
   {
     "group": "Grok Bot",
-    "title": "Use Grok Bot \u2014 Pages",
+    "title": "Work with your Bot \u2014 Pages",
     "md_url": "https://docs.grok.com/grok-bot/pages.md",
     "html_url": "https://docs.grok.com/grok-bot/pages",
     "route": "grok-bot/pages",
@@ -313,7 +313,7 @@
   },
   {
     "group": "Grok Bot",
-    "title": "Use Grok Bot \u2014 Make and share a page",
+    "title": "Work with your Bot \u2014 Pages \u2014 Make and share a page",
     "md_url": "https://docs.grok.com/grok-bot/make-and-share-a-page.md",
     "html_url": "https://docs.grok.com/grok-bot/make-and-share-a-page",
     "route": "grok-bot/make-and-share-a-page",
@@ -321,7 +321,7 @@
   },
   {
     "group": "Grok Bot",
-    "title": "Use Grok Bot \u2014 Use the computer and apps",
+    "title": "Work with your Bot \u2014 Use the computer and apps",
     "md_url": "https://docs.grok.com/grok-bot/computer-and-apps.md",
     "html_url": "https://docs.grok.com/grok-bot/computer-and-apps",
     "route": "grok-bot/computer-and-apps",
@@ -329,7 +329,7 @@
   },
   {
     "group": "Grok Bot",
-    "title": "Use Grok Bot \u2014 Skills and routines",
+    "title": "Work with your Bot \u2014 Skills and routines",
     "md_url": "https://docs.grok.com/grok-bot/skills-routines-and-automations.md",
     "html_url": "https://docs.grok.com/grok-bot/skills-routines-and-automations",
     "route": "grok-bot/skills-routines-and-automations",
@@ -337,63 +337,7 @@
   },
   {
     "group": "Grok Bot",
-    "title": "Use Grok Bot \u2014 Approvals and privacy",
-    "md_url": "https://docs.grok.com/grok-bot/approvals-security-and-privacy.md",
-    "html_url": "https://docs.grok.com/grok-bot/approvals-security-and-privacy",
-    "route": "grok-bot/approvals-security-and-privacy",
-    "kind": "doc"
-  },
-  {
-    "group": "Grok Bot",
-    "title": "Use Grok Bot \u2014 Vault and secure sign-in",
-    "md_url": "https://docs.grok.com/grok-bot/vault.md",
-    "html_url": "https://docs.grok.com/grok-bot/vault",
-    "route": "grok-bot/vault",
-    "kind": "doc"
-  },
-  {
-    "group": "Grok Bot",
-    "title": "Use Grok Bot \u2014 Team Bots",
-    "md_url": "https://docs.grok.com/grok-bot/team-bots.md",
-    "html_url": "https://docs.grok.com/grok-bot/team-bots",
-    "route": "grok-bot/team-bots",
-    "kind": "doc"
-  },
-  {
-    "group": "Grok Bot",
-    "title": "Use Grok Bot \u2014 Create and share a Team Bot",
-    "md_url": "https://docs.grok.com/grok-bot/create-a-team-bot.md",
-    "html_url": "https://docs.grok.com/grok-bot/create-a-team-bot",
-    "route": "grok-bot/create-a-team-bot",
-    "kind": "doc"
-  },
-  {
-    "group": "Grok Bot",
-    "title": "Use Grok Bot \u2014 Grok Bot for Mobile",
-    "md_url": "https://docs.grok.com/grok-bot/mobile.md",
-    "html_url": "https://docs.grok.com/grok-bot/mobile",
-    "route": "grok-bot/mobile",
-    "kind": "doc"
-  },
-  {
-    "group": "Grok Bot",
-    "title": "Use Grok Bot \u2014 Use Grok Bot in Microsoft Teams",
-    "md_url": "https://docs.grok.com/grok-bot/microsoft-teams.md",
-    "html_url": "https://docs.grok.com/grok-bot/microsoft-teams",
-    "route": "grok-bot/microsoft-teams",
-    "kind": "doc"
-  },
-  {
-    "group": "Grok Bot",
-    "title": "Use Grok Bot \u2014 Add a Bot to your meetings",
-    "md_url": "https://docs.grok.com/grok-bot/meetings.md",
-    "html_url": "https://docs.grok.com/grok-bot/meetings",
-    "route": "grok-bot/meetings",
-    "kind": "doc"
-  },
-  {
-    "group": "Grok Bot",
-    "title": "Use Grok Bot \u2014 When your Bot takes initiative",
+    "title": "Work with your Bot \u2014 When your Bot takes initiative",
     "md_url": "https://docs.grok.com/grok-bot/initiative.md",
     "html_url": "https://docs.grok.com/grok-bot/initiative",
     "route": "grok-bot/initiative",
@@ -401,7 +345,55 @@
   },
   {
     "group": "Grok Bot",
-    "title": "Use Grok Bot \u2014 Tag @bot on X",
+    "title": "Work with your Bot \u2014 Approvals and privacy",
+    "md_url": "https://docs.grok.com/grok-bot/approvals-security-and-privacy.md",
+    "html_url": "https://docs.grok.com/grok-bot/approvals-security-and-privacy",
+    "route": "grok-bot/approvals-security-and-privacy",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
+    "title": "Work with your Bot \u2014 Vault and secure sign-in",
+    "md_url": "https://docs.grok.com/grok-bot/vault.md",
+    "html_url": "https://docs.grok.com/grok-bot/vault",
+    "route": "grok-bot/vault",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
+    "title": "Everywhere you work \u2014 Team Bots",
+    "md_url": "https://docs.grok.com/grok-bot/team-bots.md",
+    "html_url": "https://docs.grok.com/grok-bot/team-bots",
+    "route": "grok-bot/team-bots",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
+    "title": "Everywhere you work \u2014 Team Bots \u2014 Create and share a Team Bot",
+    "md_url": "https://docs.grok.com/grok-bot/create-a-team-bot.md",
+    "html_url": "https://docs.grok.com/grok-bot/create-a-team-bot",
+    "route": "grok-bot/create-a-team-bot",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
+    "title": "Everywhere you work \u2014 Microsoft Teams",
+    "md_url": "https://docs.grok.com/grok-bot/microsoft-teams.md",
+    "html_url": "https://docs.grok.com/grok-bot/microsoft-teams",
+    "route": "grok-bot/microsoft-teams",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
+    "title": "Everywhere you work \u2014 Meetings",
+    "md_url": "https://docs.grok.com/grok-bot/meetings.md",
+    "html_url": "https://docs.grok.com/grok-bot/meetings",
+    "route": "grok-bot/meetings",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
+    "title": "Everywhere you work \u2014 Tag @bot on X",
     "md_url": "https://docs.grok.com/grok-bot/tag-on-x.md",
     "html_url": "https://docs.grok.com/grok-bot/tag-on-x",
     "route": "grok-bot/tag-on-x",
@@ -409,7 +401,15 @@
   },
   {
     "group": "Grok Bot",
-    "title": "Teams and enterprises",
+    "title": "Everywhere you work \u2014 Grok Bot for mobile",
+    "md_url": "https://docs.grok.com/grok-bot/mobile.md",
+    "html_url": "https://docs.grok.com/grok-bot/mobile",
+    "route": "grok-bot/mobile",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
+    "title": "Teams and enterprises \u2014 Admin overview",
     "md_url": "https://docs.grok.com/grok-bot/teams-and-enterprises.md",
     "html_url": "https://docs.grok.com/grok-bot/teams-and-enterprises",
     "route": "grok-bot/teams-and-enterprises",
@@ -433,42 +433,10 @@
   },
   {
     "group": "Grok Bot",
-    "title": "Teams and enterprises \u2014 Okta Verify and FastPass",
-    "md_url": "https://docs.grok.com/grok-bot/okta-fastpass.md",
-    "html_url": "https://docs.grok.com/grok-bot/okta-fastpass",
-    "route": "grok-bot/okta-fastpass",
-    "kind": "doc"
-  },
-  {
-    "group": "Grok Bot",
-    "title": "Teams and enterprises \u2014 Private networks",
-    "md_url": "https://docs.grok.com/grok-bot/private-networks.md",
-    "html_url": "https://docs.grok.com/grok-bot/private-networks",
-    "route": "grok-bot/private-networks",
-    "kind": "doc"
-  },
-  {
-    "group": "Grok Bot",
-    "title": "Teams and enterprises \u2014 TLS-inspecting proxies",
-    "md_url": "https://docs.grok.com/grok-bot/proxies.md",
-    "html_url": "https://docs.grok.com/grok-bot/proxies",
-    "route": "grok-bot/proxies",
-    "kind": "doc"
-  },
-  {
-    "group": "Grok Bot",
     "title": "Teams and enterprises \u2014 Manage computers",
     "md_url": "https://docs.grok.com/grok-bot/computers.md",
     "html_url": "https://docs.grok.com/grok-bot/computers",
     "route": "grok-bot/computers",
-    "kind": "doc"
-  },
-  {
-    "group": "Grok Bot",
-    "title": "Teams and enterprises \u2014 Inference hooks",
-    "md_url": "https://docs.grok.com/grok-bot/inference-hooks.md",
-    "html_url": "https://docs.grok.com/grok-bot/inference-hooks",
-    "route": "grok-bot/inference-hooks",
     "kind": "doc"
   },
   {
@@ -481,15 +449,111 @@
   },
   {
     "group": "Grok Bot",
-    "title": "Teams and enterprises \u2014 Security FAQ",
-    "md_url": "https://docs.grok.com/grok-bot/security-faq.md",
-    "html_url": "https://docs.grok.com/grok-bot/security-faq",
-    "route": "grok-bot/security-faq",
+    "title": "Teams and enterprises \u2014 Security \u2014 Network and connectivity",
+    "md_url": "https://docs.grok.com/grok-bot/security/network-and-connectivity.md",
+    "html_url": "https://docs.grok.com/grok-bot/security/network-and-connectivity",
+    "route": "grok-bot/security/network-and-connectivity",
     "kind": "doc"
   },
   {
     "group": "Grok Bot",
-    "title": "Reference",
+    "title": "Teams and enterprises \u2014 Security \u2014 Bot computers",
+    "md_url": "https://docs.grok.com/grok-bot/security/bot-computers.md",
+    "html_url": "https://docs.grok.com/grok-bot/security/bot-computers",
+    "route": "grok-bot/security/bot-computers",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
+    "title": "Teams and enterprises \u2014 Security \u2014 Data and privacy",
+    "md_url": "https://docs.grok.com/grok-bot/security/data-and-privacy.md",
+    "html_url": "https://docs.grok.com/grok-bot/security/data-and-privacy",
+    "route": "grok-bot/security/data-and-privacy",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
+    "title": "Teams and enterprises \u2014 Security \u2014 Approvals and auto-review",
+    "md_url": "https://docs.grok.com/grok-bot/security/approvals-and-auto-review.md",
+    "html_url": "https://docs.grok.com/grok-bot/security/approvals-and-auto-review",
+    "route": "grok-bot/security/approvals-and-auto-review",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
+    "title": "Teams and enterprises \u2014 Security \u2014 Logging and audit",
+    "md_url": "https://docs.grok.com/grok-bot/security/logging-and-audit.md",
+    "html_url": "https://docs.grok.com/grok-bot/security/logging-and-audit",
+    "route": "grok-bot/security/logging-and-audit",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
+    "title": "Teams and enterprises \u2014 Security \u2014 Recommended configuration",
+    "md_url": "https://docs.grok.com/grok-bot/security/recommended-configuration.md",
+    "html_url": "https://docs.grok.com/grok-bot/security/recommended-configuration",
+    "route": "grok-bot/security/recommended-configuration",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
+    "title": "Teams and enterprises \u2014 Security \u2014 Inference hooks",
+    "md_url": "https://docs.grok.com/grok-bot/inference-hooks.md",
+    "html_url": "https://docs.grok.com/grok-bot/inference-hooks",
+    "route": "grok-bot/inference-hooks",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
+    "title": "Teams and enterprises \u2014 Security \u2014 Private networks",
+    "md_url": "https://docs.grok.com/grok-bot/private-networks.md",
+    "html_url": "https://docs.grok.com/grok-bot/private-networks",
+    "route": "grok-bot/private-networks",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
+    "title": "Teams and enterprises \u2014 Security \u2014 TLS-inspecting proxies",
+    "md_url": "https://docs.grok.com/grok-bot/proxies.md",
+    "html_url": "https://docs.grok.com/grok-bot/proxies",
+    "route": "grok-bot/proxies",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
+    "title": "Teams and enterprises \u2014 Security \u2014 Okta Verify and FastPass",
+    "md_url": "https://docs.grok.com/grok-bot/okta-fastpass.md",
+    "html_url": "https://docs.grok.com/grok-bot/okta-fastpass",
+    "route": "grok-bot/okta-fastpass",
+    "kind": "doc"
+  },
+  {
+    "group": "X Subscription",
+    "title": "Plans \u2014 Grok Bot on The X Subscription",
+    "md_url": "https://docs.grok.com/x-subscription/grok-bot.md",
+    "html_url": "https://docs.grok.com/x-subscription/grok-bot",
+    "route": "x-subscription/grok-bot",
+    "kind": "doc"
+  },
+  {
+    "group": "X Subscription",
+    "title": "Plans \u2014 Grok Bot sign-in",
+    "md_url": "https://docs.grok.com/x-subscription/grok-bot-sign-in.md",
+    "html_url": "https://docs.grok.com/x-subscription/grok-bot-sign-in",
+    "route": "x-subscription/grok-bot-sign-in",
+    "kind": "doc"
+  },
+  {
+    "group": "X Subscription",
+    "title": "Plans \u2014 Refer friends",
+    "md_url": "https://docs.grok.com/x-subscription/referral-program.md",
+    "html_url": "https://docs.grok.com/x-subscription/referral-program",
+    "route": "x-subscription/referral-program",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
+    "title": "Reference and help \u2014 Settings and notifications",
     "md_url": "https://docs.grok.com/grok-bot/settings-and-notifications.md",
     "html_url": "https://docs.grok.com/grok-bot/settings-and-notifications",
     "route": "grok-bot/settings-and-notifications",
@@ -497,7 +561,7 @@
   },
   {
     "group": "Grok Bot",
-    "title": "Reference \u2014 Routine triggers",
+    "title": "Reference and help \u2014 Routine triggers",
     "md_url": "https://docs.grok.com/grok-bot/routine-triggers.md",
     "html_url": "https://docs.grok.com/grok-bot/routine-triggers",
     "route": "grok-bot/routine-triggers",
@@ -505,7 +569,7 @@
   },
   {
     "group": "Grok Bot",
-    "title": "Reference \u2014 MCP support",
+    "title": "Reference and help \u2014 MCP support",
     "md_url": "https://docs.grok.com/grok-bot/mcp.md",
     "html_url": "https://docs.grok.com/grok-bot/mcp",
     "route": "grok-bot/mcp",
@@ -513,7 +577,7 @@
   },
   {
     "group": "Grok Bot",
-    "title": "Reference \u2014 Deep links",
+    "title": "Reference and help \u2014 Deep links",
     "md_url": "https://docs.grok.com/grok-bot/deep-links.md",
     "html_url": "https://docs.grok.com/grok-bot/deep-links",
     "route": "grok-bot/deep-links",
@@ -521,7 +585,7 @@
   },
   {
     "group": "Grok Bot",
-    "title": "Reference \u2014 Troubleshooting",
+    "title": "Reference and help \u2014 Troubleshooting",
     "md_url": "https://docs.grok.com/grok-bot/troubleshooting.md",
     "html_url": "https://docs.grok.com/grok-bot/troubleshooting",
     "route": "grok-bot/troubleshooting",
@@ -529,7 +593,7 @@
   },
   {
     "group": "Grok Bot",
-    "title": "Reference \u2014 FAQ",
+    "title": "Reference and help \u2014 FAQ",
     "md_url": "https://docs.grok.com/grok-bot/faq.md",
     "html_url": "https://docs.grok.com/grok-bot/faq",
     "route": "grok-bot/faq",
@@ -537,7 +601,7 @@
   },
   {
     "group": "Grok",
-    "title": "Get Started",
+    "title": "Get started \u2014 Welcome",
     "md_url": "https://docs.grok.com/grok/overview.md",
     "html_url": "https://docs.grok.com/grok/overview",
     "route": "grok/overview",
@@ -545,7 +609,7 @@
   },
   {
     "group": "Grok",
-    "title": "Help & FAQ",
+    "title": "Get started \u2014 FAQ",
     "md_url": "https://docs.grok.com/grok/faq.md",
     "html_url": "https://docs.grok.com/grok/faq",
     "route": "grok/faq",
@@ -553,7 +617,7 @@
   },
   {
     "group": "Grok",
-    "title": "Connectors",
+    "title": "Connectors \u2014 Overview",
     "md_url": "https://docs.grok.com/grok/connectors.md",
     "html_url": "https://docs.grok.com/grok/connectors",
     "route": "grok/connectors",
@@ -569,7 +633,7 @@
   },
   {
     "group": "Grok",
-    "title": "Connectors \u2014 Gmail & Google Calendar",
+    "title": "Connectors \u2014 Gmail and Google Calendar",
     "md_url": "https://docs.grok.com/grok/connectors/gmail-google-calendar.md",
     "html_url": "https://docs.grok.com/grok/connectors/gmail-google-calendar",
     "route": "grok/connectors/gmail-google-calendar",
@@ -577,7 +641,7 @@
   },
   {
     "group": "Grok",
-    "title": "Connectors \u2014 Outlook Mail & Calendar",
+    "title": "Connectors \u2014 Outlook Mail and Calendar",
     "md_url": "https://docs.grok.com/grok/connectors/outlook.md",
     "html_url": "https://docs.grok.com/grok/connectors/outlook",
     "route": "grok/connectors/outlook",
@@ -617,7 +681,7 @@
   },
   {
     "group": "Grok",
-    "title": "Connectors \u2014 Custom MCP Tunneling",
+    "title": "Connectors \u2014 Custom MCP tunneling",
     "md_url": "https://docs.grok.com/grok/connectors/custom-mcp-tunneling.md",
     "html_url": "https://docs.grok.com/grok/connectors/custom-mcp-tunneling",
     "route": "grok/connectors/custom-mcp-tunneling",
@@ -625,7 +689,7 @@
   },
   {
     "group": "Grok",
-    "title": "Business & Enterprise",
+    "title": "Business and Enterprise \u2014 Business user guide",
     "md_url": "https://docs.grok.com/grok/user-guide.md",
     "html_url": "https://docs.grok.com/grok/user-guide",
     "route": "grok/user-guide",
@@ -633,7 +697,7 @@
   },
   {
     "group": "Grok",
-    "title": "Business & Enterprise \u2014 License & User Management",
+    "title": "Business and Enterprise \u2014 Licenses and users",
     "md_url": "https://docs.grok.com/grok/management.md",
     "html_url": "https://docs.grok.com/grok/management",
     "route": "grok/management",
@@ -641,7 +705,7 @@
   },
   {
     "group": "Grok",
-    "title": "Business & Enterprise \u2014 Connector Management",
+    "title": "Business and Enterprise \u2014 Connector management",
     "md_url": "https://docs.grok.com/grok/connector-management.md",
     "html_url": "https://docs.grok.com/grok/connector-management",
     "route": "grok/connector-management",
@@ -649,7 +713,7 @@
   },
   {
     "group": "Grok",
-    "title": "Business & Enterprise \u2014 Organization Management",
+    "title": "Business and Enterprise \u2014 Organization management",
     "md_url": "https://docs.grok.com/grok/organization.md",
     "html_url": "https://docs.grok.com/grok/organization",
     "route": "grok/organization",
@@ -657,7 +721,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Get Started",
+    "title": "About the subscription \u2014 Overview",
     "md_url": "https://docs.grok.com/x-subscription/overview.md",
     "html_url": "https://docs.grok.com/x-subscription/overview",
     "route": "x-subscription/overview",
@@ -665,7 +729,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Get Started \u2014 Do I have to switch?",
+    "title": "About the subscription \u2014 Do I have to switch?",
     "md_url": "https://docs.grok.com/x-subscription/do-i-have-to-switch.md",
     "html_url": "https://docs.grok.com/x-subscription/do-i-have-to-switch",
     "route": "x-subscription/do-i-have-to-switch",
@@ -673,7 +737,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Get Started \u2014 Who can combine accounts?",
+    "title": "About the subscription \u2014 Eligibility",
     "md_url": "https://docs.grok.com/x-subscription/eligibility.md",
     "html_url": "https://docs.grok.com/x-subscription/eligibility",
     "route": "x-subscription/eligibility",
@@ -681,7 +745,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Get Started \u2014 How to unify accounts",
+    "title": "About the subscription \u2014 Unify your accounts",
     "md_url": "https://docs.grok.com/x-subscription/unify-accounts.md",
     "html_url": "https://docs.grok.com/x-subscription/unify-accounts",
     "route": "x-subscription/unify-accounts",
@@ -689,7 +753,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Get Started \u2014 I have more than one Cursor account",
+    "title": "About the subscription \u2014 Several Grok Build accounts",
     "md_url": "https://docs.grok.com/x-subscription/multiple-cursor-accounts.md",
     "html_url": "https://docs.grok.com/x-subscription/multiple-cursor-accounts",
     "route": "x-subscription/multiple-cursor-accounts",
@@ -697,7 +761,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Get Started \u2014 X Premium customers",
+    "title": "About the subscription \u2014 X Premium customers",
     "md_url": "https://docs.grok.com/x-subscription/x-premium.md",
     "html_url": "https://docs.grok.com/x-subscription/x-premium",
     "route": "x-subscription/x-premium",
@@ -705,7 +769,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Get Started \u2014 Enterprise account unification",
+    "title": "About the subscription \u2014 Enterprise unification",
     "md_url": "https://docs.grok.com/x-subscription/enterprise.md",
     "html_url": "https://docs.grok.com/x-subscription/enterprise",
     "route": "x-subscription/enterprise",
@@ -713,7 +777,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Plans and usage",
+    "title": "Plans and usage \u2014 Pricing",
     "md_url": "https://docs.grok.com/x-subscription/pricing.md",
     "html_url": "https://docs.grok.com/x-subscription/pricing",
     "route": "x-subscription/pricing",
@@ -729,7 +793,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Plans and usage \u2014 Extra usage credits and top-ups",
+    "title": "Plans and usage \u2014 Extra usage and top-ups",
     "md_url": "https://docs.grok.com/x-subscription/extra-usage.md",
     "html_url": "https://docs.grok.com/x-subscription/extra-usage",
     "route": "x-subscription/extra-usage",
@@ -737,7 +801,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Plans and usage \u2014 Prepaid balance and automatic top-ups",
+    "title": "Plans and usage \u2014 Prepaid balance",
     "md_url": "https://docs.grok.com/x-subscription/prepaid-balance.md",
     "html_url": "https://docs.grok.com/x-subscription/prepaid-balance",
     "route": "x-subscription/prepaid-balance",
@@ -753,7 +817,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Plans and usage \u2014 Grok Build Token Rate",
+    "title": "Plans and usage \u2014 Grok Build token rate",
     "md_url": "https://docs.grok.com/x-subscription/cursor-token-rate.md",
     "html_url": "https://docs.grok.com/x-subscription/cursor-token-rate",
     "route": "x-subscription/cursor-token-rate",
@@ -761,7 +825,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Manage your subscription",
+    "title": "Manage your plan \u2014 Managing your subscription",
     "md_url": "https://docs.grok.com/x-subscription/manage.md",
     "html_url": "https://docs.grok.com/x-subscription/manage",
     "route": "x-subscription/manage",
@@ -769,7 +833,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Manage your subscription \u2014 Upgrade or downgrade",
+    "title": "Manage your plan \u2014 Upgrade or downgrade",
     "md_url": "https://docs.grok.com/x-subscription/upgrade-or-downgrade.md",
     "html_url": "https://docs.grok.com/x-subscription/upgrade-or-downgrade",
     "route": "x-subscription/upgrade-or-downgrade",
@@ -777,7 +841,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Manage your subscription \u2014 Team plans, seats, and invites",
+    "title": "Manage your plan \u2014 Team plans and seats",
     "md_url": "https://docs.grok.com/x-subscription/team-plans.md",
     "html_url": "https://docs.grok.com/x-subscription/team-plans",
     "route": "x-subscription/team-plans",
@@ -785,7 +849,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Manage your subscription \u2014 Payment methods",
+    "title": "Manage your plan \u2014 Payment methods",
     "md_url": "https://docs.grok.com/x-subscription/payment-methods.md",
     "html_url": "https://docs.grok.com/x-subscription/payment-methods",
     "route": "x-subscription/payment-methods",
@@ -793,7 +857,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Manage your subscription \u2014 Invoices & Refunds",
+    "title": "Manage your plan \u2014 Invoices and refunds",
     "md_url": "https://docs.grok.com/x-subscription/invoices-and-refunds.md",
     "html_url": "https://docs.grok.com/x-subscription/invoices-and-refunds",
     "route": "x-subscription/invoices-and-refunds",
@@ -801,7 +865,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Manage your subscription \u2014 Cancel your subscription",
+    "title": "Manage your plan \u2014 Cancel",
     "md_url": "https://docs.grok.com/x-subscription/cancel.md",
     "html_url": "https://docs.grok.com/x-subscription/cancel",
     "route": "x-subscription/cancel",
@@ -809,7 +873,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Manage your subscription \u2014 App Store subscriptions",
+    "title": "Manage your plan \u2014 App Store",
     "md_url": "https://docs.grok.com/x-subscription/app-store.md",
     "html_url": "https://docs.grok.com/x-subscription/app-store",
     "route": "x-subscription/app-store",
@@ -817,7 +881,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Manage your subscription \u2014 Google Play subscriptions",
+    "title": "Manage your plan \u2014 Google Play",
     "md_url": "https://docs.grok.com/x-subscription/google-play.md",
     "html_url": "https://docs.grok.com/x-subscription/google-play",
     "route": "x-subscription/google-play",
@@ -825,7 +889,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Sign-in",
+    "title": "Sign-in and help \u2014 The new sign-in",
     "md_url": "https://docs.grok.com/x-subscription/sign-in.md",
     "html_url": "https://docs.grok.com/x-subscription/sign-in",
     "route": "x-subscription/sign-in",
@@ -833,7 +897,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Sign-in \u2014 Sign-in domains",
+    "title": "Sign-in and help \u2014 Sign-in domains",
     "md_url": "https://docs.grok.com/x-subscription/sign-in-domains.md",
     "html_url": "https://docs.grok.com/x-subscription/sign-in-domains",
     "route": "x-subscription/sign-in-domains",
@@ -841,31 +905,7 @@
   },
   {
     "group": "X Subscription",
-    "title": "Grok Bot",
-    "md_url": "https://docs.grok.com/x-subscription/grok-bot.md",
-    "html_url": "https://docs.grok.com/x-subscription/grok-bot",
-    "route": "x-subscription/grok-bot",
-    "kind": "doc"
-  },
-  {
-    "group": "X Subscription",
-    "title": "Grok Bot \u2014 Grok Bot sign-in",
-    "md_url": "https://docs.grok.com/x-subscription/grok-bot-sign-in.md",
-    "html_url": "https://docs.grok.com/x-subscription/grok-bot-sign-in",
-    "route": "x-subscription/grok-bot-sign-in",
-    "kind": "doc"
-  },
-  {
-    "group": "X Subscription",
-    "title": "Grok Bot \u2014 Refer friends to Grok Bot",
-    "md_url": "https://docs.grok.com/x-subscription/referral-program.md",
-    "html_url": "https://docs.grok.com/x-subscription/referral-program",
-    "route": "x-subscription/referral-program",
-    "kind": "doc"
-  },
-  {
-    "group": "X Subscription",
-    "title": "Help",
+    "title": "Sign-in and help \u2014 FAQ",
     "md_url": "https://docs.grok.com/x-subscription/faq.md",
     "html_url": "https://docs.grok.com/x-subscription/faq",
     "route": "x-subscription/faq",
@@ -1317,6 +1357,54 @@
     "md_url": "https://grok.com/guides/bot/how-to-use-ai-for-sales-prospecting-to-scale-gtm-outbound",
     "html_url": "https://grok.com/guides/bot/how-to-use-ai-for-sales-prospecting-to-scale-gtm-outbound",
     "route": "bot-guides/how-to-use-ai-for-sales-prospecting-to-scale-gtm-outbound",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "ai sales email automation",
+    "md_url": "https://grok.com/guides/bot/ai-sales-email-automation",
+    "html_url": "https://grok.com/guides/bot/ai-sales-email-automation",
+    "route": "bot-guides/ai-sales-email-automation",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "scale outbound prospecting",
+    "md_url": "https://grok.com/guides/bot/scale-outbound-prospecting",
+    "html_url": "https://grok.com/guides/bot/scale-outbound-prospecting",
+    "route": "bot-guides/scale-outbound-prospecting",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "ai lead enrichment",
+    "md_url": "https://grok.com/guides/bot/ai-lead-enrichment",
+    "html_url": "https://grok.com/guides/bot/ai-lead-enrichment",
+    "route": "bot-guides/ai-lead-enrichment",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "ai sdr agent templates",
+    "md_url": "https://grok.com/guides/bot/ai-sdr-agent-templates",
+    "html_url": "https://grok.com/guides/bot/ai-sdr-agent-templates",
+    "route": "bot-guides/ai-sdr-agent-templates",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "ai buying signals outbound",
+    "md_url": "https://grok.com/guides/bot/ai-buying-signals-outbound",
+    "html_url": "https://grok.com/guides/bot/ai-buying-signals-outbound",
+    "route": "bot-guides/ai-buying-signals-outbound",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "account research team for sales reps",
+    "md_url": "https://grok.com/guides/bot/account-research-team-for-sales-reps",
+    "html_url": "https://grok.com/guides/bot/account-research-team-for-sales-reps",
+    "route": "bot-guides/account-research-team-for-sales-reps",
     "kind": "doc"
   },
   {
@@ -3085,6 +3173,22 @@
     "md_url": "https://grok.com/news/post-quantum-migration-with-grok-build",
     "html_url": "https://grok.com/news/post-quantum-migration-with-grok-build",
     "route": "news/post-quantum-migration-with-grok-build",
+    "kind": "blog"
+  },
+  {
+    "group": "News",
+    "title": "the total economic impact of grok build",
+    "md_url": "https://grok.com/news/the-total-economic-impact-of-grok-build",
+    "html_url": "https://grok.com/news/the-total-economic-impact-of-grok-build",
+    "route": "news/the-total-economic-impact-of-grok-build",
+    "kind": "blog"
+  },
+  {
+    "group": "News",
+    "title": "idc marketscape leader agentic coding software engineering technologies",
+    "md_url": "https://grok.com/news/idc-marketscape-leader-agentic-coding-software-engineering-technologies",
+    "html_url": "https://grok.com/news/idc-marketscape-leader-agentic-coding-software-engineering-technologies",
+    "route": "news/idc-marketscape-leader-agentic-coding-software-engineering-technologies",
     "kind": "blog"
   },
   {

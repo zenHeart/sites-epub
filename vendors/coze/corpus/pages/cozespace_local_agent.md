@@ -2,41 +2,41 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-如果你已经可以在本地终端中使用 Claude Code、Codex CLI、OpenClaw 或 Hermes，就可以将它**接入扣子**，用扣子进行对话管理和操作。
+如果你已经可以在本地终端中使用 Claude Code、Codex CLI、OpenClaw 或 Hermes，就可以将它**接入 TRAE 轻量版**，用 TRAE 轻量版进行对话管理和操作。
 
-扣子只提供对话入口，Agent 本身仍运行在你自己电脑上，不会迁移到云端。
+TRAE 轻量版只提供对话入口，Agent 本身仍运行在你自己电脑上，不会迁移到云端。
 
 ## 什么是本地 Agent {#6883322d}
 
-在扣子上创建本地 Agent，可以将你电脑上已经安装的 Agent 接入扣子，包括 Claude Code、Codex CLI、Hermes、基于 OpenClaw 开源框架的各类 Agent。接入后，你可以在扣子中直接和它对话，让它处理本机文件、操作本机软件，或读取、修改和运行本地代码项目。
+在 TRAE 轻量版上创建本地 Agent，可以将你电脑上已经安装的 Agent 接入 TRAE 轻量版，包括 Claude Code、Codex CLI、Hermes、基于 OpenClaw 开源框架的各类 Agent。接入后，你可以在 TRAE 轻量版中直接和它对话，让它处理本机文件、操作本机软件，或读取、修改和运行本地代码项目。
 
-扣子提供对话入口和协作管理，实际任务仍由你电脑上的本地 Agent 执行。你的本地 Agent 不会被迁移到云端。
+TRAE 轻量版提供对话入口和协作管理，实际任务仍由你电脑上的本地 Agent 执行。你的本地 Agent 不会被迁移到云端。
 
 ## 接入后可以做什么？ {#f3e1e658}
 
-如果你已经在本地部署 Claude Code、Codex CLI、OpenClaw、Hermes，接入扣子后可以解锁两种新的使用方式：
+如果你已经在本地部署 Claude Code、Codex CLI、OpenClaw、Hermes，接入 TRAE 轻量版后可以解锁两种新的使用方式：
 
-* **随时随地操作本地 Agent**：原本这些 Agent 部署在本地终端，你需要在电脑前才能使用。接入扣子后，只要终端保持在线，你就可以通过手机给本地 Agent 下指令，在不方便打开电脑时也能推进工作。例如：
+* **随时随地操作本地 Agent**：原本这些 Agent 部署在本地终端，你需要在电脑前才能使用。接入 TRAE 轻量版后，只要终端保持在线，你就可以通过手机给本地 Agent 下指令，在不方便打开电脑时也能推进工作。例如：
    * 出门在外时，用手机让本地 Agent 查看电脑里的 Excel 文件，并帮你提取某个数据。
    * 在路上想到代码问题，让本地 Claude Code 查看本地仓库，定位可能原因。
    * 需要处理本机软件信息时，让本地 Agent 打开浏览器、飞书等应用，完成查询或操作。
 * **拉入项目，团队共同指挥本地 Agent**：将本地 Agent 添加到项目后，项目内所有成员均可 **@ 它下达指令**。例如：
-   * 开发者在本地通过 Claude Code 开发代码，那么将本地 Claude Code 拉入扣子项目后，产品经理等人员可以直接 @ 它询问开发进展。
+   * 开发者在本地通过 Claude Code 开发代码，那么将本地 Claude Code 拉入 TRAE 轻量版项目后，产品经理等人员可以直接 @ 它询问开发进展。
    * 一个 Agent 负责编写代码，另一个 Agent 负责审核代码。比如让本地 Codex CLI 完成实现，再让 Claude Code Agent 审查代码，并给出修改建议。
 
 ## 怎么接入 {#d27c5ca1}
 
-在扣子上接入本地 Agent，需要先让你的设备和扣子建立连接。接入本地 Agent 的核心是在你的电脑上安装并运行一个轻量程序 **coze-bridge**。它负责在扣子和你电脑上的本地 Agent 之间建立连接。coze-bridge 会识别你电脑上已安装并支持接入的 Agent，包括 OpenClaw、Claude Code、Codex CLI、Hermes。连接建立后，你在扣子中发送指令，本地 Agent 会在你的电脑上执行任务，并把结果通过扣子对话返回给你。
+在 TRAE 轻量版上接入本地 Agent，需要先让你的设备和 TRAE 轻量版建立连接。接入本地 Agent 的核心是在你的电脑上安装并运行一个轻量程序 **coze-bridge**。它负责在 TRAE 轻量版和你电脑上的本地 Agent 之间建立连接。coze-bridge 会识别你电脑上已安装并支持接入的 Agent，包括 OpenClaw、Claude Code、Codex CLI、Hermes。连接建立后，你在 TRAE 轻量版中发送指令，本地 Agent 会在你的电脑上执行任务，并把结果通过对话返回给你。
 
-本地终端对话和扣子中的对话属于不同的会话，对话内容不同步。
+本地终端对话和 TRAE 轻量版中的对话属于不同的会话，对话内容不同步。
 
 你可以通过如下两种方式接入：
 
-* **终端命令方式**：复制扣子页面提供的连接命令，在终端执行。
-* **桌面端方式**：下载扣子桌面端，在接入本地 Agent 时，桌面端会自动在本机执行连接指令。
+* **终端命令方式**：复制 TRAE 轻量版页面提供的连接命令，在终端执行。
+* **桌面端方式**：下载桌面端，在接入本地 Agent 时，桌面端会自动在本机执行连接指令。
 
 :::notice 注意
-* 为保证本地 Agent 正常在线，请在使用期间保持 coze-bridge 进程运行，并建议开启合盖不休眠。电脑关机、断网、进入休眠状态，或 coze-bridge 进程停止运行，本地 Agent 与扣子的连接会断开。
+* 为保证本地 Agent 正常在线，请在使用期间保持 coze-bridge 进程运行，并建议开启合盖不休眠。电脑关机、断网、进入休眠状态，或 coze-bridge 进程停止运行，本地 Agent 与 TRAE 轻量版的连接会断开。
 * 如果断开连接，你可以重新运行连接命令来恢复连接。具体操作，请参考[本地 Agent 连接掉线了，怎么处理？](/cozespace/coze_app_faq#eda5f9ac)。
 :::
 
@@ -50,12 +50,12 @@
 | Agent 设置  | 如果将本地 Agent 加入项目，相关配置仍需在 **Agent 设置**页面中完成；项目内不提供 Agent 设置入口。  |
 | 模型切换  | * 切换模型后，新模型仅对后续新建项目生效，已创建项目中的模型不会同步变更。 | \
 | | * 本地 Agent 执行任务过程中，不支持切换模型或运行策略。 | \
-| | * 模型和运行策略的可用范围、用量消耗及相关限制，以本地 Agent 对应服务方的规则为准。扣子仅提供配置入口。  |
-| 账号和服务方规则  | * 接入扣子本身不会出现 Claude 等账号封号风险，风险主要来自你本地配置的账号、Token、调用方式和使用强度。 | \
+| | * 模型和运行策略的可用范围、用量消耗及相关限制，以本地 Agent 对应服务方的规则为准。TRAE 轻量版仅提供配置入口。  |
+| 账号和服务方规则  | * 接入 TRAE 轻量版本身不会出现 Claude 等账号封号风险，风险主要来自你本地配置的账号、Token、调用方式和使用强度。 | \
 | | * 如果本地 Agent 继续使用 Claude、OpenAI、OpenClaw、Hermes 配置，需注意： | \
 | |    * 请求仍受原服务方条款、限流、计费和风控影响。 | \
 | |    * 多人共享个人账号、代跑账号、高频自动化、长期无人值守批量调用，可能增加风控风险。 | \
-| |    * 接入扣子不代表可以规避服务方限制，也不承诺降低封号风险。  |
+| |    * 接入 TRAE 轻量版不代表可以规避服务方限制，也不承诺降低封号风险。  |
 
 ## 套餐权益 {#f64b56c1}
 
@@ -83,48 +83,48 @@
 
 ::::tabs
 @tab 桌面端
-1. 在[扣子](https://www.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)的 **Agent 列表**中，单击➕ > **接入本地 Agent**。
-   ![Image=311x187](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/1e1ffde7dd0e4622a2c15328de017479~tplv-goo7wpa0wc-topic.webp)
+1. 在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)的 **Agent 列表**中，单击➕ > **接入本地 Agent**。
+   ![Image=311x187](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/d5fc4b1a53be58f7fce17f18044c46af.png)
 2. 系统自动执行连接操作。
-   ![Image=301x144](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/b3d82278c57849ab9ad0c0439e64221f~tplv-goo7wpa0wc-topic.webp)
+   ![Image=301x144](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/2dab6b1a7e4c044b72d34b359467dc45.png)
 3. 创建 Agent。
    连接成功后，页面将展示本地设备名称和 ID 等信息，你可以设置 Agent 名称，然后单击**创建 Agent**。
    ![Image=295x244](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/7a217282fa8741659df67a2298fb77f4~tplv-goo7wpa0wc-topic.webp)
 
 @tab 网页端
-1. 在[扣子](https://www.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)的 **Agent 列表**中，单击➕ > **接入本地 Agent**。
-   ![Image=311x187](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/1e1ffde7dd0e4622a2c15328de017479~tplv-goo7wpa0wc-topic.webp)
+1. 在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)的 **Agent 列表**中，单击➕ > **接入本地 Agent**。
+   ![Image=311x187](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/d5fc4b1a53be58f7fce17f18044c46af.png)
 2. 单击**复制命令**，复制系统生成的本地连接命令。
    命令中 token 有效期为 60 分钟，请复制后，在 60 分钟内执行命令，完成配对。超过有效期后，请重新生成连接命令。
-   ![Image=242x224](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/e5e5a47b570e47e2b4921f642c167cd3~tplv-goo7wpa0wc-topic.webp)
+   ![Image=242x224](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/12b8e8d6024d22ece0efe85ba4cf68ed.png)
 3. 打开本地终端，执行连接命令。
-   ![Image=408x128](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/5f2d1737767a4a7e9f6495b433115e89~tplv-goo7wpa0wc-topic.webp)
-   回显信息为 **`已配对连接完成，请返回到 coze 平台上点击 "我已执行"`**，则表示执行成功，本地已与扣子云端连接。
-4. 返回扣子，单击**已粘贴执行**，系统开始识别本地 Agent。
-   ![Image=276x259](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/fe5ed88c838944eb8c706693dc72d2f7~tplv-goo7wpa0wc-topic.webp)
+   ![Image=408x128](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/7cfa9905c200dd3b14d59a06feda7c38.png)
+   回显信息为 **`已配对连接完成，请返回到 coze 平台上点击 "我已执行"`**，则表示执行成功，本地已与 TRAE 轻量版云端连接。
+4. 返回 TRAE 轻量版，单击**已粘贴执行**，系统开始识别本地 Agent。
+   ![Image=276x259](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/8560b400801d59842faeae431908a9e0.png)
 5. 创建 Agent。
    识别成功后，你可以设置 Agent 名称，然后单击**创建 Agent**。
    ![Image=212x234](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/33e42d0cceba4f37a9756cbf7034392f~tplv-goo7wpa0wc-topic.webp)   
 
 
-创建完成后，你就可以在扣子中与该本地 Agent 对话。
+创建完成后，你就可以在 TRAE 轻量版中与该本地 Agent 对话。
 
-![Image=295x218](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/361b669d37dc46c7a3ef35a6cc384b1e~tplv-goo7wpa0wc-topic.webp)
+![Image=295x218](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/ba0dc2c198b9393323062aed737b1af4.png)
 
 @tab 移动端
-1. 在扣子 App 右上角，单击➕ > **新增 Agent**。
+1. 在 TRAE 轻量版 App 右上角，单击➕ > **新增 Agent**。
 2. 在**新建 Agent** 面板中，单击**接入本地 Agent**。
 3. 单击**复制命令**，复制系统生成的本地连接命令。
    命令中 token 有效期为 60 分钟，请复制后，在 60 分钟内执行命令，完成配对。超过有效期后，请重新生成连接命令。
-   ![Image=125x241](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/5a65d56552414c83a911b53bcec88a7c~tplv-goo7wpa0wc-topic.webp)
+   ![Image=125x241](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/2879b26928781ad94b1c639f734c7bde.png)
 4. 打开本地终端，执行连接命令。
-   ![Image=296x93](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/29749465a8324636a1db2c4f54ba0a5c~tplv-goo7wpa0wc-topic.webp)
-   回显信息为 **`已配对连接完成，请返回到 coze 平台上点击 "我已执行"`**，则表示执行成功，本地已与扣子云端连接。
-5. 返回扣子，单击**已粘贴执行**，系统开始识别本地 Agent。
-   ![Image=120x244](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/6b50788cc41249acb2c557a46c6daede~tplv-goo7wpa0wc-topic.webp)
+   ![Image=296x93](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/3446410225f170563fd22fe3a607954a.png)
+   回显信息为 **`已配对连接完成，请返回到 coze 平台上点击 "我已执行"`**，则表示执行成功，本地已与 TRAE 轻量版云端连接。
+5. 返回 TRAE 轻量版，单击**已粘贴执行**，系统开始识别本地 Agent。
+   ![Image=120x244](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/f5151cd5427dbc78dd218100a2457b08.png)
 6. 创建 Agent。
-   识别成功后，你可以设置 Agent 名称，然后单击**创建 Agent**。创建完成后，你就可以在扣子中与该本地 Agent 对话。
-   ![Image=242x244](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/e9773ee4c3b543769406927f3a259179~tplv-goo7wpa0wc-topic.webp)
+   识别成功后，你可以设置 Agent 名称，然后单击**创建 Agent**。创建完成后，你就可以在 TRAE 轻量版中与该本地 Agent 对话。
+   ![Image=242x244](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/bb193e31d5f3053d7b8a882775e53343.png)
 ::::
 
 ## 选择授权模式 {#hnlG19NC1}
@@ -164,11 +164,11 @@ Codex CLI、Claude Code 和 Hermes 框架的授权模式说明如下，OpenClaw 
 
 ## 简单使用 {#ec060ee4}
 
-接入本地 Agent 后，你可以直接在扣子中使用对应的本地 Agent，并用自然语言描述你想完成的任务。
+接入本地 Agent 后，你可以直接在 TRAE 轻量版中使用对应的本地 Agent，并用自然语言描述你想完成的任务。
 
 ### 团队共用 Claude {#726526a0}
 
-在扣子项目中，所有成员可以共用一个本地 Claude，协助完成任务。例如开发者在本地通过 Claude Code 开发代码，那么将本地 Claude Code 拉入扣子项目后，产品经理、测试、运营等其他成员，可以直接在项目会话里 **@ 它**，询问开发进展、了解功能状态。
+在 TRAE 轻量版项目中，所有成员可以共用一个本地 Claude，协助完成任务。例如开发者在本地通过 Claude Code 开发代码，那么将本地 Claude Code 拉入 TRAE 轻量版项目后，产品经理、测试、运营等其他成员，可以直接在项目会话里 **@ 它**，询问开发进展、了解功能状态。
 
 示例指令
 
@@ -180,9 +180,9 @@ Codex CLI、Claude Code 和 Hermes 框架的授权模式说明如下，OpenClaw 
 
 ### 远程任务 {#60f35f8c}
 
-当你不在电脑旁边，但需要使用本地 Claude Agent 帮你生成图片时，可以通过扣子远程下达指令。只要本地终端保持在线，本地 Claude Agent 就可以继续在你的电脑环境中执行任务。
+当你不在电脑旁边，但需要使用本地 Claude Agent 帮你生成图片时，可以通过 TRAE 轻量版远程下达指令。只要本地终端保持在线，本地 Claude Agent 就可以继续在你的电脑环境中执行任务。
 
-例如，你在手机上想到一张运营配图创意，可以直接在扣子里 @ 本地 Claude Agent，让它根据你的描述生成图片，而不需要回到电脑前操作。
+例如，你在手机上想到一张运营配图创意，可以直接在 TRAE 轻量版里 @ 本地 Claude Agent，让它根据你的描述生成图片，而不需要回到电脑前操作。
 
 ```Plain Text
 请帮我生成一张小红书封面图，主题是“春季护肤新品”，风格清新明亮，画面中包含护肤品、花朵和浅色背景。帮忙发送到群里。

@@ -2,14 +2,14 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-在扣子里，你可以通过两种方式与 Agent 对话：
+在 TRAE 轻量版里，你可以通过两种方式与 Agent 对话：
 
 * 直接与 Agent 对话
 * 创建项目，在项目中与 Agent 对话
 
 如果你只是想完成一个独立的小任务，可以打开一个 Agent，直接对话。比如写一段内容、总结一份材料、做一个 PPT，这类任务通常不需要依赖项目上下文。
 
-当一个任务需要持续推进、依赖相同的文件和素材、产生多个结果，或需要多个 Agent 和成员一起参与时，你可以创建项目。项目是扣子中围绕特定话题、目标或任务创建的协作场景。它可以把同一件事相关的对话、文件、成员、Agent 和产出放在一起，让你围绕同一个目标持续推进。
+当一个任务需要持续推进、依赖相同的文件和素材、产生多个结果，或需要多个 Agent 和成员一起参与时，你可以创建项目。项目是 TRAE 轻量版中围绕特定话题、目标或任务创建的协作场景。它可以把同一件事相关的对话、文件、成员、Agent 和产出放在一起，让你围绕同一个目标持续推进。
 
 ## 项目能做什么 {#4966431d}
 
@@ -41,7 +41,7 @@
 
 ### 使用本地工作目录 {#hxOzDpqpL}
 
-扣子项目默认使用云盘文件夹作为工作目录，用来存放项目中的资料、文件和生成产物。现在，在桌面端创建项目时也支持选择你电脑上的本地目录作为工作目录。选择本地目录后，项目里的 Agent 可以围绕这个目录读取、分析、编辑文件，并将生成结果保存到这个目录中，无需先把文件上传到云端。
+TRAE 轻量版项目默认使用云盘文件夹作为工作目录，用来存放项目中的资料、文件和生成产物。现在，在桌面端创建项目时也支持选择你电脑上的本地目录作为工作目录。选择本地目录后，项目里的 Agent 可以围绕这个目录读取、分析、编辑文件，并将生成结果保存到这个目录中，无需先把文件上传到云端。
 
 例如运营人员在电脑上保存了一些运营数据，比如用户分层、活动转化、渠道投放、订单明细等。你可以在创建项目时选择这些数据所在的本地目录作为工作目录，让 Agent 基于本地工作目录分析数据，并基于分析结果生成运营活动方案。
 
@@ -71,15 +71,15 @@
 
 ::::tabs
 @tab 网页端、桌面端
-1. 在[扣子](https://www.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)的项目区域，单击加号（+）。
+1. 在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)的项目区域，单击加号（+）。
 2. 填写项目名称，设置工作目录，单击**创建 Agent**。
    你可以选择已有的云盘文件夹，也可以新建一个。如果不手动选择，系统会自动生成一个工作目录。
-   ![Image=314x190](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/071b28d37df14632b67b51c2e598974b~tplv-goo7wpa0wc-topic.webp)
+   ![Image=314x190](https://lf3-static.bytednsdoc.com/obj/eden-cn/202eh7uhbenupqvhpe/topic-docs/2026-12/trae-lite-logo-20261211/c6e5b0a0e2be628c.png)
 3. 选择你想对话的 Agent。
-   ![Image=316x190](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/5dedb6a5bede4495b622f41f988d2e03~tplv-goo7wpa0wc-topic.webp)
+   ![Image=316x190](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/4332225f8b101830c75312f94448c02c.png)
 
 @tab 移动端
-1. 打开扣子 App。
+1. 打开 TRAE 轻量版 App。
 2. 在首页右上角单击加号（+）。
 3. 选择**新建项目**。
 4. 填写项目名称，设置工作目录，单击**完成**。
@@ -93,10 +93,10 @@
 @tab 桌面端、网页端
 在**项目**区域中，找到目标项目，单击 **➕**，输入子对话要处理的任务，并选择要使用的 Agent，即可创建一个子对话。
 
-![Image=544x218](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/4ec312244e444fb2b6737b9a8268dec2~tplv-goo7wpa0wc-topic.webp)
+![Image=544x218](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/4480980b2e5a1e690823db784601e7ea.png)
 
 @tab 移动端
-1. 在扣子 App 中，打开一个项目。
+1. 在 TRAE 轻量版 App 中，打开一个项目。
 2. 在项目右上角，单击...，然后单击**新建对话**。
 3. 在新对话中，输入子对话要处理的任务，并选择要使用的 Agent。
 ::::
@@ -124,12 +124,12 @@
 
 ::::tabs
 @tab 桌面端、网页端
-在扣子导航栏的顶部，单击**搜索**，可以搜索所有项目或子对话。
+在 TRAE 轻量版导航栏的顶部，单击**搜索**，可以搜索所有项目或子对话。
 
-![Image=311x194](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/8c622776f0e64698849a1846544125d0~tplv-goo7wpa0wc-topic.webp)
+![Image=311x194](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/a72d6338a30e786f3d54b9f0ace13387.png)
 
 @tab 移动端
-在扣子 App 首页的顶部，单击**搜索**，可以搜索所有项目或子对话。
+在 TRAE 轻量版 App 首页的顶部，单击**搜索**，可以搜索所有项目或子对话。
 ::::
 
 ## 删除项目 {#c1365f5a}

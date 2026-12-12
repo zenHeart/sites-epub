@@ -2,7 +2,7 @@
 > Fetch the complete documentation index at: https://docs.coze.cn/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-技能可以将过去分散在提示词、代码片段或零散文档中的隐性知识，显性化、结构化地组织起来，让 AI Agent 按需、稳定地执行专业任务。你可以将技能看做是新员工的入职材料，将积累的工作经验和最佳实践打包为技能包，让扣子 AI 成为你专业领域的专家。
+技能可以将过去分散在提示词、代码片段或零散文档中的隐性知识，显性化、结构化地组织起来，让 AI Agent 按需、稳定地执行专业任务。你可以将技能看做是新员工的入职材料，将积累的工作经验和最佳实践打包为技能包，让 TRAE 轻量版 AI 成为你专业领域的专家。
 
 不同于一次性的提示词（Prompt），技能是可保存、复用、优化的任务解决方案，让 AI **从理解你的指令**，**变成掌握你的方法**。如果一个任务的处理流程相对固定、可稳定重复操作，且需要一致、可靠的输出时，可以将其封装为技能，提供给通用智能体使用。
 
@@ -11,60 +11,60 @@
 * 在团队版和企业版中，企业超级管理员可以通过**功能访问控制**和**空间资源可见性**，控制成员可见的功能入口和空间资源范围。如果你未看到预期的功能和资源，请联系企业超级管理员确认。更多信息，请参考[功能访问控制](/guides_team_config#hnd1HfjfQ)和[空间资源访问控制](/guides_team_config#hCId5unoV)。
 :::
 
-如果技能商店中没有你满意的技能，你可以针对自己的业务场景，自行制作一个技能。通过扣子对话，将你满意的扣子对话任务制作为技能，扣子会自动总结这个任务的核心工作流程，将其沉淀为“可复用的操作说明书”，以便后续在类似场景中直接复用。
+如果技能商店中没有你满意的技能，你可以针对自己的业务场景，自行制作一个技能。通过对话，将你满意的对话任务制作为技能，TRAE 轻量版会自动总结这个任务的核心工作流程，将其沉淀为“可复用的操作说明书”，以便后续在类似场景中直接复用。
 
 ## 制作技能 {#hJsG8FDxg}
 
-在扣子对话任务中，你往往需要多轮的问答交互、反复调整细节，才能生成一个完全符合要求的产物。如果这个流程比较固定、输出格式明确、有令人满意的样例，就可以考虑将其制作为一个技能，让扣子 Agent 在后续执行类似的任务时，参考这个对话任务的处理流程和详细要求，一次性生成符合需求的产物。
+在对话任务中，你往往需要多轮的问答交互、反复调整细节，才能生成一个完全符合要求的产物。如果这个流程比较固定、输出格式明确、有令人满意的样例，就可以考虑将其制作为一个技能，让 扣子 Agent 在后续执行类似的任务时，参考这个对话任务的处理流程和详细要求，一次性生成符合需求的产物。
 
 :::tip 说明
-你也可以在[扣子编程](https://code.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)中通过自然语言开发技能。将你在指定领域已沉淀的专业知识、工作流程和最佳实践提供给编程 Agent，它会生成格式标准的技能文件包，打包后即可在扣子对话中使用。
+你也可以在[TRAE 编程轻量版](https://code-lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)中通过自然语言开发技能。将你在指定领域已沉淀的专业知识、工作流程和最佳实践提供给编程 Agent，它会生成格式标准的技能文件包，打包后即可在对话中使用。
 :::
 
 例如，这个将产品公告制作为网页格式的对话任务，已经经过公告优化、网页格式调整等多轮修改，生成了基本符合要求的网页页面，我们可以将其制作为技能，后续直接输入公告内容，就可以制作一个风格、结构类似的公告网页。
 
 ::::tabs
 @tab 网页端、桌面端
-1. 在扣子中，找到需要制作为技能的对话。
+1. 在 TRAE 轻量版中，找到需要制作为技能的对话。
 2. 输入生成技能的指令。
    例如：
    ```Plain Text
    帮我将以上处理流程制作为技能，已生成的产物可作为风格、格式的参考。
    ```
-   ![Image=435x347](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/72491d0ec8f84020a12012bd0fb1d84e~tplv-goo7wpa0wc-topic.webp)
-   扣子会自动总结任务的要求、沉淀模板，制作 SKILL.md 等技能文件，并将制作好的技能添加到当前对话的 Agent 中。
+   ![Image=435x347](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/a84f9ff8e223fd09cdb299f47c757f2b.png)
+   TRAE 轻量版会自动总结任务的要求、沉淀模板，制作 SKILL.md 等技能文件，并将制作好的技能添加到当前对话的 Agent 中。
 3. 试用技能，确认效果。
-   输入一条指令，查看这个技能的触发时机和效果是否符合你的预期。如果不满意，还可以通过对话让扣子帮你优化这个技能。例如，在对话中输入“`/技能名称：帮我优化一下这个技能`”
-   ![Image=512x278](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/df51430f8bcb49d4af29f510491e939a~tplv-goo7wpa0wc-topic.webp)
+   输入一条指令，查看这个技能的触发时机和效果是否符合你的预期。如果不满意，还可以通过对话让 TRAE 轻量版帮你优化这个技能。例如，在对话中输入“`/技能名称：帮我优化一下这个技能`”
+   ![Image=512x278](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/31203dce41fe77fe7a53fbb8c1dd4b72.png)
 4. 为其他 Agent 添加这个技能。
    制作好的技能可以在当前对话的 Agent 中直接使用，如果想为其他 Agent 添加这个技能，可以将其发布到技能商店、上传到虾评，再从商店添加技能。
 
 @tab 移动端
-1. 在扣子 App 中，找到需要制作为技能的对话。
+1. 在 TRAE 轻量版 App 中，找到需要制作为技能的对话。
 2. 输入生成技能的指令。
    例如：
    ```Plain Text
    帮我将以上处理流程制作为技能，已生成的产物可作为风格、格式的参考。
    ```
-   ![Image=153x254](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/cf2cd1b83aca436c9976bf1636399762~tplv-goo7wpa0wc-topic.webp)
-   扣子会自动总结任务的要求、沉淀模板，制作 SKILL.md 等技能文件，并将制作好的技能添加到当前对话的 Agent 中。
+   ![Image=153x254](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/9964be46e4d7d54f8aff4663d9c5b75d.png)
+   TRAE 轻量版会自动总结任务的要求、沉淀模板，制作 SKILL.md 等技能文件，并将制作好的技能添加到当前对话的 Agent 中。
 3. 试用技能，确认效果。
-   输入一条指令，查看这个技能的触发时机和效果是否符合你的预期。如果不满意，还可以通过对话让扣子帮你优化这个技能。
-   ![Image=134x228](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/23f8fefb3fba458ba9979984a62ed0d3~tplv-goo7wpa0wc-topic.webp)
+   输入一条指令，查看这个技能的触发时机和效果是否符合你的预期。如果不满意，还可以通过对话让 TRAE 轻量版帮你优化这个技能。
+   ![Image=134x228](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/cb8f077a277965d648cd543cefad7835.png)
 ::::
 
 ## 上架技能 {#hbh1YbHMj}
 
 成功制作技能之后，你可以将创建的技能上架到技能商店或企业市场，以便其他用户使用技能。
 
-* **技能商店**：面向所有扣子用户的公开商店，技能可被扣子用户发现、安装和使用。你可将自主开发的技能设为付费模式上架，实现商业变现。这一机制既为开发者提供创意变现渠道，也为扣子用户提供丰富的技能选择。
+* **技能商店**：面向所有 TRAE 轻量版用户的公开商店，技能可被 TRAE 轻量版用户发现、安装和使用。你可将自主开发的技能设为付费模式上架，实现商业变现。这一机制既为开发者提供创意变现渠道，也为 TRAE 轻量版用户提供丰富的技能选择。
 * **企业市场**（仅部分版本支持）：面向企业内部的专属技能分发中心，仅限本企业员工访问使用。适用于分发核心业务工具或内部专属技能，既能保护知识产权，又能提升内部协作效率。
 
 ### 使用限制 {#hVKXrqQnS}
 
 
 * 仅**技能所有者**能上架并管理技能。
-* 扣子移动端暂不支持该操作，请在网页端或桌面端体验。
+* 移动端暂不支持该操作，请在网页端或桌面端体验。
 * 个人工作空间中的技能不可上架到企业技能商店。
 
 ### 准备工作 {#hhTEjmnth}
@@ -73,8 +73,8 @@
 
 * 已创建技能。
 * 如果上架付费技能，你需要先开通支付渠道，详细步骤可参考[开通收款账户](/guides/template_revenue_settlement#5269f774)。
-* 如果公开上架到技能商店，需要先申请技能上架资质。在[我的技能](https://www.coze.cn/skills?tab=my&surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)页面找到要上架的技能，单击**更多 (⋮)** 按钮，选择**申请技能上架资质**，提交表单并等待审核通过。
-   ![Image=553x188](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/f0aea46c0708451c98e67648a34229b2~tplv-goo7wpa0wc-topic.webp)   
+* 如果公开上架到技能商店，需要先申请技能上架资质。在[我的技能](https://lite.trae.cn/skills?tab=my&surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)页面找到要上架的技能，单击**更多 (⋮)** 按钮，选择**申请技能上架资质**，提交表单并等待审核通过。
+   ![Image=553x188](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/4d9b1feac2e8c7df7927f8a33a9a8e55.png)   
 
 
 ### 将技能上架到技能商店 {#hq5zUwVG8}
@@ -87,30 +87,30 @@
 
 默认情况下，只有企业超级管理员和管理员能将企业工作空间中的技能上架到技能商店。管理员可以修改配置，为企业成员开启此权限。
 
-1. 在[扣子](https://www.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左下角单击个人头像，选择**企业账号** > **企业管理**。
-   你也可以直接访问[扣子编程的企业管理页面](admin.coze.cn)，此域名默认打开最近一次访问过的企业管理页面。
+1. 在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左下角单击个人头像，选择**企业账号** > **企业管理**。
+   你也可以直接访问[TRAE 编程轻量版的企业管理页面](admin-lite.trae.cn)，此域名默认打开最近一次访问过的企业管理页面。
 2. 在左侧导航栏中选择**企业成员管理**，在顶部单击**成员权限**页签。
-3. 关闭**禁止企业成员上架 Skill 到扣子商店**的开关。
+3. 关闭**禁止企业成员上架 Skill 到商店**的开关。
    * **关闭**：企业成员可将企业工作空间中，本人创建的技能上架至技能商店。
    * **开启**：仅企业超级管理员和管理员可将企业工作空间中，**本人创建**的技能上架至技能商店。
-      ![Image=584x279](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/ea614296ece044e08928d1d9ab537aa0~tplv-goo7wpa0wc-topic.webp)      
+      ![Image=584x279](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/aac0a087fa969caf95e926311753bfcc.png)      
 
 
 #### 步骤二：上架到技能商店 {#huW6gENTp}
 
-你可以将你开发的技能上架到技能商店，供扣子的其他用户使用你的技能。
+你可以将你开发的技能上架到技能商店，供 TRAE 轻量版的其他用户使用你的技能。
 
-1. 在[扣子](https://space.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左侧导航栏选择**技能商店**。
+1. 在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左侧导航栏选择**技能商店**。
 2. 在**我的技能** > **我创建的**页签下，选择目标技能。
 3. 单击**更多**按钮，选择**上架到商店**。
-   ![Image=433x212](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/569a1251285e44d190db078e067449c0~tplv-goo7wpa0wc-topic.webp)
+   ![Image=433x212](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/015c66f2d830c849a2bdb3319c27a576.png)
 4. 在上架到商店页面，根据页面提示，完成配置。
    关于基础信息与付费设置，请参考[上架配置项说明](/cozespace_create_skill#0d51dbd7)。
-   ![Image=325x275](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/622ce55272c447bb9055e7a0ab4e96e3~tplv-goo7wpa0wc-topic.webp)   
+   ![Image=325x275](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/6dbc3788045235573e20bcdc2f324c17.png)   
 
 
 :::tip 说明
-提交上架申请后，扣子团队将对技能的图标、名称、描述、功能等进行审核，以确保其符合扣子商店规范。你可以在扣子站内信中查看上架审核的结果。
+提交上架申请后，TRAE 轻量版团队将对技能的图标、名称、描述、功能等进行审核，以确保其符合商店规范。你可以在 TRAE 轻量版站内信中查看上架审核的结果。
 :::
 
 ### 将技能上架到企业市场 {#hDrBusFPb}
@@ -129,9 +129,9 @@
 **角色限制**：企业超级管理员或管理员。
 :::
 
-1. 在[扣子](https://www.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左下角单击个人头像。
+1. 在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左下角单击个人头像。
 2. 找到要访问的企业，并单击**团队与企业管理**。
-   你也可以直接访问[扣子编程的企业管理页面](admin.coze.cn)，此域名默认打开最近一次访问过的企业管理页面。
+   你也可以直接访问[TRAE 编程轻量版的企业管理页面](admin-lite.trae.cn)，此域名默认打开最近一次访问过的企业管理页面。
    ![Image=178x187](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/7ff4f527cf5f4e908162eb4addf9a97d~tplv-goo7wpa0wc-topic.webp)
 3. 在左侧导航栏中选择**技能审核管理**。
 4. 开启企业技能商店审核。
@@ -144,13 +144,13 @@
 
 你可将企业工作空间中你创建的技能上架至企业市场，供企业内部员工发现和使用。
 
-1. 在[扣子](https://space.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左侧导航栏选择**技能商店**。
+1. 在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左侧导航栏选择**技能商店**。
 2. 在**我的技能** > **我创建的**页签下，选择目标技能。
 3. 单击**更多**按钮，选择**上架到企业**。
-   ![Image=338x233](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/47a4743d12ad4dd98d8fa08910b78cee~tplv-goo7wpa0wc-topic.webp)
+   ![Image=338x233](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/2800d8999932bf61affea4cefa0a6598.png)
 4. 根据页面提示，完成配置。
    关于基础信息与付费设置，请参考[上架配置项说明](/cozespace_create_skill#0d51dbd7)。
-   ![Image=278x239](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/2e0b2a0763ca4d0198db29c94ab69e29~tplv-goo7wpa0wc-topic.webp)   
+   ![Image=278x239](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/cd6f3b85f9d4449127322f328f28100c.png)   
 
 
 #### 步骤三：管理员审核技能 {#hN7s8p58K}
@@ -161,7 +161,7 @@
 **角色限制**：企业超级管理员或管理员。
 :::
 
-1. 在[扣子](https://space.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左侧导航栏选择**技能商店**。
+1. 在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左侧导航栏选择**技能商店**。
 2. 在右上角选择**企业管理** > **技能审核管理**。
 3. 单击**待审核**标签筛选待审核的技能，在目标技能右侧，你可以查看技能详情、通过或拒绝上架。
 
@@ -184,10 +184,10 @@
 | **封面图**  | 设置技能在商店中展示的封面。  |
 | **详细介绍**  | 详细描述技能的功能、使用方法、应用场景和价值。  |
 | **分类**  | 为技能选择一个合适的分类，方便用户通过分类浏览时找到它。  |
-| **精选案例**  | 提供 3 个在扣子中使用该技能的公开案例链接，以展示技能的实际应用效果。 | \
+| **精选案例**  | 提供 3 个在 TRAE 轻量版中使用该技能的公开案例链接，以展示技能的实际应用效果。 | \
 | | | \
 | | 1. 单击➕。 | \
-| | 2. 在**任务分享链接**中输入已在扣子中通过该技能生成的案例链接。 | \
+| | 2. 在**任务分享链接**中输入已在 TRAE 轻量版中通过该技能生成的案例链接。 | \
 | | 3. 输入案例名称，并上传案例配图。 | \
 | | 4. 单击**保存**。  |
 | **是否开源**  | 选择是否允许其他用户查看你的技能源码并进行复制改造。 | \
@@ -211,12 +211,12 @@
 你可以在一个技能中添加多个付费接口，并为每个接口设置不同的价格，具体配置项说明如下：
 
 * **付费接口**：开放给用户付费调用的接口 URL。
-   * **URL 格式**：遵循 `{schema}://{domain}/{path}` 格式，例如`https://api.coze.cn/v1/workspaces`。
-   * **URL 变量**：如果 URL 中包含变量，需使用 `{}` 将其包裹，例如 `https://api.coze.cn/v1/workspaces/{workspace_id}/members`。
+   * **URL 格式**：遵循 `{schema}://{domain}/{path}` 格式，例如`https://api-lite.trae.cn/v1/workspaces`。
+   * **URL 变量**：如果 URL 中包含变量，需使用 `{}` 将其包裹，例如 `https://api-lite.trae.cn/v1/workspaces/{workspace_id}/members`。
    * **获取方法**：你需要从技能代码中获取对应的 URL。
-      1. 在扣子编程中找到对应的技能
+      1. 在 TRAE 编程轻量版中找到对应的技能
       2. 在文件目录树中展开 `scripts` 目录，然后在 `xxx.py` 代码文件中，找到 `requests` 请求对应的接口 URL 并复制。例如，本案例中为 `{API_BASE_URL}/images/generations`，即`https://ark.cn-beijing.volces.com/api/v3/images/generations`。
-         ![Image=574x268](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/098b5f00c9674b44a3b0df12a6b3e052~tplv-goo7wpa0wc-topic.webp)
+         ![Image=574x268](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/83c366fea7289cd6d99f231f457b0ab4.png)
 * **接口显示名**：设置一个易于记忆和理解的接口名称。
 * **调用单次消耗积分**：设定用户每调用一次这个接口，需要消耗的积分数量。
 
@@ -243,20 +243,20 @@
 技能所有者和普通用户均可分享技能。
 :::
 
-1. 在[扣子](https://space.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左侧导航栏选择**技能商店**。
+1. 在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左侧导航栏选择**技能商店**。
 3. 单击目标技能，在技能详情页左上角单击分享按钮，可以将技能详情页分享给其他人。
    对方打开链接后，可直接通过技能详情页购买或安装该技能。
-   ![Image=298x263](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/c08eab2210914d319571bd470ea4eef8~tplv-goo7wpa0wc-topic.webp)   
+   ![Image=298x263](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/6420984b2d9adfc7acfcdaffaf8c1deb.png)   
 
 
 ### 更新上架 {#hH4fuMRZg}
 
-在扣子编程更新技能后，您可以将新版本上架至技能商店。更新完成后，所有已安装该技能的用户将自动升级至最新版本。
+在 TRAE 编程轻量版更新技能后，您可以将新版本上架至技能商店。更新完成后，所有已安装该技能的用户将自动升级至最新版本。
 
-1. 在[扣子](https://space.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左侧导航栏选择**技能商店**。
+1. 在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左侧导航栏选择**技能商店**。
 2. 在**我的技能** > **我创建的**页签下，选择目标技能。
 3. 单击**更多 (⋮)** 按钮，选择**商店上架管理** > **更新上架技能**或**企业上架管理** > **更新上架技能**。
-   ![Image=389x243](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/40ff7351e54743ef992b497c3dc4f4ee~tplv-goo7wpa0wc-topic.webp)   
+   ![Image=389x243](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/50ffe622ea4ba9030d5a3c8cdd2b3e3d.png)   
 
 
 ### 下架技能 {#hHNnofmcc}
@@ -281,18 +281,18 @@
 
 ::::tabs
 @tab 所有者下架技能
-1. 在[扣子](https://space.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左侧导航栏选择**技能商店**。
+1. 在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左侧导航栏选择**技能商店**。
 2. 单击**我的技能**页签，在**我创建的**区域，选择目标技能。
 3. 单击**更多 (⋮)** 按钮，选择**商店上架管理** > **下架**或**企业上架管理** > **下架**。
-   ![Image=279x233](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/1752230577c14eeb9a832abb0ebd7c61~tplv-goo7wpa0wc-topic.webp)
+   ![Image=279x233](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/a662f9f422dd0656b510e7cfe00f4721.png)
 
 @tab 管理员下架技能
 企业超级管理员或管理员可以下架技能商店或企业市场中，本企业工作空间中上架的任何技能。
 
-1. 在[扣子](https://space.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左侧导航栏选择**技能商店**。
+1. 在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左侧导航栏选择**技能商店**。
 2. 在右上角选择**企业管理** > **技能审核管理**。
 3. 在**已通过**页签中找到要下架的技能，并单击**下架**。
-   ![Image=526x179](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/3ac64eed660c439f842adcda390dc3b3~tplv-goo7wpa0wc-topic.webp)
+   ![Image=526x179](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/75495f129f452a16c6d0819c85466da5.png)
 ::::
 
 ### 移除技能 {#hbJWkBFOP}
@@ -300,13 +300,13 @@
 对于**已下架**的技能，如果后续不再使用，你可以将其从技能列表中移除。
 
 :::tip 说明
-删除技能后，该技能将从**我的技能**列表中删除，扣子编程侧对应的技能项目并不会被删除。
+删除技能后，该技能将从**我的技能**列表中删除，TRAE 编程轻量版侧对应的技能项目并不会被删除。
 :::
 
-1. 在[扣子](https://space.coze.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左侧导航栏选择**技能商店**。
+1. 在[TRAE 轻量版](https://lite.trae.cn/?surl_token=FJvCs&zlink_code=FFKdE&utm_medium=docs&utm_source=docs&utm_content=landingpage&utm_id=&utm_campaign=&utm_term=docs&utm_source_platform=)左侧导航栏选择**技能商店**。
 2. 单击**我的技能**页签，在**我创建的**区域，选择目标技能。
 3. 单击**更多 (⋮)** 按钮，选择**删除**。
-   ![Image=231x235](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/d58cf2c5ecbd42228a152505d4104332~tplv-goo7wpa0wc-topic.webp)   
+   ![Image=231x235](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/613e5a79ba136978224146d99240f990.png)   
 
 
 ## 常见问题 {#hWuyiauSY}

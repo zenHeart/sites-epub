@@ -55,7 +55,7 @@
    ```
    ::::tabs
    @tab 网页端、桌面端
-   ![Image=508x268](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/ce51c64de13346f2b2ac652871209ca1~tplv-goo7wpa0wc-topic.webp)
+   ![Image=508x268](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/2904629c75bf7a26ef90c3b10fed6e7f.png)
    
    @tab 移动端
    ![Image=222x446](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/179ee5085d1649d59fbe1bdb2d62a7c2~tplv-goo7wpa0wc-topic.webp)
@@ -72,18 +72,18 @@
    @tab 网页端、桌面端
    1. 项目创建者添加协作者。
       在编程项目开发页面的顶部，单击**协作**，将设计师、开发等人员添加为协作者。
-      ![Image=376x222](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/399b7a18f56f479cac516efb31c076be~tplv-goo7wpa0wc-topic.webp)
+      ![Image=376x222](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/9b4deffd80deb17701d045968c6c8393.png)
    2. 协作者收到邀请后，确认加入项目。
-      协作者将在扣子中收到邀请通知，确认加入即可。
-      ![Image=385x207](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/6bfb9bbe0e7a4a4a9148d04149e5d371~tplv-goo7wpa0wc-topic.webp)
+      协作者将在 TRAE 轻量版中收到邀请通知，确认加入即可。
+      ![Image=385x207](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/04b8993b0fdbf4e5a7ca973d5df09e6b.png)
    
    @tab 移动端
    1. 项目创建者添加协作者。
       在编程项目开发页面的顶部，单击**添加协作者**图标，将设计师、开发等人员添加为协作者。
-      ![Image=301x304](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/547229ef56454e2d919d28e43b086433~tplv-goo7wpa0wc-topic.webp)
+      ![Image=301x304](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/cc65dac44791f7f0fdf662d4ed2b573b.png)
    2. 协作者确认成为协作者。
-      协作者将在扣子中收到邀请通知，确认加入即可。
-      ![Image=145x294](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/c4271e2d63074c79a76f1f75feec9a23~tplv-goo7wpa0wc-topic.webp)
+      协作者将在 TRAE 轻量版中收到邀请通知，确认加入即可。
+      ![Image=145x294](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/5ac3ff78777d4ff74e04e946cd2be34b.png)
    ::::   
 
 
@@ -99,10 +99,10 @@
 * **权限与角色：​**项目创建者可以添加协作者、开发与部署项目。协作者可以对话、改代码、调试环境，但不能部署。
    ::::tabs
    @tab 网页端、桌面端
-   ![Image=448x273](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/d0f1f3c8b89c4a63946ae9df0077870d~tplv-goo7wpa0wc-topic.webp)
+   ![Image=448x273](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/9c72215bb2cd9c9da6bdd6add0b425a2.png)
    
    @tab 移动端
-   ![Image=154x296](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/596a1f1a25c14dce812131668c92f7ba~tplv-goo7wpa0wc-topic.webp)
+   ![Image=154x296](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/429ace220c701ef0931df43dd0e05bf7.png)
    ::::   
 
 
@@ -131,7 +131,7 @@
 @tab 网页端、桌面端
 单击页面右上角的**部署**图标，然后单击**开始部署**。
 
-![Image=442x338](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/4b8c798de10f45cf810704ed9a0db539~tplv-goo7wpa0wc-topic.webp)
+![Image=442x338](https://lf3-static.bytednsdoc.com/obj/eden-cn/809eh7uhkbd/coze-docs/brand-redact-20261208/68fdb68f448cf285fd2642150bab99b9.png)
 
 @tab 移动端
 单击页面右上角的**部署**图标，然后单击**开始部署**。

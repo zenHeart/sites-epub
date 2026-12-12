@@ -81,6 +81,22 @@
   },
   {
     "group": "AI Studio",
+    "title": "Plans and access \u2014 Google AI Ultra in coding agents",
+    "md_url": "https://aistudio.google.com/docs/google-ai-plan-in-other-apps.md",
+    "html_url": "https://aistudio.google.com/docs/google-ai-plan-in-other-apps",
+    "route": "gemini-api/docs/google-ai-plan-in-other-apps",
+    "kind": "doc"
+  },
+  {
+    "group": "AI Studio",
+    "title": "Plans and access \u2014 Connect with Gemini interest form",
+    "md_url": "https://aistudio.google.com/docs/google-ai-ultra-coding-app-interest.md",
+    "html_url": "https://aistudio.google.com/docs/google-ai-ultra-coding-app-interest",
+    "route": "gemini-api/docs/google-ai-ultra-coding-app-interest",
+    "kind": "doc"
+  },
+  {
+    "group": "AI Studio",
     "title": "Plans and access \u2014 Google Workspace access",
     "md_url": "https://aistudio.google.com/docs/workspace.md",
     "html_url": "https://aistudio.google.com/docs/workspace",
@@ -617,7 +633,7 @@
   },
   {
     "group": "Antigravity",
-    "title": "Agent Client Protocol (ACP)",
+    "title": "ACP server (agy acp)",
     "md_url": "https://antigravity.google/docs/cli/acp.md",
     "html_url": "https://antigravity.google/docs/cli/acp",
     "route": "antigravity/cli/acp",
@@ -905,6 +921,14 @@
   },
   {
     "group": "Antigravity",
+    "title": "Build a 3D pop-out poster studio",
+    "md_url": "https://antigravity.google/docs/learn/build-3d-pop-out-poster-studio.md",
+    "html_url": "https://antigravity.google/docs/learn/build-3d-pop-out-poster-studio",
+    "route": "antigravity/learn/build-3d-pop-out-poster-studio",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
     "title": "Antigravity SDK overview",
     "md_url": "https://antigravity.google/docs/sdk/overview.md",
     "html_url": "https://antigravity.google/docs/sdk/overview",
@@ -1105,7 +1129,7 @@
   },
   {
     "group": "Antigravity",
-    "title": "Other editors (ACP)",
+    "title": "Agent Client Protocol (ACP)",
     "md_url": "https://antigravity.google/docs/ide/extensions/acp.md",
     "html_url": "https://antigravity.google/docs/ide/extensions/acp",
     "route": "antigravity/ide/extensions/acp",
@@ -2841,6 +2865,14 @@
   },
   {
     "group": "Gemini App Help",
+    "title": "Use Gemini Live on intelligent eyewear",
+    "md_url": "https://support.google.com/gemini/answer/18712213",
+    "html_url": "https://support.google.com/gemini/answer/18712213",
+    "route": "gemini-app/18712213",
+    "kind": "doc"
+  },
+  {
+    "group": "Gemini App Help",
     "title": "Customize your Gemini chats experience",
     "md_url": "https://support.google.com/gemini/answer/18736938",
     "html_url": "https://support.google.com/gemini/answer/18736938",
@@ -3625,6 +3657,14 @@
   },
   {
     "group": "Blog",
+    "title": "connected apps",
+    "md_url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+    "html_url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+    "route": "blog/innovation-and-ai/products/gemini-app/connected-apps",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "gemini models",
     "md_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
     "html_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
@@ -3949,6 +3989,14 @@
     "md_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
     "html_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
     "route": "blog/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "gemini transcribe 1",
+    "md_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "html_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "route": "blog/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
     "kind": "blog"
   },
   {
@@ -4845,6 +4893,14 @@
     "md_url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
     "html_url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
     "route": "blog/products-and-platforms/products/gemini/wedding-planning-gemini",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "nano banana trends 2026",
+    "md_url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+    "html_url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+    "route": "blog/products-and-platforms/products/gemini/nano-banana-trends-2026",
     "kind": "blog"
   }
 ]
