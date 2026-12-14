@@ -428,6 +428,19 @@ REVIEWED_REMOVALS: dict[str, dict[str, str]] = {
         "grok/word": "upstream moved the product page to grok.com/product/grok/word (route product/grok/word); same page, new route name",
         "grok/workspace": "upstream moved the product page to grok.com/product/grok/workspace (route product/grok/workspace); same page, new route name",
         "grok-bot/security-faq": "upstream merged the standalone FAQ page into its parent (docs.grok.com/grok-bot/security-faq now 308s to /grok-bot/security#faq, and the live parent page carries the whole FAQ section); the parent route grok-bot/security was re-fetched so the FAQ text stays in the book",
+    },
+    "zencoder": {
+        # https://docs.zencoder.ai/features/multi-repo — "Multi-Repository Search".
+        # Probed 2026-12-15: the page still answers 200, but it is now only a
+        # tombstone -- the live .md twin (1161 bytes) says "Multi-Repository
+        # Search has been discontinued and is no longer available. Agents no
+        # longer index or search repositories added in the admin panel", while
+        # the cached corpus page (7282 bytes) still documents the feature.
+        # Upstream dropped the entry from its own index too (docs.zencoder.ai/
+        # llms.txt lists 15 other features/* routes but not this one). The
+        # product was retired, so the chapter leaves the book rather than
+        # keeping a 1KB notice as a chapter.
+        "features/multi-repo": "product retired upstream and dropped from the docs index; the page still answers 200 but is now only a 1.1KB discontinuation notice",
     },}
 
 
