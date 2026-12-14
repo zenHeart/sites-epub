@@ -905,6 +905,14 @@
   },
   {
     "group": "Antigravity",
+    "title": "Getting started with Knowledge Work",
+    "md_url": "https://antigravity.google/docs/learn/knowledge-work.md",
+    "html_url": "https://antigravity.google/docs/learn/knowledge-work",
+    "route": "antigravity/learn/knowledge-work",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
     "title": "Build a playable 3D browser world",
     "md_url": "https://antigravity.google/docs/learn/build-3d-browser-world.md",
     "html_url": "https://antigravity.google/docs/learn/build-3d-browser-world",
@@ -925,6 +933,14 @@
     "md_url": "https://antigravity.google/docs/learn/build-3d-pop-out-poster-studio.md",
     "html_url": "https://antigravity.google/docs/learn/build-3d-pop-out-poster-studio",
     "route": "antigravity/learn/build-3d-pop-out-poster-studio",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Draft a launch brief from messy files",
+    "md_url": "https://antigravity.google/docs/learn/draft-a-launch-brief.md",
+    "html_url": "https://antigravity.google/docs/learn/draft-a-launch-brief",
+    "route": "antigravity/learn/draft-a-launch-brief",
     "kind": "doc"
   },
   {
@@ -2569,7 +2585,7 @@
   },
   {
     "group": "Gemini App Help",
-    "title": "Get personalization in Gemini Apps",
+    "title": "Get personalization and customization in Gemini Apps",
     "md_url": "https://support.google.com/gemini/answer/16598623",
     "html_url": "https://support.google.com/gemini/answer/16598623",
     "route": "gemini-app/16598623",
@@ -2969,6 +2985,14 @@
   },
   {
     "group": "Gemini App Help",
+    "title": "Use & manage your agent in Gemini Apps",
+    "md_url": "https://support.google.com/gemini/answer/19051148",
+    "html_url": "https://support.google.com/gemini/answer/19051148",
+    "route": "gemini-app/19051148",
+    "kind": "doc"
+  },
+  {
+    "group": "Gemini App Help",
     "title": "About Topics in Gemini Apps",
     "md_url": "https://support.google.com/gemini/answer/19051152",
     "html_url": "https://support.google.com/gemini/answer/19051152",
@@ -3017,7 +3041,7 @@
   },
   {
     "group": "NotebookLM Help",
-    "title": "Generate Audio Overview in Gemini Notebook",
+    "title": "Generate Audio Overviews in Gemini Notebook",
     "md_url": "https://support.google.com/gemininotebook/answer/16212820",
     "html_url": "https://support.google.com/gemininotebook/answer/16212820",
     "route": "notebooklm/16212820",
@@ -3661,6 +3685,22 @@
     "md_url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
     "html_url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
     "route": "blog/innovation-and-ai/products/gemini-app/connected-apps",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "new gemini live agent",
+    "md_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+    "html_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+    "route": "blog/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "new gemini agent",
+    "md_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+    "html_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+    "route": "blog/innovation-and-ai/products/gemini-app/new-gemini-agent",
     "kind": "blog"
   },
   {

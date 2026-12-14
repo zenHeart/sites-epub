@@ -1225,7 +1225,7 @@
   },
   {
     "group": "Administration",
-    "title": "Set up Claude Code (local mode) for a HIPAA-ready organization",
+    "title": "Set up Claude Code for a HIPAA-ready organization",
     "md_url": "https://code.claude.com/docs/en/hipaa-setup.md",
     "html_url": "https://code.claude.com/docs/en/hipaa-setup",
     "route": "hipaa-setup",
@@ -4485,6 +4485,38 @@
     "md_url": "https://claude.dev/blog/seeing-like-an-agent",
     "html_url": "https://claude.dev/blog/seeing-like-an-agent",
     "route": "blog/seeing-like-an-agent",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "make widgets",
+    "md_url": "https://claude.com/resources/articles/make-widgets.md",
+    "html_url": "https://claude.com/resources/articles/make-widgets",
+    "route": "blog/make-widgets",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "auto model router",
+    "md_url": "https://claude.com/resources/articles/auto-model-router.md",
+    "html_url": "https://claude.com/resources/articles/auto-model-router",
+    "route": "blog/auto-model-router",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "introducing reseller program",
+    "md_url": "https://claude.com/resources/articles/introducing-reseller-program.md",
+    "html_url": "https://claude.com/resources/articles/introducing-reseller-program",
+    "route": "blog/introducing-reseller-program",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "dont let infrastructure slow down your agent build",
+    "md_url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build.md",
+    "html_url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+    "route": "blog/dont-let-infrastructure-slow-down-your-agent-build",
     "kind": "blog"
   }
 ]

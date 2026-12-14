@@ -721,14 +721,6 @@
   },
   {
     "group": "Zencoder: Features",
-    "title": "multi repo",
-    "md_url": "https://docs.zencoder.ai/features/multi-repo.md",
-    "html_url": "https://docs.zencoder.ai/features/multi-repo",
-    "route": "features/multi-repo",
-    "kind": "doc"
-  },
-  {
-    "group": "Zencoder: Features",
     "title": "private deployments",
     "md_url": "https://docs.zencoder.ai/features/private-deployments.md",
     "html_url": "https://docs.zencoder.ai/features/private-deployments",
