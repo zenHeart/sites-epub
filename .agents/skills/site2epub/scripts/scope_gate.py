@@ -50,37 +50,20 @@ REVIEWED_REMOVALS: dict[str, dict[str, str]] = {
         # book loses two empty chapters, not two pages of documentation.
         "inspiration": "client-rendered shell, no body text (75 chars in HEAD corpus, 35 live); unlinked by the site",
         "make3d": "client-rendered shell, no body text (124 chars in HEAD corpus, 27 live); unlinked by the site",
-        # 11 /academy/* tutorials retired upstream on 2026-12-08. This is NOT an
-        # enumeration break: the /academy hub carries its own catalog in the
-        # embedded payload and it says "pagination":{"total":14,"pageSize":12,
-        # "page":1} — upstream now ships 14 academy entries, and its
-        # "featureIndex" map (the complete slug -> feature index) holds exactly
-        # those same 14 slugs. None of the 11 retired slugs appear in it.
-        # Live probes (2026-12-08): every retired URL still answers 200, but the
-        # response is byte-identical to the /academy hub itself (sha 5551fc8d… /
-        # 1cc0800d…, 266075b / 266118b) — i.e. a soft-404 that now serves the
-        # academy index, not the article. No hub links them anymore either:
-        # /products, /academy, /resources, /features, /help, /ai-models and the
-        # homepage were all searched for the slugs (0 hits each), the sitemap
-        # lists no /academy/ URL at all, and ?page=2 / ?pageSize=50 / ?all=1
-        # all return the same 14 entries. Probed alternate prefixes
-        # (/resources, /templates, /agent, /en/academy, /showcases, /use-cases,
-        # /capabilities) for the same slugs: every hit is the SPA fallback
-        # shell of that hub, not a moved copy of the article. So the content is
-        # genuinely gone and the book loses 11 chapters on purpose.
-        # One route was added in the same refresh: academy/kimi-code-remote-ssh
-        # ("Kimi Code 桌面端支持 Remote SSH"), which the hub now links.
-        "academy/discord-community-ops-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
-        "academy/domestic-investment-banking-legal-advice-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
-        "academy/financial-deep-research-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
-        "academy/financial-modeling-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
-        "academy/financial-morning-report-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
-        "academy/financial-portfolio-review-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
-        "academy/fund-reconciliation-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
-        "academy/game-advisor-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
-        "academy/hk-ipo-scan-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
-        "academy/mini-game-studio": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
-        "academy/regulatory-daily-report-agent": "upstream retired the tutorial: /academy catalog shrank 24 -> 14 (hub payload pagination.total=14, featureIndex has the same 14 slugs); URL now soft-404s to the academy hub; no hub or sitemap links it",
+        # NOTE (2026-12-16): the 11 /academy/* tutorials that were registered
+        # here on 2026-12-08 are BACK in the book — upstream re-published them
+        # (the /academy hub crawl surfaces all 11 again; kimi's academy group
+        # went 16 -> 27 routes), and live probes on 2026-12-16 show each of
+        # them serving a real article again, not the 2026-12-08 soft-404 to the
+        # academy index:
+        #   mini-game-studio            200  729277b  "AI 小游戏制作与运营智能体设计：定时交接与三个人工审核关卡配置指南"
+        #   game-advisor-agent          200  464670b  "游戏顾问智能体设计：两类数据、防剧透策略与搭建指南"
+        #   hk-ipo-scan-agent           200  407867b  "港股 IPO 扫描智能体设计：每周监测新增申请与 A/H 股对比"
+        #   financial-modeling-agent    200  408172b  "财务建模智能体设计：从数据获取到估值的标准流程与搭建指南"
+        # So the 2026-12-08 entries were deleted: they recorded a retirement
+        # that upstream has since undone, and keeping them would record a
+        # falsehood. The two entries above (inspiration / make3d) are still
+        # valid — both remain absent from the book.
     },
     "zhipu": {
         # https://zcode.z.ai/cn/docs/repo-wiki — dropped from the ZCode docs nav
@@ -115,6 +98,25 @@ REVIEWED_REMOVALS: dict[str, dict[str, str]] = {
         # so the topic keeps its chapter and the retired notice does not need a
         # second one.
         "slack": "product retired upstream and dropped from the docs index; page still 200 but is now only a migration notice pointing at Claude Tag, which is already in the book",
+        # https://code.claude.com/docs/en/communications-kit — "Communications
+        # kit" (Administration group). Probed 2026-12-16: the route is gone
+        # from BOTH docs surfaces — code.claude.com/docs/llms.txt has never
+        # listed it, and the current docs nav payload (corpus/docs.html)
+        # carries 0 occurrences of "communications-kit" or "Communications";
+        # code.claude.com/sitemap.xml (3.0MB) lists 0 matches either. The old
+        # URL still answers 200, but it no longer serves the docs page: it
+        # 308-redirects to a different host, the Help Center article
+        # https://support.claude.com/en/articles/14555877-claude-code-communications-kit
+        # (353261 bytes). So the content was MOVED OFF the docs site, not
+        # deleted, and the book's docs adapter enumerates code.claude.com/docs
+        # only — the Help Center host is a separate site. There is no
+        # replacement route in the book either: no other claude route matches
+        # "commun*". Unlike the coze CozeLoop case (lessons §52) this route is
+        # NOT in the upstream sitemap, so it is an upstream relocation and not
+        # an enumeration break; the cached copy (136195 bytes) is dropped on
+        # purpose. Whether the Help Center copy deserves its own chapter is a
+        # scope decision for a human, not for the daily incremental run.
+        "communications-kit": "upstream moved the page off the docs site to the Help Center (code.claude.com/docs/en/communications-kit now 308s to support.claude.com/en/articles/14555877-claude-code-communications-kit); dropped from the docs nav payload and from code.claude.com/sitemap.xml, so the docs adapter can no longer enumerate it",
     },
     "gemini": {
         # https://support.google.com/gemini/answer/16802014 — "Create & manage AI
@@ -441,7 +443,42 @@ REVIEWED_REMOVALS: dict[str, dict[str, str]] = {
         # product was retired, so the chapter leaves the book rather than
         # keeping a 1KB notice as a chapter.
         "features/multi-repo": "product retired upstream and dropped from the docs index; the page still answers 200 but is now only a 1.1KB discontinuation notice",
-    },}
+    },
+    "manus": {
+        # Nine programmatic-SEO landing pages that upstream de-listed on
+        # 2026-12-16. Probed 2026-12-16:
+        #   * manus.im/sitemap.xml (617 locs, 124 of them /blog/ slugs) lists
+        #     NONE of these nine -- while it still lists 124 of the 129 blog
+        #     routes the book keeps, so this is a targeted de-listing, not a
+        #     sitemap-wide change;
+        #   * the blog index (manus.im/blog, 83 unique /blog/ links) links none
+        #     of them either, so they are absent from BOTH index surfaces;
+        #   * every URL still answers 200 with a real article -- e.g.
+        #     game-ideas -> "50 Creative Game Ideas to Kickstart Your Next
+        #     Project" (452512 bytes), best-ai-game-makers-for-beginners ->
+        #     "10 Best AI Game Makers for Beginners in 2026 (No Coding Needed)"
+        #     (391523 bytes) -- so the content was not deleted, it was pulled
+        #     out of the published index.
+        # This is therefore NOT the coze CozeLoop case (lessons §52), where the
+        # routes were still in the upstream sitemap and had to be restored:
+        # here upstream deliberately unpublished them from every index, and
+        # the slugs are exactly the programmatic-SEO shape that lessons §36
+        # says does not belong in the book (4 of the 9 hit seo_lint's deny
+        # patterns: how-to-* x3, game-ideas x2 -- "game-ideas" matches both
+        # `^game-` and `-ideas$`).
+        # Cached copies (218KB-446KB each) stay on disk; if upstream re-links
+        # them later, the next fetch picks them up again.
+        "blog/game-ideas": "upstream de-listed the SEO landing page (absent from manus.im/sitemap.xml and from the blog index); URL still 200 with the article body",
+        "blog/how-to-make-a-3d-game": "upstream de-listed the SEO landing page (absent from manus.im/sitemap.xml and from the blog index); URL still 200 with the article body",
+        "blog/how-to-make-a-mobile-game": "upstream de-listed the SEO landing page (absent from manus.im/sitemap.xml and from the blog index); URL still 200 with the article body",
+        "blog/how-to-build-your-first-game-with-ai": "upstream de-listed the SEO landing page (absent from manus.im/sitemap.xml and from the blog index); URL still 200 with the article body",
+        "blog/how-make-a-multiplayer-game": "upstream de-listed the SEO landing page (absent from manus.im/sitemap.xml and from the blog index); URL still 200 with the article body",
+        "blog/best-ai-character-generators": "upstream de-listed the SEO landing page (absent from manus.im/sitemap.xml and from the blog index); URL still 200 with the article body",
+        "blog/best-ai-game-makers-for-beginners": "upstream de-listed the SEO landing page (absent from manus.im/sitemap.xml and from the blog index); URL still 200 with the article body",
+        "blog/best-ai-tools-for-game-development": "upstream de-listed the SEO landing page (absent from manus.im/sitemap.xml and from the blog index); URL still 200 with the article body",
+        "blog/ai-game-maker-vs-game-engine": "upstream de-listed the SEO landing page (absent from manus.im/sitemap.xml and from the blog index); URL still 200 with the article body",
+    },
+}
 
 
 def git_show(rel: str):
