@@ -1296,6 +1296,14 @@
     "kind": "doc"
   },
   {
+    "group": "Antigravity",
+    "title": "App troubleshooting",
+    "md_url": "https://antigravity.google/docs/troubleshooting.md",
+    "html_url": "https://antigravity.google/docs/troubleshooting",
+    "route": "antigravity/troubleshooting",
+    "kind": "doc"
+  },
+  {
     "group": "Jules",
     "title": "Environment setup",
     "md_url": "https://jules.google/docs/environment.md",

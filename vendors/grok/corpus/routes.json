@@ -321,6 +321,14 @@
   },
   {
     "group": "Grok Bot",
+    "title": "Work with your Bot \u2014 Apps",
+    "md_url": "https://docs.grok.com/grok-bot/apps.md",
+    "html_url": "https://docs.grok.com/grok-bot/apps",
+    "route": "grok-bot/apps",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
     "title": "Work with your Bot \u2014 Use the computer and apps",
     "md_url": "https://docs.grok.com/grok-bot/computer-and-apps.md",
     "html_url": "https://docs.grok.com/grok-bot/computer-and-apps",
@@ -1405,6 +1413,54 @@
     "md_url": "https://grok.com/guides/bot/account-research-team-for-sales-reps",
     "html_url": "https://grok.com/guides/bot/account-research-team-for-sales-reps",
     "route": "bot-guides/account-research-team-for-sales-reps",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "video editing team bots",
+    "md_url": "https://grok.com/guides/bot/video-editing-team-bots",
+    "html_url": "https://grok.com/guides/bot/video-editing-team-bots",
+    "route": "bot-guides/video-editing-team-bots",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "ai sales coaching bot",
+    "md_url": "https://grok.com/guides/bot/ai-sales-coaching-bot",
+    "html_url": "https://grok.com/guides/bot/ai-sales-coaching-bot",
+    "route": "bot-guides/ai-sales-coaching-bot",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "ai marketing bot ads outbound",
+    "md_url": "https://grok.com/guides/bot/ai-marketing-bot-ads-outbound",
+    "html_url": "https://grok.com/guides/bot/ai-marketing-bot-ads-outbound",
+    "route": "bot-guides/ai-marketing-bot-ads-outbound",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "ai sales pipeline management",
+    "md_url": "https://grok.com/guides/bot/ai-sales-pipeline-management",
+    "html_url": "https://grok.com/guides/bot/ai-sales-pipeline-management",
+    "route": "bot-guides/ai-sales-pipeline-management",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "ai competitive intelligence battlecards",
+    "md_url": "https://grok.com/guides/bot/ai-competitive-intelligence-battlecards",
+    "html_url": "https://grok.com/guides/bot/ai-competitive-intelligence-battlecards",
+    "route": "bot-guides/ai-competitive-intelligence-battlecards",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "ai inbound lead scoring",
+    "md_url": "https://grok.com/guides/bot/ai-inbound-lead-scoring",
+    "html_url": "https://grok.com/guides/bot/ai-inbound-lead-scoring",
+    "route": "bot-guides/ai-inbound-lead-scoring",
     "kind": "doc"
   },
   {
@@ -3189,6 +3245,14 @@
     "md_url": "https://grok.com/news/idc-marketscape-leader-agentic-coding-software-engineering-technologies",
     "html_url": "https://grok.com/news/idc-marketscape-leader-agentic-coding-software-engineering-technologies",
     "route": "news/idc-marketscape-leader-agentic-coding-software-engineering-technologies",
+    "kind": "blog"
+  },
+  {
+    "group": "News",
+    "title": "reinvent the sdlc around superintelligence",
+    "md_url": "https://grok.com/news/reinvent-the-sdlc-around-superintelligence",
+    "html_url": "https://grok.com/news/reinvent-the-sdlc-around-superintelligence",
+    "route": "news/reinvent-the-sdlc-around-superintelligence",
     "kind": "blog"
   },
   {

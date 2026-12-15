@@ -921,6 +921,14 @@
   },
   {
     "group": "Cursor: Docs",
+    "title": "Cloud Agents \u2014 Environment setup \u2014 Nested virtualization",
+    "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/nested-virtualization.md",
+    "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/nested-virtualization",
+    "route": "docs/cloud-agent/nested-virtualization",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
     "title": "Cloud Agents \u2014 Best practices",
     "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/best-practices.md",
     "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/best-practices",
@@ -1381,6 +1389,14 @@
     "md_url": "https://docs.grok.com/build/agents-window/origin/clonekit-ci.md",
     "html_url": "https://docs.grok.com/build/agents-window/origin/clonekit-ci",
     "route": "docs/origin/clonekit-ci",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Origin \u2014 CI optimizer",
+    "md_url": "https://docs.grok.com/build/agents-window/origin/ci-optimizer.md",
+    "html_url": "https://docs.grok.com/build/agents-window/origin/ci-optimizer",
+    "route": "docs/origin/ci-optimizer",
     "kind": "doc"
   },
   {

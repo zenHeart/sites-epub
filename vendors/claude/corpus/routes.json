@@ -217,6 +217,30 @@
   },
   {
     "group": "Getting started",
+    "title": "SSH sessions in Claude Desktop",
+    "md_url": "https://code.claude.com/docs/en/desktop-ssh.md",
+    "html_url": "https://code.claude.com/docs/en/desktop-ssh",
+    "route": "desktop-ssh",
+    "kind": "doc"
+  },
+  {
+    "group": "Getting started",
+    "title": "Troubleshoot SSH sessions in Claude Desktop",
+    "md_url": "https://code.claude.com/docs/en/desktop-ssh-troubleshooting.md",
+    "html_url": "https://code.claude.com/docs/en/desktop-ssh-troubleshooting",
+    "route": "desktop-ssh-troubleshooting",
+    "kind": "doc"
+  },
+  {
+    "group": "Getting started",
+    "title": "Manage SSH sessions for your organization",
+    "md_url": "https://code.claude.com/docs/en/desktop-ssh-admin.md",
+    "html_url": "https://code.claude.com/docs/en/desktop-ssh-admin",
+    "route": "desktop-ssh-admin",
+    "kind": "doc"
+  },
+  {
+    "group": "Getting started",
     "title": "Claude Desktop on Linux (beta)",
     "md_url": "https://code.claude.com/docs/en/desktop-linux.md",
     "html_url": "https://code.claude.com/docs/en/desktop-linux",
@@ -1233,14 +1257,6 @@
   },
   {
     "group": "Administration",
-    "title": "Communications kit",
-    "md_url": "https://code.claude.com/docs/en/communications-kit.md",
-    "html_url": "https://code.claude.com/docs/en/communications-kit",
-    "route": "communications-kit",
-    "kind": "doc"
-  },
-  {
-    "group": "Administration",
     "title": "Champion kit",
     "md_url": "https://code.claude.com/docs/en/champion-kit.md",
     "html_url": "https://code.claude.com/docs/en/champion-kit",
@@ -1825,10 +1841,50 @@
   },
   {
     "group": "Blog",
-    "title": "explore artifacts",
-    "md_url": "https://claude.com/resources/articles/explore-artifacts.md",
-    "html_url": "https://claude.com/resources/articles/explore-artifacts",
-    "route": "blog/explore-artifacts",
+    "title": "introducing reseller program",
+    "md_url": "https://claude.com/resources/articles/introducing-reseller-program.md",
+    "html_url": "https://claude.com/resources/articles/introducing-reseller-program",
+    "route": "blog/introducing-reseller-program",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "claude science easier to use and share",
+    "md_url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share.md",
+    "html_url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+    "route": "blog/claude-science-easier-to-use-and-share",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "salesforce in claude",
+    "md_url": "https://claude.com/resources/articles/salesforce-in-claude.md",
+    "html_url": "https://claude.com/resources/articles/salesforce-in-claude",
+    "route": "blog/salesforce-in-claude",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "auto model router",
+    "md_url": "https://claude.com/resources/articles/auto-model-router.md",
+    "html_url": "https://claude.com/resources/articles/auto-model-router",
+    "route": "blog/auto-model-router",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "dont let infrastructure slow down your agent build",
+    "md_url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build.md",
+    "html_url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+    "route": "blog/dont-let-infrastructure-slow-down-your-agent-build",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "make widgets",
+    "md_url": "https://claude.com/resources/articles/make-widgets.md",
+    "html_url": "https://claude.com/resources/articles/make-widgets",
+    "route": "blog/make-widgets",
     "kind": "blog"
   },
   {
@@ -1857,50 +1913,18 @@
   },
   {
     "group": "Blog",
+    "title": "explore artifacts",
+    "md_url": "https://claude.com/resources/articles/explore-artifacts.md",
+    "html_url": "https://claude.com/resources/articles/explore-artifacts",
+    "route": "blog/explore-artifacts",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "microsoft purview sensitivity labels",
     "md_url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels.md",
     "html_url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
     "route": "blog/microsoft-purview-sensitivity-labels",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "claude tag generally available in slack",
-    "md_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack.md",
-    "html_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
-    "route": "blog/claude-tag-generally-available-in-slack",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "workload authorization grant",
-    "md_url": "https://claude.com/resources/articles/workload-authorization-grant.md",
-    "html_url": "https://claude.com/resources/articles/workload-authorization-grant",
-    "route": "blog/workload-authorization-grant",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "intuit quickbooks in claude",
-    "md_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude.md",
-    "html_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
-    "route": "blog/intuit-quickbooks-in-claude",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "our prs doubled every 45 days",
-    "md_url": "https://claude.dev/blog/our-prs-doubled-every-45-days",
-    "html_url": "https://claude.dev/blog/our-prs-doubled-every-45-days",
-    "route": "blog/our-prs-doubled-every-45-days",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "unhobbling agent harnesses",
-    "md_url": "https://claude.dev/blog/unhobbling-agent-harnesses",
-    "html_url": "https://claude.dev/blog/unhobbling-agent-harnesses",
-    "route": "blog/unhobbling-agent-harnesses",
     "kind": "blog"
   },
   {
@@ -2717,6 +2741,14 @@
     "md_url": "https://claude.com/resources/articles/claude-security-public-beta.md",
     "html_url": "https://claude.com/resources/articles/claude-security-public-beta",
     "route": "blog/claude-security-public-beta",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "claude tag generally available in slack",
+    "md_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack.md",
+    "html_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+    "route": "blog/claude-tag-generally-available-in-slack",
     "kind": "blog"
   },
   {
@@ -3593,6 +3625,14 @@
   },
   {
     "group": "Blog",
+    "title": "intuit quickbooks in claude",
+    "md_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude.md",
+    "html_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+    "route": "blog/intuit-quickbooks-in-claude",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "j crew style advisor with claude",
     "md_url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude.md",
     "html_url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
@@ -3893,14 +3933,6 @@
     "md_url": "https://claude.com/resources/articles/running-an-ai-native-engineering-org.md",
     "html_url": "https://claude.com/resources/articles/running-an-ai-native-engineering-org",
     "route": "blog/running-an-ai-native-engineering-org",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "salesforce in claude",
-    "md_url": "https://claude.com/resources/articles/salesforce-in-claude.md",
-    "html_url": "https://claude.com/resources/articles/salesforce-in-claude",
-    "route": "blog/salesforce-in-claude",
     "kind": "blog"
   },
   {
@@ -4281,6 +4313,14 @@
   },
   {
     "group": "Blog",
+    "title": "workload authorization grant",
+    "md_url": "https://claude.com/resources/articles/workload-authorization-grant.md",
+    "html_url": "https://claude.com/resources/articles/workload-authorization-grant",
+    "route": "blog/workload-authorization-grant",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "workload identity federation",
     "md_url": "https://claude.com/resources/articles/workload-identity-federation.md",
     "html_url": "https://claude.com/resources/articles/workload-identity-federation",
@@ -4317,6 +4357,22 @@
     "md_url": "https://claude.com/resources/articles/zero-trust-for-ai-agents.md",
     "html_url": "https://claude.com/resources/articles/zero-trust-for-ai-agents",
     "route": "blog/zero-trust-for-ai-agents",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "unhobbling agent harnesses",
+    "md_url": "https://claude.dev/blog/unhobbling-agent-harnesses",
+    "html_url": "https://claude.dev/blog/unhobbling-agent-harnesses",
+    "route": "blog/unhobbling-agent-harnesses",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "our prs doubled every 45 days",
+    "md_url": "https://claude.dev/blog/our-prs-doubled-every-45-days",
+    "html_url": "https://claude.dev/blog/our-prs-doubled-every-45-days",
+    "route": "blog/our-prs-doubled-every-45-days",
     "kind": "blog"
   },
   {
@@ -4485,38 +4541,6 @@
     "md_url": "https://claude.dev/blog/seeing-like-an-agent",
     "html_url": "https://claude.dev/blog/seeing-like-an-agent",
     "route": "blog/seeing-like-an-agent",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "make widgets",
-    "md_url": "https://claude.com/resources/articles/make-widgets.md",
-    "html_url": "https://claude.com/resources/articles/make-widgets",
-    "route": "blog/make-widgets",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "auto model router",
-    "md_url": "https://claude.com/resources/articles/auto-model-router.md",
-    "html_url": "https://claude.com/resources/articles/auto-model-router",
-    "route": "blog/auto-model-router",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "introducing reseller program",
-    "md_url": "https://claude.com/resources/articles/introducing-reseller-program.md",
-    "html_url": "https://claude.com/resources/articles/introducing-reseller-program",
-    "route": "blog/introducing-reseller-program",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "dont let infrastructure slow down your agent build",
-    "md_url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build.md",
-    "html_url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
-    "route": "blog/dont-let-infrastructure-slow-down-your-agent-build",
     "kind": "blog"
   }
 ]

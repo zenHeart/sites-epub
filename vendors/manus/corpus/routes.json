@@ -457,6 +457,14 @@
   },
   {
     "group": "Manus: Features",
+    "title": "ai slides",
+    "md_url": "https://manus.im/features/ai-slides.md",
+    "html_url": "https://manus.im/features/ai-slides",
+    "route": "features/ai-slides",
+    "kind": "doc"
+  },
+  {
+    "group": "Manus: Features",
     "title": "app publishing",
     "md_url": "https://manus.im/features/app-publishing.md",
     "html_url": "https://manus.im/features/app-publishing",
@@ -673,6 +681,14 @@
   },
   {
     "group": "Blog",
+    "title": "learn ai with manus",
+    "md_url": "https://manus.im/blog/learn-ai-with-manus.md",
+    "html_url": "https://manus.im/blog/learn-ai-with-manus",
+    "route": "blog/learn-ai-with-manus",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "wally",
     "md_url": "https://manus.im/blog/wally.md",
     "html_url": "https://manus.im/blog/wally",
@@ -757,14 +773,6 @@
     "md_url": "https://manus.im/blog/manus-hosting-web-builder.md",
     "html_url": "https://manus.im/blog/manus-hosting-web-builder",
     "route": "blog/manus-hosting-web-builder",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "build a course business with manus web builder",
-    "md_url": "https://manus.im/blog/build-a-course-business-with-manus-web-builder.md",
-    "html_url": "https://manus.im/blog/build-a-course-business-with-manus-web-builder",
-    "route": "blog/build-a-course-business-with-manus-web-builder",
     "kind": "blog"
   },
   {
@@ -881,14 +889,6 @@
   },
   {
     "group": "Blog",
-    "title": "deep dive google drive connector",
-    "md_url": "https://manus.im/blog/deep-dive-google-drive-connector.md",
-    "html_url": "https://manus.im/blog/deep-dive-google-drive-connector",
-    "route": "blog/deep-dive-google-drive-connector",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
     "title": "manus similarweb upgrade",
     "md_url": "https://manus.im/blog/manus-similarweb-upgrade.md",
     "html_url": "https://manus.im/blog/manus-similarweb-upgrade",
@@ -961,26 +961,10 @@
   },
   {
     "group": "Blog",
-    "title": "deep dive gmail gcal connector",
-    "md_url": "https://manus.im/blog/deep-dive-gmail-gcal-connector.md",
-    "html_url": "https://manus.im/blog/deep-dive-gmail-gcal-connector",
-    "route": "blog/deep-dive-gmail-gcal-connector",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
     "title": "manus gpt image 2",
     "md_url": "https://manus.im/blog/manus-gpt-image-2.md",
     "html_url": "https://manus.im/blog/manus-gpt-image-2",
     "route": "blog/manus-gpt-image-2",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "prompts for brands",
-    "md_url": "https://manus.im/blog/prompts-for-brands.md",
-    "html_url": "https://manus.im/blog/prompts-for-brands",
-    "route": "blog/prompts-for-brands",
     "kind": "blog"
   },
   {
@@ -1041,14 +1025,6 @@
   },
   {
     "group": "Blog",
-    "title": "email agent tutorial",
-    "md_url": "https://manus.im/blog/email-agent-tutorial.md",
-    "html_url": "https://manus.im/blog/email-agent-tutorial",
-    "route": "blog/email-agent-tutorial",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
     "title": "manus agents telegram",
     "md_url": "https://manus.im/blog/manus-agents-telegram.md",
     "html_url": "https://manus.im/blog/manus-agents-telegram",
@@ -1061,14 +1037,6 @@
     "md_url": "https://manus.im/blog/manus-project-skills.md",
     "html_url": "https://manus.im/blog/manus-project-skills",
     "route": "blog/manus-project-skills",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "manus beginner prompts",
-    "md_url": "https://manus.im/blog/manus-beginner-prompts.md",
-    "html_url": "https://manus.im/blog/manus-beginner-prompts",
-    "route": "blog/manus-beginner-prompts",
     "kind": "blog"
   },
   {
@@ -1241,6 +1209,14 @@
   },
   {
     "group": "Blog",
+    "title": "can manus create slides",
+    "md_url": "https://manus.im/blog/can-manus-create-slides.md",
+    "html_url": "https://manus.im/blog/can-manus-create-slides",
+    "route": "blog/can-manus-create-slides",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "manus notion mcp use cases",
     "md_url": "https://manus.im/blog/manus-notion-mcp-use-cases.md",
     "html_url": "https://manus.im/blog/manus-notion-mcp-use-cases",
@@ -1297,82 +1273,58 @@
   },
   {
     "group": "Blog",
-    "title": "how make a multiplayer game",
-    "md_url": "https://manus.im/blog/how-make-a-multiplayer-game.md",
-    "html_url": "https://manus.im/blog/how-make-a-multiplayer-game",
-    "route": "blog/how-make-a-multiplayer-game",
+    "title": "customer stories",
+    "md_url": "https://manus.im/blog/customer-stories.md",
+    "html_url": "https://manus.im/blog/customer-stories",
+    "route": "blog/customer-stories",
     "kind": "blog"
   },
   {
     "group": "Blog",
-    "title": "how to make a 3d game",
-    "md_url": "https://manus.im/blog/how-to-make-a-3d-game.md",
-    "html_url": "https://manus.im/blog/how-to-make-a-3d-game",
-    "route": "blog/how-to-make-a-3d-game",
+    "title": "product",
+    "md_url": "https://manus.im/blog/product.md",
+    "html_url": "https://manus.im/blog/product",
+    "route": "blog/product",
     "kind": "blog"
   },
   {
     "group": "Blog",
-    "title": "best ai character generators",
-    "md_url": "https://manus.im/blog/best-ai-character-generators.md",
-    "html_url": "https://manus.im/blog/best-ai-character-generators",
-    "route": "blog/best-ai-character-generators",
+    "title": "presentation tools for education",
+    "md_url": "https://manus.im/blog/presentation-tools-for-education.md",
+    "html_url": "https://manus.im/blog/presentation-tools-for-education",
+    "route": "blog/presentation-tools-for-education",
     "kind": "blog"
   },
   {
     "group": "Blog",
-    "title": "game ideas",
-    "md_url": "https://manus.im/blog/game-ideas.md",
-    "html_url": "https://manus.im/blog/game-ideas",
-    "route": "blog/game-ideas",
+    "title": "vs canva",
+    "md_url": "https://manus.im/blog/vs-canva.md",
+    "html_url": "https://manus.im/blog/vs-canva",
+    "route": "blog/vs-canva",
     "kind": "blog"
   },
   {
     "group": "Blog",
-    "title": "how to make a mobile game",
-    "md_url": "https://manus.im/blog/how-to-make-a-mobile-game.md",
-    "html_url": "https://manus.im/blog/how-to-make-a-mobile-game",
-    "route": "blog/how-to-make-a-mobile-game",
+    "title": "vs gamma",
+    "md_url": "https://manus.im/blog/vs-gamma.md",
+    "html_url": "https://manus.im/blog/vs-gamma",
+    "route": "blog/vs-gamma",
     "kind": "blog"
   },
   {
     "group": "Blog",
-    "title": "ai game maker vs game engine",
-    "md_url": "https://manus.im/blog/ai-game-maker-vs-game-engine.md",
-    "html_url": "https://manus.im/blog/ai-game-maker-vs-game-engine",
-    "route": "blog/ai-game-maker-vs-game-engine",
+    "title": "ai website builders professional sites",
+    "md_url": "https://manus.im/blog/ai-website-builders-professional-sites.md",
+    "html_url": "https://manus.im/blog/ai-website-builders-professional-sites",
+    "route": "blog/ai-website-builders-professional-sites",
     "kind": "blog"
   },
   {
     "group": "Blog",
-    "title": "how to build your first game with ai",
-    "md_url": "https://manus.im/blog/how-to-build-your-first-game-with-ai.md",
-    "html_url": "https://manus.im/blog/how-to-build-your-first-game-with-ai",
-    "route": "blog/how-to-build-your-first-game-with-ai",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "best ai game makers for beginners",
-    "md_url": "https://manus.im/blog/best-ai-game-makers-for-beginners.md",
-    "html_url": "https://manus.im/blog/best-ai-game-makers-for-beginners",
-    "route": "blog/best-ai-game-makers-for-beginners",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "best ai tools for game development",
-    "md_url": "https://manus.im/blog/best-ai-tools-for-game-development.md",
-    "html_url": "https://manus.im/blog/best-ai-tools-for-game-development",
-    "route": "blog/best-ai-tools-for-game-development",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "learn ai with manus",
-    "md_url": "https://manus.im/blog/learn-ai-with-manus.md",
-    "html_url": "https://manus.im/blog/learn-ai-with-manus",
-    "route": "blog/learn-ai-with-manus",
+    "title": "best ai agents",
+    "md_url": "https://manus.im/blog/best-ai-agents.md",
+    "html_url": "https://manus.im/blog/best-ai-agents",
+    "route": "blog/best-ai-agents",
     "kind": "blog"
   },
   {
@@ -1393,18 +1345,10 @@
   },
   {
     "group": "Blog",
-    "title": "best ai agents",
-    "md_url": "https://manus.im/blog/best-ai-agents.md",
-    "html_url": "https://manus.im/blog/best-ai-agents",
-    "route": "blog/best-ai-agents",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "best replit alternatives",
-    "md_url": "https://manus.im/blog/best-replit-alternatives.md",
-    "html_url": "https://manus.im/blog/best-replit-alternatives",
-    "route": "blog/best-replit-alternatives",
+    "title": "best ai agents for desktop",
+    "md_url": "https://manus.im/blog/best-ai-agents-for-desktop.md",
+    "html_url": "https://manus.im/blog/best-ai-agents-for-desktop",
+    "route": "blog/best-ai-agents-for-desktop",
     "kind": "blog"
   },
   {
@@ -1417,178 +1361,10 @@
   },
   {
     "group": "Blog",
-    "title": "best ai agents for desktop",
-    "md_url": "https://manus.im/blog/best-ai-agents-for-desktop.md",
-    "html_url": "https://manus.im/blog/best-ai-agents-for-desktop",
-    "route": "blog/best-ai-agents-for-desktop",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "openclaw vs manus desktop",
-    "md_url": "https://manus.im/blog/openclaw-vs-manus-desktop.md",
-    "html_url": "https://manus.im/blog/openclaw-vs-manus-desktop",
-    "route": "blog/openclaw-vs-manus-desktop",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "best ai ecommerce website builders",
-    "md_url": "https://manus.im/blog/best-ai-ecommerce-website-builders.md",
-    "html_url": "https://manus.im/blog/best-ai-ecommerce-website-builders",
-    "route": "blog/best-ai-ecommerce-website-builders",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
     "title": "best ai app builders",
     "md_url": "https://manus.im/blog/best-ai-app-builders.md",
     "html_url": "https://manus.im/blog/best-ai-app-builders",
     "route": "blog/best-ai-app-builders",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "best ai video editing software",
-    "md_url": "https://manus.im/blog/best-ai-video-editing-software.md",
-    "html_url": "https://manus.im/blog/best-ai-video-editing-software",
-    "route": "blog/best-ai-video-editing-software",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "best ai portfolio makers",
-    "md_url": "https://manus.im/blog/best-ai-portfolio-makers.md",
-    "html_url": "https://manus.im/blog/best-ai-portfolio-makers",
-    "route": "blog/best-ai-portfolio-makers",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "best text to video ai",
-    "md_url": "https://manus.im/blog/best-text-to-video-ai.md",
-    "html_url": "https://manus.im/blog/best-text-to-video-ai",
-    "route": "blog/best-text-to-video-ai",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "veo3 video review",
-    "md_url": "https://manus.im/blog/veo3-video-review.md",
-    "html_url": "https://manus.im/blog/veo3-video-review",
-    "route": "blog/veo3-video-review",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "free pdf to ppt converters",
-    "md_url": "https://manus.im/blog/free-pdf-to-ppt-converters.md",
-    "html_url": "https://manus.im/blog/free-pdf-to-ppt-converters",
-    "route": "blog/free-pdf-to-ppt-converters",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "best ai productivity tools",
-    "md_url": "https://manus.im/blog/best-ai-productivity-tools.md",
-    "html_url": "https://manus.im/blog/best-ai-productivity-tools",
-    "route": "blog/best-ai-productivity-tools",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "best ai tools for code review",
-    "md_url": "https://manus.im/blog/best-ai-tools-for-code-review.md",
-    "html_url": "https://manus.im/blog/best-ai-tools-for-code-review",
-    "route": "blog/best-ai-tools-for-code-review",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "manus vs synthesia",
-    "md_url": "https://manus.im/blog/manus-vs-synthesia.md",
-    "html_url": "https://manus.im/blog/manus-vs-synthesia",
-    "route": "blog/manus-vs-synthesia",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "best landing page generator",
-    "md_url": "https://manus.im/blog/best-landing-page-generator.md",
-    "html_url": "https://manus.im/blog/best-landing-page-generator",
-    "route": "blog/best-landing-page-generator",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "best b2b sales presentations tools",
-    "md_url": "https://manus.im/blog/best-b2b-sales-presentations-tools.md",
-    "html_url": "https://manus.im/blog/best-b2b-sales-presentations-tools",
-    "route": "blog/best-b2b-sales-presentations-tools",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "best ai presentation makers",
-    "md_url": "https://manus.im/blog/best-ai-presentation-makers.md",
-    "html_url": "https://manus.im/blog/best-ai-presentation-makers",
-    "route": "blog/best-ai-presentation-makers",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "best ai image generator",
-    "md_url": "https://manus.im/blog/best-ai-image-generator.md",
-    "html_url": "https://manus.im/blog/best-ai-image-generator",
-    "route": "blog/best-ai-image-generator",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "best vibe coding tools",
-    "md_url": "https://manus.im/blog/best-vibe-coding-tools.md",
-    "html_url": "https://manus.im/blog/best-vibe-coding-tools",
-    "route": "blog/best-vibe-coding-tools",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "email automation ai writing tools",
-    "md_url": "https://manus.im/blog/email-automation-ai-writing-tools.md",
-    "html_url": "https://manus.im/blog/email-automation-ai-writing-tools",
-    "route": "blog/email-automation-ai-writing-tools",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "vibe coding tools non coder review",
-    "md_url": "https://manus.im/blog/vibe-coding-tools-non-coder-review.md",
-    "html_url": "https://manus.im/blog/vibe-coding-tools-non-coder-review",
-    "route": "blog/vibe-coding-tools-non-coder-review",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "ai website builders professional sites",
-    "md_url": "https://manus.im/blog/ai-website-builders-professional-sites.md",
-    "html_url": "https://manus.im/blog/ai-website-builders-professional-sites",
-    "route": "blog/ai-website-builders-professional-sites",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "best ai video generator",
-    "md_url": "https://manus.im/blog/best-ai-video-generator.md",
-    "html_url": "https://manus.im/blog/best-ai-video-generator",
-    "route": "blog/best-ai-video-generator",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "best ai text generator",
-    "md_url": "https://manus.im/blog/best-ai-text-generator.md",
-    "html_url": "https://manus.im/blog/best-ai-text-generator",
-    "route": "blog/best-ai-text-generator",
     "kind": "blog"
   },
   {
@@ -1601,10 +1377,122 @@
   },
   {
     "group": "Blog",
+    "title": "best ai ecommerce website builders",
+    "md_url": "https://manus.im/blog/best-ai-ecommerce-website-builders.md",
+    "html_url": "https://manus.im/blog/best-ai-ecommerce-website-builders",
+    "route": "blog/best-ai-ecommerce-website-builders",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "best ai image generator",
+    "md_url": "https://manus.im/blog/best-ai-image-generator.md",
+    "html_url": "https://manus.im/blog/best-ai-image-generator",
+    "route": "blog/best-ai-image-generator",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "best ai portfolio makers",
+    "md_url": "https://manus.im/blog/best-ai-portfolio-makers.md",
+    "html_url": "https://manus.im/blog/best-ai-portfolio-makers",
+    "route": "blog/best-ai-portfolio-makers",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "best ai presentation makers",
+    "md_url": "https://manus.im/blog/best-ai-presentation-makers.md",
+    "html_url": "https://manus.im/blog/best-ai-presentation-makers",
+    "route": "blog/best-ai-presentation-makers",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "best ai productivity tools",
+    "md_url": "https://manus.im/blog/best-ai-productivity-tools.md",
+    "html_url": "https://manus.im/blog/best-ai-productivity-tools",
+    "route": "blog/best-ai-productivity-tools",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "best ai text generator",
+    "md_url": "https://manus.im/blog/best-ai-text-generator.md",
+    "html_url": "https://manus.im/blog/best-ai-text-generator",
+    "route": "blog/best-ai-text-generator",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "best ai tools for code review",
+    "md_url": "https://manus.im/blog/best-ai-tools-for-code-review.md",
+    "html_url": "https://manus.im/blog/best-ai-tools-for-code-review",
+    "route": "blog/best-ai-tools-for-code-review",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "best ai video editing software",
+    "md_url": "https://manus.im/blog/best-ai-video-editing-software.md",
+    "html_url": "https://manus.im/blog/best-ai-video-editing-software",
+    "route": "blog/best-ai-video-editing-software",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "best ai video generator",
+    "md_url": "https://manus.im/blog/best-ai-video-generator.md",
+    "html_url": "https://manus.im/blog/best-ai-video-generator",
+    "route": "blog/best-ai-video-generator",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "best b2b sales presentations tools",
+    "md_url": "https://manus.im/blog/best-b2b-sales-presentations-tools.md",
+    "html_url": "https://manus.im/blog/best-b2b-sales-presentations-tools",
+    "route": "blog/best-b2b-sales-presentations-tools",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "best chatgpt alternatives",
     "md_url": "https://manus.im/blog/best-chatgpt-alternatives.md",
     "html_url": "https://manus.im/blog/best-chatgpt-alternatives",
     "route": "blog/best-chatgpt-alternatives",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "best landing page generator",
+    "md_url": "https://manus.im/blog/best-landing-page-generator.md",
+    "html_url": "https://manus.im/blog/best-landing-page-generator",
+    "route": "blog/best-landing-page-generator",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "best replit alternatives",
+    "md_url": "https://manus.im/blog/best-replit-alternatives.md",
+    "html_url": "https://manus.im/blog/best-replit-alternatives",
+    "route": "blog/best-replit-alternatives",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "best text to video ai",
+    "md_url": "https://manus.im/blog/best-text-to-video-ai.md",
+    "html_url": "https://manus.im/blog/best-text-to-video-ai",
+    "route": "blog/best-text-to-video-ai",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "best vibe coding tools",
+    "md_url": "https://manus.im/blog/best-vibe-coding-tools.md",
+    "html_url": "https://manus.im/blog/best-vibe-coding-tools",
+    "route": "blog/best-vibe-coding-tools",
     "kind": "blog"
   },
   {
@@ -1617,6 +1505,54 @@
   },
   {
     "group": "Blog",
+    "title": "build a course business with manus web builder",
+    "md_url": "https://manus.im/blog/build-a-course-business-with-manus-web-builder.md",
+    "html_url": "https://manus.im/blog/build-a-course-business-with-manus-web-builder",
+    "route": "blog/build-a-course-business-with-manus-web-builder",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "deep dive gmail gcal connector",
+    "md_url": "https://manus.im/blog/deep-dive-gmail-gcal-connector.md",
+    "html_url": "https://manus.im/blog/deep-dive-gmail-gcal-connector",
+    "route": "blog/deep-dive-gmail-gcal-connector",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "deep dive google drive connector",
+    "md_url": "https://manus.im/blog/deep-dive-google-drive-connector.md",
+    "html_url": "https://manus.im/blog/deep-dive-google-drive-connector",
+    "route": "blog/deep-dive-google-drive-connector",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "email agent tutorial",
+    "md_url": "https://manus.im/blog/email-agent-tutorial.md",
+    "html_url": "https://manus.im/blog/email-agent-tutorial",
+    "route": "blog/email-agent-tutorial",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "email automation ai writing tools",
+    "md_url": "https://manus.im/blog/email-automation-ai-writing-tools.md",
+    "html_url": "https://manus.im/blog/email-automation-ai-writing-tools",
+    "route": "blog/email-automation-ai-writing-tools",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "free pdf to ppt converters",
+    "md_url": "https://manus.im/blog/free-pdf-to-ppt-converters.md",
+    "html_url": "https://manus.im/blog/free-pdf-to-ppt-converters",
+    "route": "blog/free-pdf-to-ppt-converters",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "lovable vs replit vs manus",
     "md_url": "https://manus.im/blog/lovable-vs-replit-vs-manus.md",
     "html_url": "https://manus.im/blog/lovable-vs-replit-vs-manus",
@@ -1625,50 +1561,10 @@
   },
   {
     "group": "Blog",
-    "title": "can manus create slides",
-    "md_url": "https://manus.im/blog/can-manus-create-slides.md",
-    "html_url": "https://manus.im/blog/can-manus-create-slides",
-    "route": "blog/can-manus-create-slides",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "presentation tools for education",
-    "md_url": "https://manus.im/blog/presentation-tools-for-education.md",
-    "html_url": "https://manus.im/blog/presentation-tools-for-education",
-    "route": "blog/presentation-tools-for-education",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "vs gamma",
-    "md_url": "https://manus.im/blog/vs-gamma.md",
-    "html_url": "https://manus.im/blog/vs-gamma",
-    "route": "blog/vs-gamma",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "vs canva",
-    "md_url": "https://manus.im/blog/vs-canva.md",
-    "html_url": "https://manus.im/blog/vs-canva",
-    "route": "blog/vs-canva",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "customer stories",
-    "md_url": "https://manus.im/blog/customer-stories.md",
-    "html_url": "https://manus.im/blog/customer-stories",
-    "route": "blog/customer-stories",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "product",
-    "md_url": "https://manus.im/blog/product.md",
-    "html_url": "https://manus.im/blog/product",
-    "route": "blog/product",
+    "title": "manus beginner prompts",
+    "md_url": "https://manus.im/blog/manus-beginner-prompts.md",
+    "html_url": "https://manus.im/blog/manus-beginner-prompts",
+    "route": "blog/manus-beginner-prompts",
     "kind": "blog"
   },
   {
@@ -1677,6 +1573,46 @@
     "md_url": "https://manus.im/blog/manus-plan-mode.md",
     "html_url": "https://manus.im/blog/manus-plan-mode",
     "route": "blog/manus-plan-mode",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "manus vs synthesia",
+    "md_url": "https://manus.im/blog/manus-vs-synthesia.md",
+    "html_url": "https://manus.im/blog/manus-vs-synthesia",
+    "route": "blog/manus-vs-synthesia",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "openclaw vs manus desktop",
+    "md_url": "https://manus.im/blog/openclaw-vs-manus-desktop.md",
+    "html_url": "https://manus.im/blog/openclaw-vs-manus-desktop",
+    "route": "blog/openclaw-vs-manus-desktop",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "prompts for brands",
+    "md_url": "https://manus.im/blog/prompts-for-brands.md",
+    "html_url": "https://manus.im/blog/prompts-for-brands",
+    "route": "blog/prompts-for-brands",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "veo3 video review",
+    "md_url": "https://manus.im/blog/veo3-video-review.md",
+    "html_url": "https://manus.im/blog/veo3-video-review",
+    "route": "blog/veo3-video-review",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "vibe coding tools non coder review",
+    "md_url": "https://manus.im/blog/vibe-coding-tools-non-coder-review.md",
+    "html_url": "https://manus.im/blog/vibe-coding-tools-non-coder-review",
+    "route": "blog/vibe-coding-tools-non-coder-review",
     "kind": "blog"
   }
 ]
