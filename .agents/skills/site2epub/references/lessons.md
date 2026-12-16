@@ -1670,3 +1670,94 @@ llms.txt 里的公告写明：**扣子将于 12 月 11 日正式升级为 TRAE �
 卡了 11.5 分钟零写入）。
 **所以判据要两条一起看**：零写入超 10 分钟 **且** socket 大量停在 CLOSE_WAIT 才算挂死；
 只有零写入而 socket 正常 → 那是正常的慢，不是卡死（§51.5 第 1 条据此补正）。
+
+---
+
+## 53. 枚举面被 WAF 挡 → 路由静默归零，而 fetch 仍报 `ok:true`（grok，2026-12-17）
+
+### 53.1 症状
+
+2026-12-17 每日增量，`fetch --id grok` 返回
+
+```json
+{"ok": true, "vendor": "grok", "fetched": 0, "skipped": 115, "entries": 115}
+```
+
+**零警告、零报错**，但 HEAD 的 routes.json 是 **442** 条 —— 整本书 **327 章**静默消失：
+
+| group | HEAD | 本轮 | 差 |
+|---|---|---|---|
+| Build / Grok / Grok Bot / Overview / X Subscription | 115 | 115 | 0 |
+| **Grok Help Center** | 157 | **0** | -157 |
+| **News** | 97 | **0** | -97 |
+| **Grok Product** | 21 | **0** | -21 |
+| **Bot Guides** | 52 | **0** | -52 |
+
+这四组**全部**来自 grok.com / spacexsi.com 两个站外域；只有 docs.grok.com 那五组活着。
+下一轮重跑仍然 115 条 —— 不是抖动，是稳定复现。
+
+### 53.2 根因：WAF 挑战页 + 一处被吞掉的异常
+
+1. **Cloudflare 挑战**：05:04–05:19 期间 `grok.com` 全站 403，body 是
+   `<title>Just a moment...</title>`（challenges.cloudflare.com）。`docs.grok.com`
+   与 `spacexsi.com` 同期正常 —— 所以「同站不同 host 表现不同」是这条的指纹。
+2. **异常被吞**：`compile.py` 拼 blog_html 时，
+   ```python
+   sitemap = fetch_text(_origin(vendor.blog_url) + "/sitemap.xml")
+   ...
+   except Exception:
+       pass
+   ```
+   sitemap 抓取失败 → 静默跳过 → `blog_html` 里没有 grok.com 的 `<loc>`。
+3. **枚举面无「下限」概念**：`grok_site_entries()` 把各个面的结果并集起来，
+   一个面挂了就少一组，**没有「这组应该有 157 条」这种断言**。
+   两个外域面同时被挡 → 结果集为空 → `discover_entries` 仍然拿到了 115 条（docs 面），
+   于是 `if not entries: raise` 这道闸门也不触发 → **fetch 报成功**。
+
+> **判据**：一个厂商的路由数**暴跌到只剩某一个枚举面的规模**，
+> 且 `fetched=0`，几乎必然是「某个枚举面挂了」，不是「上游下架了」。
+> `fetched=0` + 路由数腰斩 = 枚举面故障的组合指纹。
+
+### 53.3 同一堵墙的另一种表现：cursor 硬失败
+
+`fetch --id cursor` 报
+`fetch failed after 3 tries: https://cursor.com/docs/release-notes: HTTP Error 403`。
+根因是那条 URL 现在 **308 跳到 `https://grok.com/product/build/changelog`**（§52 已记过
+上游把 Cursor 的 release-notes 合并成 Grok Build changelog），于是 cursor 的枚举
+顺着跳转落进了 grok.com 的挑战页。
+
+**好消息**：cursor 的 fetch 是**硬失败**（rc=1，异常没被吞），routes.json 保持 510 条不变，
+语料零损失。**同一天、同一堵墙，一个厂商静默掉 327 章，另一个厂商只是没更新** ——
+差别只在「异常有没有被 catch 掉」。
+
+### 53.4 处置：先取证，再恢复（复用 §52 的三件套）
+
+本次 grok 的 327 条按 §52 的三条证据逐条核过：
+
+| 证据 | 实测 |
+|---|---|
+| ① 路由仍在上游 sitemap | 502 个 `<loc>`（05:16 抓，Cloudflare 封之前），含 157 个 `/help/` + 26 个 `/product/` |
+| ② 线上 URL 仍返回正文 | 恢复后 285/327 页当天重抓成功（封禁解除后），42 页因仍在挑战窗口内回退缓存 |
+| ③ 磁盘上有缓存副本 | 327/327，合计 21.2MB，**0 个 0 字节页** |
+
+三条齐了 → 是**内容丢失**不是下线 → 用
+`.agents/skills/site2epub/scripts/restore_dropped_routes.py grok` 恢复：
+`routes.json` 442 → 285 页刷新 + 42 页回退缓存 + 0 错误。
+cloudflare 封禁解除后（05:24）再跑一次 `fetch --id grok`，枚举回到 **443** 条
+（442 + 1 篇新 News），彻底自愈。
+
+### 53.5 怎么防止复发
+
+1. **每轮必跑 `scope_gate.py`**：它是唯一拦住本次事故的闸门
+   （路由数 vs HEAD）。**fetch 报 `ok:true` 不等于路由没丢**（§17/§20/§29/§52 同一规律，
+   本条是它的「WAF 变体」）。
+2. **枚举面失败要响**：任何 `except Exception: pass` 罩着的枚举源，
+   都应当至少在**日志里留痕**。本次静默的根源是「抓不到」和「抓到了但是空的」
+   在结果里长得一模一样。
+3. **同站多域要分别探**：docs.grok.com 通 ≠ grok.com 通。
+   判定枚举面是否健康时，**逐个 host 单独探**，别用一个 host 的成功推断另一个。
+4. **WAF 挑战页的指纹**：HTTP 403 + `<title>Just a moment...</title>` +
+   `challenges.cloudflare.com`（约 5KB）。它不是「源站 404」，
+   重试同一 URL 无效（本次连换 UA + 完整浏览器头都被挡），只能等。
+5. **cursor 的教训**：`cursor.com/docs/*` 里有指向 grok.com 的 308，
+   所以 cursor 的健康度依赖 grok.com 的可达性 —— 抓 cursor 之前先探 grok.com。

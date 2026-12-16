@@ -50,6 +50,19 @@ REVIEWED_REMOVALS: dict[str, dict[str, str]] = {
         # book loses two empty chapters, not two pages of documentation.
         "inspiration": "client-rendered shell, no body text (75 chars in HEAD corpus, 35 live); unlinked by the site",
         "make3d": "client-rendered shell, no body text (124 chars in HEAD corpus, 27 live); unlinked by the site",
+        # https://www.kimi.com/academy/sre-incident-agent — probed 2026-12-17.
+        # Kimi's /academy hub is the enumeration surface for these tutorials
+        # (lessons §17), and the hub still links EVERY sibling tutorial
+        # (game-advisor-agent, mini-game-studio, financial-modeling-agent,
+        # hk-ipo-scan-agent, and the newly added kimi-build-mobile-apps all
+        # appear once in the hub payload) but this one appears ZERO times —
+        # upstream unlinked it. The article URL itself is a SPA catch-all:
+        # /academy/sre-incident-agent and /academy/this-page-does-not-exist
+        # both redirect to /academy/ and return the byte-identical index
+        # (3302 chars of text), so there is no individual article left to
+        # fetch. Unlike the 11 academy tutorials that came BACK on 2026-12-16,
+        # this one is no longer published.
+        "academy/sre-incident-agent": "upstream unlinked it from the /academy hub (the hub still lists every sibling tutorial but not this one) and the URL is an SPA catch-all that serves the academy index, so the article is no longer published",
         # NOTE (2026-12-16): the 11 /academy/* tutorials that were registered
         # here on 2026-12-08 are BACK in the book — upstream re-published them
         # (the /academy hub crawl surfaces all 11 again; kimi's academy group
@@ -128,6 +141,14 @@ REVIEWED_REMOVALS: dict[str, dict[str, str]] = {
         # The topic itself is still covered by gemini-app/15146780 ("Use Gems in
         # Gemini Apps") and gemini-app/15236321 ("Get started with Gems").
         "gemini-app/16802014": "article retired upstream; its id was reused for an unrelated Opal FAQ",
+        # https://antigravity.google/docs/pay-as-you-go — probed 2026-12-17: the
+        # URL now 308-redirects to https://antigravity.google/docs/gemini-api/,
+        # i.e. upstream moved the page onto the Gemini API docs index. The
+        # successor is IN the book as the new route "antigravity/gemini-api"
+        # (added by the same fetch), so the topic keeps its chapter. A bogus
+        # path on the same host answers a real 404 (3097 chars of markup), so
+        # the redirect is a deliberate upstream move, not a soft-404 SPA.
+        "antigravity/pay-as-you-go": "upstream moved the page: the URL now 308s to antigravity.google/docs/gemini-api/, and that successor is in the book as the new route antigravity/gemini-api",
     },
     # ------------------------------------------------------------------
     # 2026-12-07: xAI 收购 Cursor + 站点搬家（lessons §44/§48）
@@ -258,6 +279,13 @@ REVIEWED_REMOVALS: dict[str, dict[str, str]] = {
         "help/models-and-usage/token-rate": "upstream moved this help article into docs.grok.com/x-subscription/** (e.g. help/account-and-billing/cancel -> docs.grok.com/x-subscription/cancel); it is collected in the grok book as X Subscription",
         "help/the-x-subscription/overview": "upstream moved this help article into docs.grok.com/x-subscription/** (e.g. help/account-and-billing/cancel -> docs.grok.com/x-subscription/cancel); it is collected in the grok book as X Subscription",
         "help/troubleshooting/sign-in-domains": "upstream moved this help article into docs.grok.com/x-subscription/** (e.g. help/account-and-billing/cancel -> docs.grok.com/x-subscription/cancel); it is collected in the grok book as X Subscription",
+        # https://docs.grok.com/build/agents-window/origin/ci-optimizer — probed
+        # 2026-12-17: the route answers 404, and a deliberately bogus sibling
+        # path (/build/agents-window/origin/zzz-not-a-real-page-xyz) answers 404
+        # with the byte-identical body (104223 vs 104224 bytes), so this is a
+        # real 404 page and not a soft-404 SPA shell. Upstream deleted the
+        # page; nothing links to it any more.
+        "docs/origin/ci-optimizer": "upstream removed the page (live 404, and a bogus sibling path returns the byte-identical 404 body); the page no longer exists",
     },
     "grok": {
         "developers/quickstart": "open-platform API documentation (API quickstart / model API / REST endpoint reference); out of the book per the scope rule (product book, not API book)",
