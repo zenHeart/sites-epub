@@ -3257,6 +3257,14 @@
   },
   {
     "group": "News",
+    "title": "grok build enterprise updates",
+    "md_url": "https://grok.com/news/grok-build-enterprise-updates",
+    "html_url": "https://grok.com/news/grok-build-enterprise-updates",
+    "route": "news/grok-build-enterprise-updates",
+    "kind": "blog"
+  },
+  {
+    "group": "News",
     "title": "grok 4 7",
     "md_url": "https://spacexsi.com/news/grok-4-7",
     "html_url": "https://spacexsi.com/news/grok-4-7",

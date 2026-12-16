@@ -426,5 +426,11 @@
   "https://file.cdn.minimax.io/public/fle-fig2_main_results-2-1796443505053.png?x-oss-process=image/format,webp": "06a1187e1d9d_fle-fig2_main_results-2-1796443505053.png",
   "https://file.cdn.minimax.io/public/mflashkv-architecture-2-1796705006025.png?x-oss-process=image/format,webp": "65efd2729328_mflashkv-architecture-2-1796705006025.png",
   "https://file.cdn.minimax.io/public/mflashkv-overview-1-1796705006025.png?x-oss-process=image/format,webp": "1cc9075a8bd7_mflashkv-overview-1-1796705006025.png",
-  "https://file.cdn.minimax.io/public/mflashkv-cost-comparison-3-1796705006025.png?x-oss-process=image/format,webp": "9b604a8e6448_mflashkv-cost-comparison-3-1796705006025.png"
+  "https://file.cdn.minimax.io/public/mflashkv-cost-comparison-3-1796705006025.png?x-oss-process=image/format,webp": "9b604a8e6448_mflashkv-cost-comparison-3-1796705006025.png",
+  "https://file.cdn.minimax.io/public/m4-rl-mopd/02-context-pos-logprob-gap-1797401802002.png?x-oss-process=image/format,webp": "25d75bdd1913_02-context-pos-logprob-gap-1797401802002.png",
+  "https://file.cdn.minimax.io/public/m4-rl-mopd/04-mopd-horizon-expansion-1797401802004.png?x-oss-process=image/format,webp": "cdb061a2a23e_04-mopd-horizon-expansion-1797401802004.png",
+  "https://file.cdn.minimax.io/public/m4-rl-mopd/03-context-drift-schematic-1797401802003.png?x-oss-process=image/format,webp": "e39d82fabbdc_03-context-drift-schematic-1797401802003.png",
+  "https://file.cdn.minimax.io/public/m4-rl-mopd/06-mopd-muon-momentum-1797401802006.png?x-oss-process=image/format,webp": "87076677b3ed_06-mopd-muon-momentum-1797401802006.png",
+  "https://file.cdn.minimax.io/public/m4-rl-mopd/05-simpson-region-gap-1797401802005.png?x-oss-process=image/format,webp": "f45158ae5167_05-simpson-region-gap-1797401802005.png",
+  "https://file.cdn.minimax.io/public/m4-rl-mopd/01-reasoning-effort-joint-penalty-1797401802001.png?x-oss-process=image/format,webp": "c0a70fa2d3b8_01-reasoning-effort-joint-penalty-1797401802001.png"
 }

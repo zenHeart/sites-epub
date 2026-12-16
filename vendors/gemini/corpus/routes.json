@@ -401,6 +401,14 @@
   },
   {
     "group": "Antigravity",
+    "title": "Workspace trust",
+    "md_url": "https://antigravity.google/docs/workspace-trust.md",
+    "html_url": "https://antigravity.google/docs/workspace-trust",
+    "route": "antigravity/workspace-trust",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
     "title": "Review changes",
     "md_url": "https://antigravity.google/docs/review-changes.md",
     "html_url": "https://antigravity.google/docs/review-changes",
@@ -1257,10 +1265,18 @@
   },
   {
     "group": "Antigravity",
-    "title": "Enterprise",
-    "md_url": "https://antigravity.google/docs/enterprise.md",
-    "html_url": "https://antigravity.google/docs/enterprise",
-    "route": "antigravity/enterprise",
+    "title": "Business overview",
+    "md_url": "https://antigravity.google/docs/business.md",
+    "html_url": "https://antigravity.google/docs/business",
+    "route": "antigravity/business",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Gemini API",
+    "md_url": "https://antigravity.google/docs/gemini-api.md",
+    "html_url": "https://antigravity.google/docs/gemini-api",
+    "route": "antigravity/gemini-api",
     "kind": "doc"
   },
   {
@@ -1273,10 +1289,66 @@
   },
   {
     "group": "Antigravity",
-    "title": "Pay as you go",
-    "md_url": "https://antigravity.google/docs/pay-as-you-go.md",
-    "html_url": "https://antigravity.google/docs/pay-as-you-go",
-    "route": "antigravity/pay-as-you-go",
+    "title": "Gemini Team plans",
+    "md_url": "https://antigravity.google/docs/teams.md",
+    "html_url": "https://antigravity.google/docs/teams",
+    "route": "antigravity/teams",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Gemini Enterprise plans",
+    "md_url": "https://antigravity.google/docs/enterprise.md",
+    "html_url": "https://antigravity.google/docs/enterprise",
+    "route": "antigravity/enterprise",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Gemini admin console",
+    "md_url": "https://antigravity.google/docs/business/gemini-admin-console.md",
+    "html_url": "https://antigravity.google/docs/business/gemini-admin-console",
+    "route": "antigravity/business/gemini-admin-console",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Enterprise authentication",
+    "md_url": "https://antigravity.google/docs/business/authentication.md",
+    "html_url": "https://antigravity.google/docs/business/authentication",
+    "route": "antigravity/business/authentication",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Google Cloud console",
+    "md_url": "https://antigravity.google/docs/business/security.md",
+    "html_url": "https://antigravity.google/docs/business/security",
+    "route": "antigravity/business/security",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Models and hybrid execution",
+    "md_url": "https://antigravity.google/docs/business/models.md",
+    "html_url": "https://antigravity.google/docs/business/models",
+    "route": "antigravity/business/models",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Networking and endpoints",
+    "md_url": "https://antigravity.google/docs/business/networking.md",
+    "html_url": "https://antigravity.google/docs/business/networking",
+    "route": "antigravity/business/networking",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Business troubleshooting",
+    "md_url": "https://antigravity.google/docs/business/troubleshooting.md",
+    "html_url": "https://antigravity.google/docs/business/troubleshooting",
+    "route": "antigravity/business/troubleshooting",
     "kind": "doc"
   },
   {
@@ -4045,6 +4117,30 @@
     "md_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
     "html_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
     "route": "blog/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "gemini decision 2",
+    "md_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "html_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "route": "blog/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "gemini titanium frontier cyber defense",
+    "md_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "html_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "route": "blog/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "gemini live duplex 1",
+    "md_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "html_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "route": "blog/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
     "kind": "blog"
   },
   {

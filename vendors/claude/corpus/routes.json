@@ -1849,6 +1849,38 @@
   },
   {
     "group": "Blog",
+    "title": "how the claude code team uses artifacts",
+    "md_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts.md",
+    "html_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+    "route": "blog/how-the-claude-code-team-uses-artifacts",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "rethinking claude code best practices",
+    "md_url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
+    "html_url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
+    "route": "blog/rethinking-claude-code-best-practices",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "connect plugins with claude account",
+    "md_url": "https://claude.com/resources/articles/connect-plugins-with-claude-account.md",
+    "html_url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+    "route": "blog/connect-plugins-with-claude-account",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "claude for microsoft 365 enterprise",
+    "md_url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise.md",
+    "html_url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+    "route": "blog/claude-for-microsoft-365-enterprise",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "claude science easier to use and share",
     "md_url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share.md",
     "html_url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
@@ -1893,38 +1925,6 @@
     "md_url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition.md",
     "html_url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
     "route": "blog/giving-defenders-the-advantage-in-the-ai-transition",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "claude duet waitlist lifted",
-    "md_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted.md",
-    "html_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-    "route": "blog/claude-duet-waitlist-lifted",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "async tools",
-    "md_url": "https://claude.com/resources/articles/async-tools.md",
-    "html_url": "https://claude.com/resources/articles/async-tools",
-    "route": "blog/async-tools",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "explore artifacts",
-    "md_url": "https://claude.com/resources/articles/explore-artifacts.md",
-    "html_url": "https://claude.com/resources/articles/explore-artifacts",
-    "route": "blog/explore-artifacts",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "microsoft purview sensitivity labels",
-    "md_url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels.md",
-    "html_url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
-    "route": "blog/microsoft-purview-sensitivity-labels",
     "kind": "blog"
   },
   {
@@ -2061,6 +2061,14 @@
     "md_url": "https://claude.com/resources/articles/artifacts-in-claude-code.md",
     "html_url": "https://claude.com/resources/articles/artifacts-in-claude-code",
     "route": "blog/artifacts-in-claude-code",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "async tools",
+    "md_url": "https://claude.com/resources/articles/async-tools.md",
+    "html_url": "https://claude.com/resources/articles/async-tools",
+    "route": "blog/async-tools",
     "kind": "blog"
   },
   {
@@ -2461,6 +2469,14 @@
     "md_url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security.md",
     "html_url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
     "route": "blog/claude-duet-safety-privacy-and-security",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "claude duet waitlist lifted",
+    "md_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted.md",
+    "html_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+    "route": "blog/claude-duet-waitlist-lifted",
     "kind": "blog"
   },
   {
@@ -3069,6 +3085,14 @@
     "md_url": "https://claude.com/resources/articles/expanding-claude-for-nonprofits.md",
     "html_url": "https://claude.com/resources/articles/expanding-claude-for-nonprofits",
     "route": "blog/expanding-claude-for-nonprofits",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "explore artifacts",
+    "md_url": "https://claude.com/resources/articles/explore-artifacts.md",
+    "html_url": "https://claude.com/resources/articles/explore-artifacts",
+    "route": "blog/explore-artifacts",
     "kind": "blog"
   },
   {
@@ -3733,6 +3757,14 @@
     "md_url": "https://claude.com/resources/articles/message-threads.md",
     "html_url": "https://claude.com/resources/articles/message-threads",
     "route": "blog/message-threads",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "microsoft purview sensitivity labels",
+    "md_url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels.md",
+    "html_url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+    "route": "blog/microsoft-purview-sensitivity-labels",
     "kind": "blog"
   },
   {

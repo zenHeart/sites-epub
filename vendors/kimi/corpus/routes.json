@@ -161,6 +161,14 @@
   },
   {
     "group": "Academy \u6559\u7a0b",
+    "title": "kimi build mobile apps",
+    "md_url": "https://www.kimi.com/academy/kimi-build-mobile-apps",
+    "html_url": "https://www.kimi.com/academy/kimi-build-mobile-apps",
+    "route": "academy/kimi-build-mobile-apps",
+    "kind": "doc"
+  },
+  {
+    "group": "Academy \u6559\u7a0b",
     "title": "kimi work office plugin update",
     "md_url": "https://www.kimi.com/academy/kimi-work-office-plugin-update",
     "html_url": "https://www.kimi.com/academy/kimi-work-office-plugin-update",
@@ -245,14 +253,6 @@
     "md_url": "https://www.kimi.com/academy/game-advisor-agent",
     "html_url": "https://www.kimi.com/academy/game-advisor-agent",
     "route": "academy/game-advisor-agent",
-    "kind": "doc"
-  },
-  {
-    "group": "Academy \u6559\u7a0b",
-    "title": "sre incident agent",
-    "md_url": "https://www.kimi.com/academy/sre-incident-agent",
-    "html_url": "https://www.kimi.com/academy/sre-incident-agent",
-    "route": "academy/sre-incident-agent",
     "kind": "doc"
   },
   {

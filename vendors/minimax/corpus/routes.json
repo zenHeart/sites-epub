@@ -369,6 +369,14 @@
   },
   {
     "group": "Blog",
+    "title": "m4 rl mopd",
+    "md_url": "https://www.minimax.io/blog/m4-rl-mopd",
+    "html_url": "https://www.minimax.io/blog/m4-rl-mopd",
+    "route": "blog/m4-rl-mopd",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "mflashkv open",
     "md_url": "https://www.minimax.io/blog/mflashkv-open",
     "html_url": "https://www.minimax.io/blog/mflashkv-open",

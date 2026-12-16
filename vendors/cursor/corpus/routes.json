@@ -1393,14 +1393,6 @@
   },
   {
     "group": "Cursor: Docs",
-    "title": "Origin \u2014 CI optimizer",
-    "md_url": "https://docs.grok.com/build/agents-window/origin/ci-optimizer.md",
-    "html_url": "https://docs.grok.com/build/agents-window/origin/ci-optimizer",
-    "route": "docs/origin/ci-optimizer",
-    "kind": "doc"
-  },
-  {
-    "group": "Cursor: Docs",
     "title": "Origin \u2014 Apps",
     "md_url": "https://docs.grok.com/build/agents-window/origin/apps.md",
     "html_url": "https://docs.grok.com/build/agents-window/origin/apps",
@@ -2073,6 +2065,14 @@
   },
   {
     "group": "Cursor: Docs",
+    "title": "Teams \u2014 Agentic settings",
+    "md_url": "https://docs.grok.com/build/agents-window/account/teams/agentic-settings.md",
+    "html_url": "https://docs.grok.com/build/agents-window/account/teams/agentic-settings",
+    "route": "docs/account/teams/agentic-settings",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
     "title": "Teams \u2014 Analytics",
     "md_url": "https://docs.grok.com/build/agents-window/account/teams/analytics.md",
     "html_url": "https://docs.grok.com/build/agents-window/account/teams/analytics",
@@ -2133,6 +2133,14 @@
     "md_url": "https://docs.grok.com/build/agents-window/enterprise/organization-groups.md",
     "html_url": "https://docs.grok.com/build/agents-window/enterprise/organization-groups",
     "route": "docs/enterprise/organization-groups",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Enterprise \u2014 Custom roles",
+    "md_url": "https://docs.grok.com/build/agents-window/enterprise/custom-roles.md",
+    "html_url": "https://docs.grok.com/build/agents-window/enterprise/custom-roles",
+    "route": "docs/enterprise/custom-roles",
     "kind": "doc"
   },
   {
