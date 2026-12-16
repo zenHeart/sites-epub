@@ -1,28 +1,28 @@
 {
   "codex": {
-    "sha256": "59688a63e2fa309286891f33478f9cd8ee11a879fb6ec7b9e12f0219e190130c",
-    "packed_at": "2026-12-14T21:48:29Z",
+    "sha256": "49ab58e0ccb958f86f17d4b1333fcbe078ab4728fc36c8a9672dfbbe0f6b3f99",
+    "packed_at": "2026-12-16T22:14:47Z",
     "chapters": 250
   },
   "claude": {
-    "sha256": "233fcff79439fe7938d10fbdf56227c3896501e4cac7a820362725a33a45958e",
-    "packed_at": "2026-12-15T22:02:50Z",
-    "chapters": 568
+    "sha256": "ba06f5bfbbf3859a086000d6701806eb95ff12f8b2fa5789216dd519fcef8eb2",
+    "packed_at": "2026-12-16T22:19:12Z",
+    "chapters": 572
   },
   "cursor": {
-    "sha256": "cc9ee3a1b11c126242629c6f32ae110c93acecef1368dd5aa8cde5d35a6cde3b",
-    "packed_at": "2026-12-15T22:04:19Z",
-    "chapters": 510
+    "sha256": "ecfca714f1054eff8714a945e6da7bf690822870986ee95cf2be164010ad9d75",
+    "packed_at": "2026-12-16T22:21:30Z",
+    "chapters": 511
   },
   "grok": {
-    "sha256": "44e114fe8dfea3a506c3111300695941d70de447b8842a16187ecb75c8f862d2",
-    "packed_at": "2026-12-15T22:05:05Z",
-    "chapters": 442
+    "sha256": "f2a1df9b9d90128df0d93dda0acfc4b767297a44ada113a1fd0a18222c56eba6",
+    "packed_at": "2026-12-16T22:22:41Z",
+    "chapters": 443
   },
   "gemini": {
-    "sha256": "9935bf46b9c2c48a085005987b9a970ffd3af3a1ea630421e0899b5cd73b140c",
-    "packed_at": "2026-12-15T22:06:31Z",
-    "chapters": 619
+    "sha256": "8d146bb8ac735ded915a386408c9fc45087974216e59d1131d8586963f006b52",
+    "packed_at": "2026-12-16T22:24:58Z",
+    "chapters": 631
   },
   "manus": {
     "sha256": "e279bc50d178d7fa6c6a9abd371148cda4d66790ebf0d84e8f7d21ecbe88faaf",
@@ -30,13 +30,13 @@
     "chapters": 202
   },
   "minimax": {
-    "sha256": "6aceef038402ab8b045663339a1447cf6683180123a4dba57b65216d9ec9132f",
-    "packed_at": "2026-12-08T22:34:03Z",
-    "chapters": 63
+    "sha256": "fb541628100afaab43210c952603c851c72dee220dea104ae6b28ed03357fc67",
+    "packed_at": "2026-12-16T22:26:02Z",
+    "chapters": 64
   },
   "kimi": {
-    "sha256": "a36e57fa9f5a3835b340c327ce2b9b67c6d3268f3a92230e0e0e385e6a53cd56",
-    "packed_at": "2026-12-15T22:07:54Z",
+    "sha256": "7a025ef730142dcb581ccef2042c79160aeff30c5dc060f5e700016088e0cc36",
+    "packed_at": "2026-12-16T22:25:37Z",
     "chapters": 120
   },
   "zhipu": {
