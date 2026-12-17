@@ -89,10 +89,10 @@
   },
   {
     "group": "AI Studio",
-    "title": "Plans and access \u2014 Connect with Gemini interest form",
-    "md_url": "https://aistudio.google.com/docs/google-ai-ultra-coding-app-interest.md",
-    "html_url": "https://aistudio.google.com/docs/google-ai-ultra-coding-app-interest",
-    "route": "gemini-api/docs/google-ai-ultra-coding-app-interest",
+    "title": "Plans and access \u2014 AI Ultra in 3P coding agents: Partner interest form",
+    "md_url": "https://aistudio.google.com/docs/google-ai-ultra-coding-agent-interest.md",
+    "html_url": "https://aistudio.google.com/docs/google-ai-ultra-coding-agent-interest",
+    "route": "gemini-api/docs/google-ai-ultra-coding-agent-interest",
     "kind": "doc"
   },
   {
@@ -3077,6 +3077,14 @@
     "md_url": "https://support.google.com/gemini/answer/19051152",
     "html_url": "https://support.google.com/gemini/answer/19051152",
     "route": "gemini-app/19051152",
+    "kind": "doc"
+  },
+  {
+    "group": "Gemini App Help",
+    "title": "Run background tasks and get proactive help in Gemini Live",
+    "md_url": "https://support.google.com/gemini/answer/19051762",
+    "html_url": "https://support.google.com/gemini/answer/19051762",
+    "route": "gemini-app/19051762",
     "kind": "doc"
   },
   {

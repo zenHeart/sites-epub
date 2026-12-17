@@ -425,6 +425,14 @@
   },
   {
     "group": "Grok Bot",
+    "title": "Teams and enterprises \u2014 Single tenant deployment",
+    "md_url": "https://docs.grok.com/grok-bot/single-tenant.md",
+    "html_url": "https://docs.grok.com/grok-bot/single-tenant",
+    "route": "grok-bot/single-tenant",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
     "title": "Teams and enterprises \u2014 Deploy to your organization",
     "md_url": "https://docs.grok.com/grok-bot/deployment.md",
     "html_url": "https://docs.grok.com/grok-bot/deployment",
@@ -1461,6 +1469,54 @@
     "md_url": "https://grok.com/guides/bot/ai-inbound-lead-scoring",
     "html_url": "https://grok.com/guides/bot/ai-inbound-lead-scoring",
     "route": "bot-guides/ai-inbound-lead-scoring",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "ai agent sales enablement",
+    "md_url": "https://grok.com/guides/bot/ai-agent-sales-enablement",
+    "html_url": "https://grok.com/guides/bot/ai-agent-sales-enablement",
+    "route": "bot-guides/ai-agent-sales-enablement",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "ai agent meeting prep",
+    "md_url": "https://grok.com/guides/bot/ai-agent-meeting-prep",
+    "html_url": "https://grok.com/guides/bot/ai-agent-meeting-prep",
+    "route": "bot-guides/ai-agent-meeting-prep",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "ai agent sdr teams",
+    "md_url": "https://grok.com/guides/bot/ai-agent-sdr-teams",
+    "html_url": "https://grok.com/guides/bot/ai-agent-sdr-teams",
+    "route": "bot-guides/ai-agent-sdr-teams",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "ai agent prospecting from icp",
+    "md_url": "https://grok.com/guides/bot/ai-agent-prospecting-from-icp",
+    "html_url": "https://grok.com/guides/bot/ai-agent-prospecting-from-icp",
+    "route": "bot-guides/ai-agent-prospecting-from-icp",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "ai sales coach with grok bot",
+    "md_url": "https://grok.com/guides/bot/ai-sales-coach-with-grok-bot",
+    "html_url": "https://grok.com/guides/bot/ai-sales-coach-with-grok-bot",
+    "route": "bot-guides/ai-sales-coach-with-grok-bot",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "ai agent paid media management",
+    "md_url": "https://grok.com/guides/bot/ai-agent-paid-media-management",
+    "html_url": "https://grok.com/guides/bot/ai-agent-paid-media-management",
+    "route": "bot-guides/ai-agent-paid-media-management",
     "kind": "doc"
   },
   {

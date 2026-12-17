@@ -969,6 +969,14 @@
   },
   {
     "group": "Cursor: Docs",
+    "title": "Cloud Agents \u2014 Mobile \u2014 Grok Build for Android",
+    "md_url": "https://docs.grok.com/build/agents-window/help/ai-features/android-app.md",
+    "html_url": "https://docs.grok.com/build/agents-window/help/ai-features/android-app",
+    "route": "help/ai-features/android-app",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
     "title": "Cloud Agents \u2014 Capabilities",
     "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/capabilities.md",
     "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/capabilities",
@@ -1633,6 +1641,14 @@
   },
   {
     "group": "Cursor: Docs",
+    "title": "Agent SDK \u2014 Integrations \u2014 Origin",
+    "md_url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/origin.md",
+    "html_url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/origin",
+    "route": "docs/agent-sdk/guides/origin",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
     "title": "Agent SDK \u2014 Integrations \u2014 Slack",
     "md_url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/slack.md",
     "html_url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/slack",
@@ -1877,6 +1893,14 @@
     "md_url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/limits.md",
     "html_url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/limits",
     "route": "docs/agent-sdk/reference/limits",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Agent SDK \u2014 Reference \u2014 Egress IPs",
+    "md_url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/egress-ips.md",
+    "html_url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/egress-ips",
+    "route": "docs/agent-sdk/reference/egress-ips",
     "kind": "doc"
   },
   {

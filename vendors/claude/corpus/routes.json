@@ -1841,26 +1841,18 @@
   },
   {
     "group": "Blog",
-    "title": "introducing reseller program",
-    "md_url": "https://claude.com/resources/articles/introducing-reseller-program.md",
-    "html_url": "https://claude.com/resources/articles/introducing-reseller-program",
-    "route": "blog/introducing-reseller-program",
+    "title": "talk instead of type",
+    "md_url": "https://claude.com/resources/articles/talk-instead-of-type.md",
+    "html_url": "https://claude.com/resources/articles/talk-instead-of-type",
+    "route": "blog/talk-instead-of-type",
     "kind": "blog"
   },
   {
     "group": "Blog",
-    "title": "how the claude code team uses artifacts",
-    "md_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts.md",
-    "html_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
-    "route": "blog/how-the-claude-code-team-uses-artifacts",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "rethinking claude code best practices",
-    "md_url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
-    "html_url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
-    "route": "blog/rethinking-claude-code-best-practices",
+    "title": "offer zero data retention with enterprise frontier safeguards",
+    "md_url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards.md",
+    "html_url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+    "route": "blog/offer-zero-data-retention-with-enterprise-frontier-safeguards",
     "kind": "blog"
   },
   {
@@ -1889,18 +1881,34 @@
   },
   {
     "group": "Blog",
-    "title": "salesforce in claude",
-    "md_url": "https://claude.com/resources/articles/salesforce-in-claude.md",
-    "html_url": "https://claude.com/resources/articles/salesforce-in-claude",
-    "route": "blog/salesforce-in-claude",
+    "title": "how teams evaluate new models",
+    "md_url": "https://claude.com/resources/articles/how-teams-evaluate-new-models.md",
+    "html_url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+    "route": "blog/how-teams-evaluate-new-models",
     "kind": "blog"
   },
   {
     "group": "Blog",
-    "title": "auto model router",
-    "md_url": "https://claude.com/resources/articles/auto-model-router.md",
-    "html_url": "https://claude.com/resources/articles/auto-model-router",
-    "route": "blog/auto-model-router",
+    "title": "the path to an ai native sdlc where and how to start",
+    "md_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start.md",
+    "html_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+    "route": "blog/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "how the claude code team uses artifacts",
+    "md_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts.md",
+    "html_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+    "route": "blog/how-the-claude-code-team-uses-artifacts",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "rethinking claude code best practices",
+    "md_url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
+    "html_url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
+    "route": "blog/rethinking-claude-code-best-practices",
     "kind": "blog"
   },
   {
@@ -1913,18 +1921,90 @@
   },
   {
     "group": "Blog",
-    "title": "make widgets",
-    "md_url": "https://claude.com/resources/articles/make-widgets.md",
-    "html_url": "https://claude.com/resources/articles/make-widgets",
-    "route": "blog/make-widgets",
+    "title": "kpmg todd lohr on ai when your data is also your clients data",
+    "md_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data.md",
+    "html_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
+    "route": "blog/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
     "kind": "blog"
   },
   {
     "group": "Blog",
-    "title": "giving defenders the advantage in the ai transition",
-    "md_url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition.md",
-    "html_url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
-    "route": "blog/giving-defenders-the-advantage-in-the-ai-transition",
+    "title": "building agents when to fold subagents into your main agent loop",
+    "md_url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop.md",
+    "html_url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+    "route": "blog/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "uber s ciso on building an insider threat program for ai",
+    "md_url": "https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai.md",
+    "html_url": "https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai",
+    "route": "blog/uber-s-ciso-on-building-an-insider-threat-program-for-ai",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "how block orchestrates claude fable across thousands of pull requests",
+    "md_url": "https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests.md",
+    "html_url": "https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests",
+    "route": "blog/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "how comcast booz allen use claude mythos to secure their codebases",
+    "md_url": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases.md",
+    "html_url": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases",
+    "route": "blog/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "understanding the business value of claude code",
+    "md_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code.md",
+    "html_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+    "route": "blog/understanding-the-business-value-of-claude-code",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "how t mobile uses claude",
+    "md_url": "https://claude.com/resources/articles/how-t-mobile-uses-claude.md",
+    "html_url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+    "route": "blog/how-t-mobile-uses-claude",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "salesforce in claude",
+    "md_url": "https://claude.com/resources/articles/salesforce-in-claude.md",
+    "html_url": "https://claude.com/resources/articles/salesforce-in-claude",
+    "route": "blog/salesforce-in-claude",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "introducing reseller program",
+    "md_url": "https://claude.com/resources/articles/introducing-reseller-program.md",
+    "html_url": "https://claude.com/resources/articles/introducing-reseller-program",
+    "route": "blog/introducing-reseller-program",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "new ways to build with claude on aws",
+    "md_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws.md",
+    "html_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+    "route": "blog/new-ways-to-build-with-claude-on-aws",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "j crew style advisor with claude",
+    "md_url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude.md",
+    "html_url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
+    "route": "blog/j-crew-style-advisor-with-claude",
     "kind": "blog"
   },
   {
@@ -2097,6 +2177,14 @@
   },
   {
     "group": "Blog",
+    "title": "auto model router",
+    "md_url": "https://claude.com/resources/articles/auto-model-router.md",
+    "html_url": "https://claude.com/resources/articles/auto-model-router",
+    "route": "blog/auto-model-router",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "automate security reviews with claude code",
     "md_url": "https://claude.com/resources/articles/automate-security-reviews-with-claude-code.md",
     "html_url": "https://claude.com/resources/articles/automate-security-reviews-with-claude-code",
@@ -2213,14 +2301,6 @@
     "md_url": "https://claude.com/resources/articles/building-agents-that-reach-production-systems-with-mcp.md",
     "html_url": "https://claude.com/resources/articles/building-agents-that-reach-production-systems-with-mcp",
     "route": "blog/building-agents-that-reach-production-systems-with-mcp",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "building agents when to fold subagents into your main agent loop",
-    "md_url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop.md",
-    "html_url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
-    "route": "blog/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
     "kind": "blog"
   },
   {
@@ -3153,6 +3233,14 @@
   },
   {
     "group": "Blog",
+    "title": "giving defenders the advantage in the ai transition",
+    "md_url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition.md",
+    "html_url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+    "route": "blog/giving-defenders-the-advantage-in-the-ai-transition",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "harnessing claudes intelligence",
     "md_url": "https://claude.com/resources/articles/harnessing-claudes-intelligence.md",
     "html_url": "https://claude.com/resources/articles/harnessing-claudes-intelligence",
@@ -3321,14 +3409,6 @@
   },
   {
     "group": "Blog",
-    "title": "how block orchestrates claude fable across thousands of pull requests",
-    "md_url": "https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests.md",
-    "html_url": "https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests",
-    "route": "blog/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
     "title": "how brex improves code quality and productivity with claude code",
     "md_url": "https://claude.com/resources/articles/how-brex-improves-code-quality-and-productivity-with-claude-code.md",
     "html_url": "https://claude.com/resources/articles/how-brex-improves-code-quality-and-productivity-with-claude-code",
@@ -3357,14 +3437,6 @@
     "md_url": "https://claude.com/resources/articles/how-coderabbit-used-claude-to-build-an-agent-orchestration-system.md",
     "html_url": "https://claude.com/resources/articles/how-coderabbit-used-claude-to-build-an-agent-orchestration-system",
     "route": "blog/how-coderabbit-used-claude-to-build-an-agent-orchestration-system",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "how comcast booz allen use claude mythos to secure their codebases",
-    "md_url": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases.md",
-    "html_url": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases",
-    "route": "blog/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases",
     "kind": "blog"
   },
   {
@@ -3657,14 +3729,6 @@
   },
   {
     "group": "Blog",
-    "title": "j crew style advisor with claude",
-    "md_url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude.md",
-    "html_url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
-    "route": "blog/j-crew-style-advisor-with-claude",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
     "title": "jpmorganchase expands claude code",
     "md_url": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code.md",
     "html_url": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code",
@@ -3681,18 +3745,18 @@
   },
   {
     "group": "Blog",
-    "title": "kpmg todd lohr on ai when your data is also your clients data",
-    "md_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data.md",
-    "html_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
-    "route": "blog/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
     "title": "linked billing on claude platform",
     "md_url": "https://claude.com/resources/articles/linked-billing-on-claude-platform.md",
     "html_url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
     "route": "blog/linked-billing-on-claude-platform",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "make widgets",
+    "md_url": "https://claude.com/resources/articles/make-widgets.md",
+    "html_url": "https://claude.com/resources/articles/make-widgets",
+    "route": "blog/make-widgets",
     "kind": "blog"
   },
   {
@@ -3813,14 +3877,6 @@
     "md_url": "https://claude.com/resources/articles/new-in-claude-managed-agents.md",
     "html_url": "https://claude.com/resources/articles/new-in-claude-managed-agents",
     "route": "blog/new-in-claude-managed-agents",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "new ways to build with claude on aws",
-    "md_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws.md",
-    "html_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
-    "route": "blog/new-ways-to-build-with-claude-on-aws",
     "kind": "blog"
   },
   {
@@ -4165,22 +4221,6 @@
     "md_url": "https://claude.com/resources/articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams.md",
     "html_url": "https://claude.com/resources/articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams",
     "route": "blog/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "uber s ciso on building an insider threat program for ai",
-    "md_url": "https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai.md",
-    "html_url": "https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai",
-    "route": "blog/uber-s-ciso-on-building-an-insider-threat-program-for-ai",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "understanding the business value of claude code",
-    "md_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code.md",
-    "html_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
-    "route": "blog/understanding-the-business-value-of-claude-code",
     "kind": "blog"
   },
   {
