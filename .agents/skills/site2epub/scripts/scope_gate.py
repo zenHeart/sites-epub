@@ -149,6 +149,17 @@ REVIEWED_REMOVALS: dict[str, dict[str, str]] = {
         # path on the same host answers a real 404 (3097 chars of markup), so
         # the redirect is a deliberate upstream move, not a soft-404 SPA.
         "antigravity/pay-as-you-go": "upstream moved the page: the URL now 308s to antigravity.google/docs/gemini-api/, and that successor is in the book as the new route antigravity/gemini-api",
+        # https://aistudio.google.com/docs/google-ai-ultra-coding-app-interest —
+        # probed 2026-12-18: the URL now answers 301 and its Location header
+        # points at https://aistudio.google.com/docs/google-ai-ultra-coding-agent-interest,
+        # i.e. upstream RENAMED the slug ("coding-app" -> "coding-agent"). The
+        # successor is IN the book as the new route
+        # "gemini-api/docs/google-ai-ultra-coding-agent-interest" (added by the
+        # same fetch), so the topic keeps its chapter. Both URLs serve the same
+        # page: "AI Ultra in 3P coding agents: Partner interest form | Gemini
+        # API | Google AI Studio" (title confirmed on the successor, 76618 bytes
+        # of markup, 3440 characters of body text).
+        "gemini-api/docs/google-ai-ultra-coding-app-interest": "upstream renamed the slug: the URL now 301s to aistudio.google.com/docs/google-ai-ultra-coding-agent-interest, and that successor is in the book as the new route gemini-api/docs/google-ai-ultra-coding-agent-interest",
     },
     # ------------------------------------------------------------------
     # 2026-12-07: xAI 收购 Cursor + 站点搬家（lessons §44/§48）
