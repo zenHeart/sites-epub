@@ -193,6 +193,7 @@
   "codex/security/cli/ci/gitlab": "4c8faca552bbdadd64df9f0cb34b6c928c4d41b5fdb222c7ceeb69415fc9f2c0",
   "codex/security/cli/faq": "bb3a1f6739b81941294b7ee22366f8ed898b57fd4220da2818a40b5d35e0c101",
   "codex/security/cli/reference": "bbb25da097912ba57658f82b0a5655ad4fc292d05e11673f709f80987afb60f2",
+  "codex/security/daybreak-red-team": "3aff7674eedf2f88c010813571c25cfc73d2b5e47a070f0b23879136603fcab9",
   "codex/security/faq": "b2420b4553bb07597bd8d73c13ebe7b1580ad15172949b89b4486bd28f6eb79b",
   "codex/security/findings-and-fixes": "bb3fa4f0c265e755f0bd67357537440f45ac669b823d24f034f0186e04df5da9",
   "codex/security/notifications": "c7364bbe5846e96c3e93a13a93a02dbd57a0ffd5d6a5bc3f8ee89951dab23c9e",

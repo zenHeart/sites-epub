@@ -880,6 +880,14 @@
     "kind": "doc"
   },
   {
+    "group": "Kimi \u4ea7\u54c1",
+    "title": "invite",
+    "md_url": "https://www.kimi.com/activities/invite",
+    "html_url": "https://www.kimi.com/activities/invite",
+    "route": "activities/invite",
+    "kind": "doc"
+  },
+  {
     "group": "Blog",
     "title": "kimi k3 1 pro",
     "md_url": "https://www.kimi.com/en/blog/kimi-k3-1-pro",

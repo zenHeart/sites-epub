@@ -978,6 +978,14 @@
   {
     "group": "Security",
     "title": "Quickstart",
+    "md_url": "https://learn.chatgpt.com/docs/security/daybreak-red-team.md",
+    "html_url": "https://learn.chatgpt.com/docs/security/daybreak-red-team",
+    "route": "codex/security/daybreak-red-team",
+    "kind": "doc"
+  },
+  {
+    "group": "Security",
+    "title": "Quickstart",
     "md_url": "https://learn.chatgpt.com/docs/security/plugin.md",
     "html_url": "https://learn.chatgpt.com/docs/security/plugin",
     "route": "codex/security/plugin",

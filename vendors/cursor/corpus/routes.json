@@ -881,6 +881,14 @@
   },
   {
     "group": "Cursor: Docs",
+    "title": "Cloud Agents \u2014 Overview \u2014 Mobile development guide",
+    "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/mobile-development.md",
+    "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/mobile-development",
+    "route": "docs/cloud-agent/mobile-development",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
     "title": "Cloud Agents \u2014 Environment setup",
     "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/setup.md",
     "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/setup",
@@ -917,6 +925,14 @@
     "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/windows.md",
     "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/windows",
     "route": "docs/cloud-agent/windows",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Cloud Agents \u2014 Environment setup \u2014 macOS Cloud Agents",
+    "md_url": "https://docs.grok.com/build/agents-window/cloud-agent/macos.md",
+    "html_url": "https://docs.grok.com/build/agents-window/cloud-agent/macos",
+    "route": "docs/cloud-agent/macos",
     "kind": "doc"
   },
   {
@@ -1393,6 +1409,86 @@
   },
   {
     "group": "Cursor: Docs",
+    "title": "Origin \u2014 CI",
+    "md_url": "https://docs.grok.com/build/agents-window/origin/ci.md",
+    "html_url": "https://docs.grok.com/build/agents-window/origin/ci",
+    "route": "docs/origin/ci",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Origin \u2014 CI \u2014 Get started",
+    "md_url": "https://docs.grok.com/build/agents-window/origin/ci/getting-started.md",
+    "html_url": "https://docs.grok.com/build/agents-window/origin/ci/getting-started",
+    "route": "docs/origin/ci/getting-started",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Origin \u2014 CI \u2014 Choosing jobs",
+    "md_url": "https://docs.grok.com/build/agents-window/origin/ci/choosing-jobs.md",
+    "html_url": "https://docs.grok.com/build/agents-window/origin/ci/choosing-jobs",
+    "route": "docs/origin/ci/choosing-jobs",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Origin \u2014 CI \u2014 Inside a job",
+    "md_url": "https://docs.grok.com/build/agents-window/origin/ci/job-environment.md",
+    "html_url": "https://docs.grok.com/build/agents-window/origin/ci/job-environment",
+    "route": "docs/origin/ci/job-environment",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Origin \u2014 CI \u2014 Network access",
+    "md_url": "https://docs.grok.com/build/agents-window/origin/ci/network-access.md",
+    "html_url": "https://docs.grok.com/build/agents-window/origin/ci/network-access",
+    "route": "docs/origin/ci/network-access",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Origin \u2014 CI \u2014 Cloud credentials (OIDC)",
+    "md_url": "https://docs.grok.com/build/agents-window/origin/ci/oidc.md",
+    "html_url": "https://docs.grok.com/build/agents-window/origin/ci/oidc",
+    "route": "docs/origin/ci/oidc",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Origin \u2014 CI \u2014 Results and reruns",
+    "md_url": "https://docs.grok.com/build/agents-window/origin/ci/results-and-reruns.md",
+    "html_url": "https://docs.grok.com/build/agents-window/origin/ci/results-and-reruns",
+    "route": "docs/origin/ci/results-and-reruns",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Origin \u2014 CI \u2014 Caching and outputs",
+    "md_url": "https://docs.grok.com/build/agents-window/origin/ci/caching-and-outputs.md",
+    "html_url": "https://docs.grok.com/build/agents-window/origin/ci/caching-and-outputs",
+    "route": "docs/origin/ci/caching-and-outputs",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Origin \u2014 CI \u2014 Limits",
+    "md_url": "https://docs.grok.com/build/agents-window/origin/ci/limits.md",
+    "html_url": "https://docs.grok.com/build/agents-window/origin/ci/limits",
+    "route": "docs/origin/ci/limits",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Origin \u2014 CI \u2014 Config reference",
+    "md_url": "https://docs.grok.com/build/agents-window/origin/ci/config-reference.md",
+    "html_url": "https://docs.grok.com/build/agents-window/origin/ci/config-reference",
+    "route": "docs/origin/ci/config-reference",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
     "title": "Origin \u2014 CloneKit CI",
     "md_url": "https://docs.grok.com/build/agents-window/origin/clonekit-ci.md",
     "html_url": "https://docs.grok.com/build/agents-window/origin/clonekit-ci",
@@ -1709,6 +1805,14 @@
     "md_url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/pagerduty.md",
     "html_url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/pagerduty",
     "route": "docs/agent-sdk/guides/pagerduty",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Agent SDK \u2014 Integrations \u2014 Linear",
+    "md_url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/linear.md",
+    "html_url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/linear",
+    "route": "docs/agent-sdk/guides/linear",
     "kind": "doc"
   },
   {
@@ -2853,6 +2957,14 @@
     "md_url": "https://docs.grok.com/build/agents-window/models/gemini-4-neon.md",
     "html_url": "https://docs.grok.com/build/agents-window/models/gemini-4-neon",
     "route": "docs/models/gemini-4-neon",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Gemini Helium",
+    "md_url": "https://docs.grok.com/build/agents-window/models/gemini-helium.md",
+    "html_url": "https://docs.grok.com/build/agents-window/models/gemini-helium",
+    "route": "docs/models/gemini-helium",
     "kind": "doc"
   },
   {

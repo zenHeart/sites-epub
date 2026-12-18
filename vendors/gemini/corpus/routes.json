@@ -953,6 +953,14 @@
   },
   {
     "group": "Antigravity",
+    "title": "Build an interactive quarterly review hub",
+    "md_url": "https://antigravity.google/docs/learn/build-interactive-quarterly-review.md",
+    "html_url": "https://antigravity.google/docs/learn/build-interactive-quarterly-review",
+    "route": "antigravity/learn/build-interactive-quarterly-review",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
     "title": "Antigravity SDK overview",
     "md_url": "https://antigravity.google/docs/sdk/overview.md",
     "html_url": "https://antigravity.google/docs/sdk/overview",
@@ -1245,6 +1253,14 @@
     "md_url": "https://antigravity.google/docs/migration/cursor.md",
     "html_url": "https://antigravity.google/docs/migration/cursor",
     "route": "antigravity/migration/cursor",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Migrate from Jules",
+    "md_url": "https://antigravity.google/docs/migration/jules.md",
+    "html_url": "https://antigravity.google/docs/migration/jules",
+    "route": "antigravity/migration/jules",
     "kind": "doc"
   },
   {
@@ -4149,6 +4165,14 @@
     "md_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
     "html_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
     "route": "blog/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "introducing gemini helium",
+    "md_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "html_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "route": "blog/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
     "kind": "blog"
   },
   {

@@ -385,6 +385,14 @@
   },
   {
     "group": "Grok Bot",
+    "title": "Everywhere you work \u2014 Slack",
+    "md_url": "https://docs.grok.com/grok-bot/slack.md",
+    "html_url": "https://docs.grok.com/grok-bot/slack",
+    "route": "grok-bot/slack",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Bot",
     "title": "Everywhere you work \u2014 Microsoft Teams",
     "md_url": "https://docs.grok.com/grok-bot/microsoft-teams.md",
     "html_url": "https://docs.grok.com/grok-bot/microsoft-teams",
@@ -3317,6 +3325,14 @@
     "md_url": "https://grok.com/news/grok-build-enterprise-updates",
     "html_url": "https://grok.com/news/grok-build-enterprise-updates",
     "route": "news/grok-build-enterprise-updates",
+    "kind": "blog"
+  },
+  {
+    "group": "News",
+    "title": "grok build adds mac vms",
+    "md_url": "https://grok.com/news/grok-build-adds-mac-vms",
+    "html_url": "https://grok.com/news/grok-build-adds-mac-vms",
+    "route": "news/grok-build-adds-mac-vms",
     "kind": "blog"
   },
   {

@@ -1417,6 +1417,70 @@
   },
   {
     "group": "Configuration",
+    "title": "Self-hosted Agent Proxy",
+    "md_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy.md",
+    "html_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy",
+    "route": "self-hosted-agent-proxy",
+    "kind": "doc"
+  },
+  {
+    "group": "Configuration",
+    "title": "Set up the self-hosted Agent Proxy",
+    "md_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-setup.md",
+    "html_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-setup",
+    "route": "self-hosted-agent-proxy-setup",
+    "kind": "doc"
+  },
+  {
+    "group": "Configuration",
+    "title": "Deploy the self-hosted Agent Proxy to production",
+    "md_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-deploy.md",
+    "html_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-deploy",
+    "route": "self-hosted-agent-proxy-deploy",
+    "kind": "doc"
+  },
+  {
+    "group": "Configuration",
+    "title": "Credentials for the self-hosted Agent Proxy",
+    "md_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-credentials.md",
+    "html_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-credentials",
+    "route": "self-hosted-agent-proxy-credentials",
+    "kind": "doc"
+  },
+  {
+    "group": "Configuration",
+    "title": "Request hooks and redaction for the self-hosted Agent Proxy",
+    "md_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-hooks.md",
+    "html_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-hooks",
+    "route": "self-hosted-agent-proxy-hooks",
+    "kind": "doc"
+  },
+  {
+    "group": "Configuration",
+    "title": "What the self-hosted Agent Proxy sends to Anthropic",
+    "md_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-data.md",
+    "html_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-data",
+    "route": "self-hosted-agent-proxy-data",
+    "kind": "doc"
+  },
+  {
+    "group": "Configuration",
+    "title": "Update and troubleshoot the self-hosted Agent Proxy",
+    "md_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-troubleshooting.md",
+    "html_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-troubleshooting",
+    "route": "self-hosted-agent-proxy-troubleshooting",
+    "kind": "doc"
+  },
+  {
+    "group": "Configuration",
+    "title": "Self-hosted Agent Proxy reference",
+    "md_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-reference.md",
+    "html_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-reference",
+    "route": "self-hosted-agent-proxy-reference",
+    "kind": "doc"
+  },
+  {
+    "group": "Configuration",
     "title": "Model configuration",
     "md_url": "https://code.claude.com/docs/en/model-config.md",
     "html_url": "https://code.claude.com/docs/en/model-config",
@@ -1841,10 +1905,10 @@
   },
   {
     "group": "Blog",
-    "title": "talk instead of type",
-    "md_url": "https://claude.com/resources/articles/talk-instead-of-type.md",
-    "html_url": "https://claude.com/resources/articles/talk-instead-of-type",
-    "route": "blog/talk-instead-of-type",
+    "title": "seven security projects defenders start now",
+    "md_url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now.md",
+    "html_url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+    "route": "blog/seven-security-projects-defenders-start-now",
     "kind": "blog"
   },
   {
@@ -1853,6 +1917,14 @@
     "md_url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards.md",
     "html_url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
     "route": "blog/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "talk instead of type",
+    "md_url": "https://claude.com/resources/articles/talk-instead-of-type.md",
+    "html_url": "https://claude.com/resources/articles/talk-instead-of-type",
+    "route": "blog/talk-instead-of-type",
     "kind": "blog"
   },
   {
@@ -1913,10 +1985,10 @@
   },
   {
     "group": "Blog",
-    "title": "dont let infrastructure slow down your agent build",
-    "md_url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build.md",
-    "html_url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
-    "route": "blog/dont-let-infrastructure-slow-down-your-agent-build",
+    "title": "salesforce meir amiel on why safeguards belong in architecture",
+    "md_url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture.md",
+    "html_url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+    "route": "blog/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
     "kind": "blog"
   },
   {
@@ -1953,18 +2025,18 @@
   },
   {
     "group": "Blog",
-    "title": "how comcast booz allen use claude mythos to secure their codebases",
-    "md_url": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases.md",
-    "html_url": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases",
-    "route": "blog/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
     "title": "understanding the business value of claude code",
     "md_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code.md",
     "html_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
     "route": "blog/understanding-the-business-value-of-claude-code",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "morgan stanley works with claude",
+    "md_url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude.md",
+    "html_url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+    "route": "blog/morgan-stanley-works-with-claude",
     "kind": "blog"
   },
   {
@@ -1997,14 +2069,6 @@
     "md_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws.md",
     "html_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
     "route": "blog/new-ways-to-build-with-claude-on-aws",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "j crew style advisor with claude",
-    "md_url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude.md",
-    "html_url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
-    "route": "blog/j-crew-style-advisor-with-claude",
     "kind": "blog"
   },
   {
@@ -3121,6 +3185,14 @@
   },
   {
     "group": "Blog",
+    "title": "dont let infrastructure slow down your agent build",
+    "md_url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build.md",
+    "html_url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+    "route": "blog/dont-let-infrastructure-slow-down-your-agent-build",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "driving ai transformation with claude",
     "md_url": "https://claude.com/resources/articles/driving-ai-transformation-with-claude.md",
     "html_url": "https://claude.com/resources/articles/driving-ai-transformation-with-claude",
@@ -3441,6 +3513,14 @@
   },
   {
     "group": "Blog",
+    "title": "how comcast booz allen use claude mythos to secure their codebases",
+    "md_url": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases.md",
+    "html_url": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases",
+    "route": "blog/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "how cresta turned cx expertise into an agent builder on the claude agent sdk",
     "md_url": "https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk.md",
     "html_url": "https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk",
@@ -3725,6 +3805,14 @@
     "md_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude.md",
     "html_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
     "route": "blog/intuit-quickbooks-in-claude",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "j crew style advisor with claude",
+    "md_url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude.md",
+    "html_url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
+    "route": "blog/j-crew-style-advisor-with-claude",
     "kind": "blog"
   },
   {
