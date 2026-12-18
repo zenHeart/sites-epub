@@ -1,28 +1,28 @@
 {
   "codex": {
-    "sha256": "49ab58e0ccb958f86f17d4b1333fcbe078ab4728fc36c8a9672dfbbe0f6b3f99",
-    "packed_at": "2026-12-16T22:14:47Z",
-    "chapters": 250
+    "sha256": "3449facadd2bc11cbb247e77114de69a6e781318640003faadcb0104d9dd82eb",
+    "packed_at": "2026-12-18T22:47:12Z",
+    "chapters": 251
   },
   "claude": {
-    "sha256": "4900b493bd2cba8f8f140939b2ee6f98b37905d6839e0e3b3ca3772e81496d49",
-    "packed_at": "2026-12-17T22:23:01Z",
-    "chapters": 577
+    "sha256": "7d49d4ee5f7e630c3fdc30f49db526723dc5d98850c49ae57f23450856ef1196",
+    "packed_at": "2026-12-18T22:50:38Z",
+    "chapters": 588
   },
   "cursor": {
-    "sha256": "c41c774545746903f627c8f4c56bad9150a0cd1463f79cc3192201c7153c4fbc",
-    "packed_at": "2026-12-17T22:24:42Z",
-    "chapters": 514
+    "sha256": "8c4c9ab3a1da2bb97e02a564b81da141e838ea29fdbeee7a5d600b08e9929200",
+    "packed_at": "2026-12-18T22:52:21Z",
+    "chapters": 528
   },
   "grok": {
-    "sha256": "fcc27d673efa3ce780cc89994008079649160193b178abb19a97874c784aff61",
-    "packed_at": "2026-12-17T22:25:37Z",
-    "chapters": 450
+    "sha256": "036bb27a85ffdc2d41175133f932d4ffbee669c04b37f4b76d26865a5dc1ce2a",
+    "packed_at": "2026-12-18T22:53:15Z",
+    "chapters": 452
   },
   "gemini": {
-    "sha256": "07f949a84fef5d46c4fb18535061e66634719218436f3ab6c2516043137fd4a1",
-    "packed_at": "2026-12-17T22:27:16Z",
-    "chapters": 632
+    "sha256": "5420cf0e44dbe1c73324586b8c392565ffe5c6a00e1a137f57d72a9099345bd5",
+    "packed_at": "2026-12-18T22:54:55Z",
+    "chapters": 635
   },
   "manus": {
     "sha256": "e279bc50d178d7fa6c6a9abd371148cda4d66790ebf0d84e8f7d21ecbe88faaf",
@@ -35,9 +35,9 @@
     "chapters": 64
   },
   "kimi": {
-    "sha256": "7a025ef730142dcb581ccef2042c79160aeff30c5dc060f5e700016088e0cc36",
-    "packed_at": "2026-12-16T22:25:37Z",
-    "chapters": 120
+    "sha256": "e33c818b1ca330ad1e0315dbbb03d3905a403afaac6f29cd772e10e8968cf3cd",
+    "packed_at": "2026-12-18T22:55:26Z",
+    "chapters": 121
   },
   "zhipu": {
     "sha256": "22d9bac4f03136d9c962a7c5220631d2a4f55ace2c521ac89d0217708d930ab9",
