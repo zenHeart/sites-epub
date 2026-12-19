@@ -569,6 +569,14 @@
   },
   {
     "group": "Antigravity",
+    "title": "Custom themes",
+    "md_url": "https://antigravity.google/docs/themes.md",
+    "html_url": "https://antigravity.google/docs/themes",
+    "route": "antigravity/themes",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
     "title": "Artifacts",
     "md_url": "https://antigravity.google/docs/artifacts.md",
     "html_url": "https://antigravity.google/docs/artifacts",
@@ -597,6 +605,14 @@
     "md_url": "https://antigravity.google/docs/screenshots.md",
     "html_url": "https://antigravity.google/docs/screenshots",
     "route": "antigravity/screenshots",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Build MCP servers",
+    "md_url": "https://antigravity.google/docs/build-mcp-servers.md",
+    "html_url": "https://antigravity.google/docs/build-mcp-servers",
+    "route": "antigravity/build-mcp-servers",
     "kind": "doc"
   },
   {

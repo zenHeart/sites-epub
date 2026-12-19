@@ -3337,6 +3337,14 @@
   },
   {
     "group": "News",
+    "title": "salesforce in grok bot",
+    "md_url": "https://grok.com/news/salesforce-in-grok-bot",
+    "html_url": "https://grok.com/news/salesforce-in-grok-bot",
+    "route": "news/salesforce-in-grok-bot",
+    "kind": "blog"
+  },
+  {
+    "group": "News",
     "title": "grok 4 7",
     "md_url": "https://spacexsi.com/news/grok-4-7",
     "html_url": "https://spacexsi.com/news/grok-4-7",
