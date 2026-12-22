@@ -33,6 +33,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from sites_epub import xai_nav  # noqa: E402
 from sites_epub.xai_nav import (  # noqa: E402
     CURSOR_PREFIX,
     parse_grok_docs_llms,
@@ -135,6 +136,35 @@ API_PRODUCT_FIXTURE = """<?xml version="1.0" encoding="UTF-8"?>
 <url><loc>https://grok.com/product/api/chat</loc></url>
 <url><loc>https://grok.com/product/api/imagine</loc></url>
 <url><loc>https://grok.com/product/build</loc></url>
+</urlset>
+"""
+
+# grok.com/sitemap.xml as served on 2026-12-23: a sitemap INDEX that points at
+# two child sitemaps and lists no page of its own (lessons §54).
+SITEMAP_INDEX_FIXTURE = """<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<sitemap><loc>https://grok.com/sitemap-app.xml</loc></sitemap>
+<sitemap><loc>https://grok.com/grok-marketing-site/sitemap.xml</loc></sitemap>
+</sitemapindex>
+"""
+
+# The marketing child sitemap: the help centre, the product pages and the
+# news archive. Probed 2026-12-23 (413 <loc>).
+MARKETING_SITEMAP_FIXTURE = """<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://grok.com/help/grok-bot/salesforce</loc></url>
+<url><loc>https://grok.com/help/account-and-billing/cancel</loc></url>
+<url><loc>https://grok.com/product/build</loc></url>
+<url><loc>https://grok.com/product/api/chat</loc></url>
+<url><loc>https://grok.com/news/grok-1212</loc></url>
+</urlset>
+"""
+
+# The app child sitemap: application screens, none of which are book pages.
+APP_SITEMAP_FIXTURE = """<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://grok.com/chat</loc></url>
+<url><loc>https://grok.com/plans</loc></url>
 </urlset>
 """
 
@@ -247,6 +277,68 @@ class SpacexsiTests(unittest.TestCase):
         grok = {e.route for e in parse_grok_site(SITE_SITEMAP_FIXTURE, "grok.com")}
         space = {e.route for e in parse_grok_site(SPACEXSI_SITEMAP_FIXTURE, "spacexsi.com")}
         self.assertFalse(grok & space)
+
+
+class SitemapIndexTests(unittest.TestCase):
+    """A sitemap INDEX must be expanded, or the book loses whole groups.
+
+    Regression (lessons §54, 2026-12-23): grok.com switched /sitemap.xml to a
+    sitemap index. The adapter read only the top-level <loc> elements, so it
+    found two child-sitemap URLs and zero pages — the 157-chapter help centre
+    and the 21-chapter product tree vanished from the book while fetch still
+    reported ok:true.
+    """
+
+    def setUp(self):
+        self.pages = {
+            "https://grok.com/sitemap-app.xml": APP_SITEMAP_FIXTURE,
+            "https://grok.com/grok-marketing-site/sitemap.xml": MARKETING_SITEMAP_FIXTURE,
+            "https://spacexsi.com/sitemap.xml": SPACEXSI_SITEMAP_FIXTURE,
+            "https://spacexsi.com/news": "",
+            "https://grok.com/guides/bot": "",
+            "https://grok.com/sitemap.xml": SITEMAP_INDEX_FIXTURE,
+        }
+        self._original = xai_nav.fetch_text
+
+        def fake_fetch_text(url: str) -> str:
+            return self.pages.get(url, "")
+
+        xai_nav.fetch_text = fake_fetch_text
+        self.addCleanup(setattr, xai_nav, "fetch_text", self._original)
+
+    def _entries(self):
+        return xai_nav.grok_site_entries(SITEMAP_INDEX_FIXTURE)
+
+    def test_the_index_children_are_followed(self):
+        routes = {e.route for e in self._entries()}
+        self.assertIn("help/grok-bot/salesforce", routes)
+        self.assertIn("help/account-and-billing/cancel", routes)
+        self.assertIn("product/build", routes)
+        self.assertIn("news/grok-1212", routes)
+
+    def test_the_scope_rule_still_applies_inside_the_expanded_sitemap(self):
+        # 范围铁律: grok.com/product/api/* is the open-platform API product
+        # page, so expanding the sitemap must not smuggle it in.
+        routes = {e.route for e in self._entries()}
+        self.assertNotIn("product/api/chat", routes)
+        self.assertNotIn("product/api", routes)
+
+    def test_application_screens_are_not_book_pages(self):
+        routes = {e.route for e in self._entries()}
+        self.assertNotIn("chat", routes)
+        self.assertNotIn("plans", routes)
+
+    def test_a_plain_sitemap_is_not_treated_as_an_index(self):
+        # The other hosts still serve a flat <urlset>; expanding must not
+        # change their result.
+        self.assertEqual(xai_nav._sitemap_index_children(SITE_SITEMAP_FIXTURE), [])
+        self.assertEqual(
+            xai_nav._sitemap_index_children(SITEMAP_INDEX_FIXTURE),
+            [
+                "https://grok.com/sitemap-app.xml",
+                "https://grok.com/grok-marketing-site/sitemap.xml",
+            ],
+        )
 
 
 if __name__ == "__main__":

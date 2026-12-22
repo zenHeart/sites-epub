@@ -107,6 +107,17 @@ NEWS_DENY = frozenset({
 LLMS_LINK = re.compile(r"^\s*-\s+\[([^\]]+)\]\(([^)]+)\)")
 LOC_RE = re.compile(r"<loc>([^<]+)</loc>")
 
+#: A sitemap **index** lists child sitemaps instead of pages. Upstream switched
+#: ``grok.com/sitemap.xml`` to that shape on 2026-12-23: the top level now
+#: holds two ``<sitemap>`` entries and none of the pages. Reading only the
+#: top-level ``<loc>`` elements therefore found zero product pages, and the
+#: whole help centre (157 chapters) plus the product tree (21) silently
+#: dropped out of the book while ``fetch`` still reported ``ok:true``
+#: (lessons §54).
+SITEMAP_INDEX_RE = re.compile(
+    r"<sitemap>\s*<loc>\s*([^<\s]+)\s*</loc>\s*</sitemap>", re.I
+)
+
 
 def _path_of(url: str) -> str | None:
     """Path of ``url`` without the ``.md`` twin suffix."""
@@ -238,6 +249,41 @@ def parse_grok_docs_sitemap(text: str) -> list[IndexEntry]:
     return out
 
 
+def _sitemap_index_children(text: str) -> list[str]:
+    """Child sitemap URLs of a ``<sitemapindex>`` document.
+
+    An empty list means the document is a plain ``<urlset>`` and needs no
+    expansion.
+    """
+    if not text or "<sitemapindex" not in text.lower():
+        return []
+    return SITEMAP_INDEX_RE.findall(text)
+
+
+def _expand_sitemap(text: str) -> str:
+    """The sitemap body, with every child sitemap of an index appended.
+
+    Upstream may serve ``/sitemap.xml`` as a sitemap **index**: a list of
+    child sitemaps rather than the pages themselves. A parser that only reads
+    the top-level ``<loc>`` elements then sees the child sitemap URLs and no
+    pages at all, and the corresponding chapters disappear from the book
+    without any error (lessons §54). Fetching the children and appending
+    their bodies keeps one code path for both shapes.
+    """
+    children = _sitemap_index_children(text)
+    if not children:
+        return text
+    parts = [text]
+    for child in children:
+        try:
+            body = fetch_text(child)
+        except Exception:
+            continue
+        if body:
+            parts.append(body)
+    return "\n".join(parts)
+
+
 def parse_grok_site(text: str, origin: str) -> list[IndexEntry]:
     """Product-site pages from a sitemap body or a listing page.
 
@@ -311,13 +357,19 @@ def grok_site_entries(blog_html: str = "") -> list[IndexEntry]:
     The news archive is split across two hosts: the newer posts live on
     grok.com, the older half on spacexsi.com. Both are read, and the route
     (``news/<slug>``) is the same for both, so a post keeps its chapter.
+
+    Every sitemap surface is expanded first: ``grok.com/sitemap.xml`` is a
+    sitemap **index** since 2026-12-23, and reading only its top-level
+    ``<loc>`` elements found no pages at all, which silently emptied the
+    help centre and product groups (lessons §54).
     """
-    entries = parse_grok_site(blog_html, "grok.com")
+    entries = parse_grok_site(_expand_sitemap(blog_html), "grok.com")
     known = {e.route for e in entries}
     for text, origin in (
-        (fetch_text(SPACEXSI_SITEMAP), "spacexsi.com"),
-        (fetch_text(SPACEXSI_NEWS), "spacexsi.com"),
-        (fetch_text(GROK_GUIDES_HUB), "grok.com"),
+        (_expand_sitemap(fetch_text(SPACEXSI_SITEMAP)), "spacexsi.com"),
+        (_expand_sitemap(fetch_text(SPACEXSI_NEWS)), "spacexsi.com"),
+        (_expand_sitemap(fetch_text(GROK_GUIDES_HUB)), "grok.com"),
+        (_expand_sitemap(fetch_text(GROK_SITEMAP)), "grok.com"),
     ):
         for entry in parse_grok_site(text, origin):
             if entry.route in known:

@@ -1761,3 +1761,92 @@ cloudflare 封禁解除后（05:24）再跑一次 `fetch --id grok`，枚举回�
    重试同一 URL 无效（本次连换 UA + 完整浏览器头都被挡），只能等。
 5. **cursor 的教训**：`cursor.com/docs/*` 里有指向 grok.com 的 308，
    所以 cursor 的健康度依赖 grok.com 的可达性 —— 抓 cursor 之前先探 grok.com。
+
+---
+
+## 54. 上游把 sitemap 换成 sitemap index → 整组章节静默归零（grok，2026-12-23）
+
+### 54.1 症状
+
+2026-12-23 每日增量，`fetch --id grok` 返回
+`{"ok": true, "vendor": "grok", "fetched": 7, "skipped": 281, "entries": 288}`——
+**零警告、零报错**，但 HEAD 的 routes.json 是 **453** 条，整本书少了 **172 章**：
+
+| group | HEAD | 本轮 | 差 |
+|---|---|---|---|
+| Grok Help Center | 157 | **0** | -157 |
+| Grok Product | 21 | 7 | -14 |
+| Bot Guides | 58 | 63 | +5 |
+| News | 100 | 101 | +1 |
+
+同一天 `fetch --id cursor` 硬失败（`cursor.com/docs/release-notes` → 403）。
+
+### 54.2 根因：sitemap **index**，不是 sitemap **urlset**
+
+`https://grok.com/sitemap.xml` 在 2026-12-23 改成了 sitemap index：
+
+```xml
+<sitemapindex>
+  <sitemap><loc>https://grok.com/sitemap-app.xml</loc></sitemap>
+  <sitemap><loc>https://grok.com/grok-marketing-site/sitemap.xml</loc></sitemap>
+</sitemapindex>
+```
+
+顶层**一条页面都没有**，只有两个子 sitemap 的地址。适配器
+`parse_grok_site()` 只读顶层 `<loc>`，于是「读到了 2 条」就以为枚举完成 ——
+那 2 条是子 sitemap 的 URL，路径不匹配任何 `/news/` `/product/` `/help/`
+前缀，被 `_site_route()` 全部丢弃。
+
+真正的页面在子 sitemap 里：营销站子 sitemap 有 **158 条 help + 26 条 product +
+66 条 news**（413 条 loc）。
+
+**为什么难查**：同一时段 grok.com 也在 Cloudflare 挑战窗口内（HTTP 403 +
+`Just a moment...`），所以「枚举面被 WAF 挡」是第一个想到的解释。但**重跑
+并不能自愈** —— 06:16 的重跑仍然只得到 288 条：**挑战是间歇性的（10 次探测
+9 次 200），而 sitemap index 是永久结构变化**。这两种原因必须分开验证：
+
+| 假设 | 验证方法 | 本次结果 |
+|---|---|---|
+| WAF 挡了枚举面 | 间隔重探，等挑战解除后重跑 | 挑战解除后重跑仍是 288 → **假设不成立** |
+| sitemap 结构变了 | 直接 `curl` sitemap 看它是 index 还是 urlset | 确认是 `<sitemapindex>` → **假设成立** |
+
+### 54.3 取证：与 §52 同一套三条证据
+
+对丢失的 172 条路由逐条核过：
+
+| 证据 | 实测 |
+|---|---|
+| ① 路由仍在上游 sitemap | **171/172** 命中营销站子 sitemap（剩 1 条是上游改名，见下） |
+| ② 线上 URL 仍返回正文 | 抽样 12 条全部 200 + 86KB~999KB 正文，0 条挑战页 |
+| ③ 磁盘上有缓存副本 | **172/172** 存在且非空 |
+
+三条齐了 → 内容没下线，是**枚举面没读到**。
+
+### 54.4 修法：解析 sitemap index，把子 sitemap 展开
+
+`xai_nav._expand_sitemap()`：拿到 sitemap 文本后先判断是不是
+`<sitemapindex>`，是就把每个子 sitemap 抓下来拼在同一段文本里再解析。
+一个代码路径同时吃两种形状，index 就不会再被当成「只有两条 loc」。
+
+修完 grok 枚举 **288 → 460** 条（HEAD 453 + 7 条上游新页），
+`Grok Help Center` 157 → 158 全部回来。
+
+**新增的 7 条**里有 5 条是 `bot-guides/how-to-*`（营销站的 bot 指南）——
+它们在 HEAD 里没有、但在上游 sitemap 里，且同族的 `bot-guides/how-to-use-ai-for-sales-prospecting-to-scale-gtm-outbound`
+本来就在书里，属于同类型页面，**不是** §36 那种程序化 SEO 落地页。
+
+### 54.5 怎么防止复发
+
+1. **sitemap index 是独立于 WAF 的一种枚举面失效**：§53 是「抓不到」，
+   本条是「抓到了但是个索引」。**两者症状相同（路由数腰斩），原因不同**，
+   而**只有重跑一次能区分**：挑战会自愈，索引不会。
+2. **凡是只读顶层 `<loc>` 的解析器，都要能吃 index**：把「发现 `<sitemapindex>`
+   就展开子 sitemap」做成通用能力，不要在每个站点各写一遍。
+3. **改完枚举必须验证恢复的是「原来的那批」**：本次修完是 460 = HEAD 453 + 7，
+   且 `Grok Help Center` 从 0 回到 158 —— 数量对得上才算修好。
+4. **cursor 的 403 是同一个上游的连带伤害**：`cursor.com/docs/release-notes`
+   308 到 `grok.com/product/build/changelog`，被挑战页挡住。**修好 grok 的枚举后
+   cursor 必须重跑**，不能因为「cursor 语料没变」就跳过。
+5. **上游改名要和「内容丢失」分开记账**：`news/salesforce-in-grok-bot` 现在
+   308 到 `help/grok-bot/salesforce`，是**搬家不是下线**，按既有惯例记进
+   `scope_gate.REVIEWED_REMOVALS`（写明新路由名），而不是恢复成两条章节。

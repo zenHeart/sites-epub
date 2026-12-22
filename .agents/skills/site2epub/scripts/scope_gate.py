@@ -460,6 +460,13 @@ REVIEWED_REMOVALS: dict[str, dict[str, str]] = {
         "voice/speech-to-text": "upstream moved the page to grok.com/product/voice/speech-to-text (route product/voice/speech-to-text); same page, new route name",
         "voice/text-to-speech": "upstream moved the page to grok.com/product/voice/text-to-speech (route product/voice/text-to-speech); same page, new route name",
         "voice/translation": "upstream moved the page to grok.com/product/voice/translation (route product/voice/translation); same page, new route name",
+        # Probed 2026-12-23: grok.com/news/salesforce-in-grok-bot answers 308
+        # and lands on https://grok.com/help/grok-bot/salesforce ("Salesforce
+        # in Grok Bot - Grok Help", 4882 chars of body text). Upstream moved
+        # the article out of the news archive and into the help centre; the
+        # new route help/grok-bot/salesforce is in the book, so the chapter is
+        # not lost, only filed under the page's new home.
+        "news/salesforce-in-grok-bot": "upstream moved the page to grok.com/help/grok-bot/salesforce (route help/grok-bot/salesforce); same page, new route name",
         "changelog/bot": "upstream moved the page to grok.com/product/bot/changelog (route product/bot/changelog); same page, new route name",
         "changelog/build": "upstream moved the page to grok.com/product/build/changelog (route product/build/changelog); same page, new route name",
         "grok/build-mode": "upstream moved the product page to grok.com/product/grok/build-mode (route product/grok/build-mode); same page, new route name",
