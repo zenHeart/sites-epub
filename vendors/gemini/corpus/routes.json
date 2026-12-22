@@ -625,6 +625,30 @@
   },
   {
     "group": "Antigravity",
+    "title": "Antigravity Mobile overview",
+    "md_url": "https://antigravity.google/docs/mobile/overview.md",
+    "html_url": "https://antigravity.google/docs/mobile/overview",
+    "route": "antigravity/mobile/overview",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Get started with Antigravity Mobile",
+    "md_url": "https://antigravity.google/docs/mobile/getting-started.md",
+    "html_url": "https://antigravity.google/docs/mobile/getting-started",
+    "route": "antigravity/mobile/getting-started",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Mobile workflows and UI",
+    "md_url": "https://antigravity.google/docs/mobile/workflows.md",
+    "html_url": "https://antigravity.google/docs/mobile/workflows",
+    "route": "antigravity/mobile/workflows",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
     "title": "CLI settings and tips",
     "md_url": "https://antigravity.google/docs/cli/using.md",
     "html_url": "https://antigravity.google/docs/cli/using",
@@ -677,6 +701,14 @@
     "md_url": "https://antigravity.google/docs/cli/conversations.md",
     "html_url": "https://antigravity.google/docs/cli/conversations",
     "route": "antigravity/cli/conversations",
+    "kind": "doc"
+  },
+  {
+    "group": "Antigravity",
+    "title": "Agent View",
+    "md_url": "https://antigravity.google/docs/cli/agent-view.md",
+    "html_url": "https://antigravity.google/docs/cli/agent-view",
+    "route": "antigravity/cli/agent-view",
     "kind": "doc"
   },
   {

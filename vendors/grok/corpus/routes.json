@@ -1528,6 +1528,46 @@
     "kind": "doc"
   },
   {
+    "group": "Bot Guides",
+    "title": "how to automate account research with ai",
+    "md_url": "https://grok.com/guides/bot/how-to-automate-account-research-with-ai",
+    "html_url": "https://grok.com/guides/bot/how-to-automate-account-research-with-ai",
+    "route": "bot-guides/how-to-automate-account-research-with-ai",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "ai sales bot for outbound and account growth",
+    "md_url": "https://grok.com/guides/bot/ai-sales-bot-for-outbound-and-account-growth",
+    "html_url": "https://grok.com/guides/bot/ai-sales-bot-for-outbound-and-account-growth",
+    "route": "bot-guides/ai-sales-bot-for-outbound-and-account-growth",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "how to use ai to track b2b intent signals",
+    "md_url": "https://grok.com/guides/bot/how-to-use-ai-to-track-b2b-intent-signals",
+    "html_url": "https://grok.com/guides/bot/how-to-use-ai-to-track-b2b-intent-signals",
+    "route": "bot-guides/how-to-use-ai-to-track-b2b-intent-signals",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "how to use ai for social media marketing",
+    "md_url": "https://grok.com/guides/bot/how-to-use-ai-for-social-media-marketing",
+    "html_url": "https://grok.com/guides/bot/how-to-use-ai-for-social-media-marketing",
+    "route": "bot-guides/how-to-use-ai-for-social-media-marketing",
+    "kind": "doc"
+  },
+  {
+    "group": "Bot Guides",
+    "title": "how to build a team of ai agents",
+    "md_url": "https://grok.com/guides/bot/how-to-build-a-team-of-ai-agents",
+    "html_url": "https://grok.com/guides/bot/how-to-build-a-team-of-ai-agents",
+    "route": "bot-guides/how-to-build-a-team-of-ai-agents",
+    "kind": "doc"
+  },
+  {
     "group": "Grok Help Center",
     "title": "getting started",
     "md_url": "https://grok.com/help/getting-started",
@@ -2777,6 +2817,14 @@
   },
   {
     "group": "Grok Help Center",
+    "title": "salesforce",
+    "md_url": "https://grok.com/help/grok-bot/salesforce",
+    "html_url": "https://grok.com/help/grok-bot/salesforce",
+    "route": "help/grok-bot/salesforce",
+    "kind": "doc"
+  },
+  {
+    "group": "Grok Help Center",
     "title": "get help",
     "md_url": "https://grok.com/help/grok-bot/get-help",
     "html_url": "https://grok.com/help/grok-bot/get-help",
@@ -3337,10 +3385,18 @@
   },
   {
     "group": "News",
-    "title": "salesforce in grok bot",
-    "md_url": "https://grok.com/news/salesforce-in-grok-bot",
-    "html_url": "https://grok.com/news/salesforce-in-grok-bot",
-    "route": "news/salesforce-in-grok-bot",
+    "title": "forrester wave agentic development platforms 2026",
+    "md_url": "https://grok.com/news/forrester-wave-agentic-development-platforms-2026",
+    "html_url": "https://grok.com/news/forrester-wave-agentic-development-platforms-2026",
+    "route": "news/forrester-wave-agentic-development-platforms-2026",
+    "kind": "blog"
+  },
+  {
+    "group": "News",
+    "title": "how we built grok android",
+    "md_url": "https://grok.com/news/how-we-built-grok-android",
+    "html_url": "https://grok.com/news/how-we-built-grok-android",
+    "route": "news/how-we-built-grok-android",
     "kind": "blog"
   },
   {

@@ -144,6 +144,14 @@
     "kind": "doc"
   },
   {
+    "group": "Features",
+    "title": "3d make",
+    "md_url": "https://www.kimi.com/features/3d-make",
+    "html_url": "https://www.kimi.com/features/3d-make",
+    "route": "features/3d-make",
+    "kind": "doc"
+  },
+  {
     "group": "Academy \u6559\u7a0b",
     "title": "kimi work getting started",
     "md_url": "https://www.kimi.com/academy/kimi-work-getting-started",
@@ -357,14 +365,6 @@
     "md_url": "https://www.kimi.com/academy/slides-intro",
     "html_url": "https://www.kimi.com/academy/slides-intro",
     "route": "academy/slides-intro",
-    "kind": "doc"
-  },
-  {
-    "group": "Resources \u6559\u7a0b",
-    "title": "kimi k2 7 code",
-    "md_url": "https://www.kimi.com/resources/kimi-k2-7-code",
-    "html_url": "https://www.kimi.com/resources/kimi-k2-7-code",
-    "route": "resources/kimi-k2-7-code",
     "kind": "doc"
   },
   {
@@ -641,6 +641,14 @@
   },
   {
     "group": "Resources \u6559\u7a0b",
+    "title": "kimi k2 7 code",
+    "md_url": "https://www.kimi.com/resources/kimi-k2-7-code",
+    "html_url": "https://www.kimi.com/resources/kimi-k2-7-code",
+    "route": "resources/kimi-k2-7-code",
+    "kind": "doc"
+  },
+  {
+    "group": "Resources \u6559\u7a0b",
     "title": "kimi code introduction",
     "md_url": "https://www.kimi.com/resources/kimi-code-introduction",
     "html_url": "https://www.kimi.com/resources/kimi-code-introduction",
@@ -886,6 +894,14 @@
     "html_url": "https://www.kimi.com/activities/invite",
     "route": "activities/invite",
     "kind": "doc"
+  },
+  {
+    "group": "Blog",
+    "title": "kimi k3 2 flash",
+    "md_url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+    "html_url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+    "route": "blog/kimi-k3-2-flash",
+    "kind": "blog"
   },
   {
     "group": "Blog",

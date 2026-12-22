@@ -441,6 +441,14 @@
   },
   {
     "group": "Features",
+    "title": "Meetings",
+    "md_url": "https://learn.chatgpt.com/docs/dots/meetings.md",
+    "html_url": "https://learn.chatgpt.com/docs/dots/meetings",
+    "route": "codex/dots/meetings",
+    "kind": "doc"
+  },
+  {
+    "group": "Features",
     "title": "Tasks and memory",
     "md_url": "https://learn.chatgpt.com/docs/dots/tasks-and-memory.md",
     "html_url": "https://learn.chatgpt.com/docs/dots/tasks-and-memory",
@@ -1670,6 +1678,14 @@
     "html_url": "https://learn.chatgpt.com/docs/whats-new/september-28-october-2-2026",
     "route": "codex/whats-new/september-28-october-2-2026",
     "kind": "doc"
+  },
+  {
+    "group": "Blog",
+    "title": "webmcp with dots",
+    "md_url": "https://learn.chatgpt.com/blog/webmcp-with-dots.md",
+    "html_url": "https://learn.chatgpt.com/blog/webmcp-with-dots",
+    "route": "blog/webmcp-with-dots",
+    "kind": "blog"
   },
   {
     "group": "Blog",

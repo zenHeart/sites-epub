@@ -369,6 +369,14 @@
   },
   {
     "group": "Blog",
+    "title": "eda chip design",
+    "md_url": "https://www.minimax.io/blog/eda-chip-design",
+    "html_url": "https://www.minimax.io/blog/eda-chip-design",
+    "route": "blog/eda-chip-design",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "m4 rl mopd",
     "md_url": "https://www.minimax.io/blog/m4-rl-mopd",
     "html_url": "https://www.minimax.io/blog/m4-rl-mopd",

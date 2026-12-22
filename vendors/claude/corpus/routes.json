@@ -1905,10 +1905,10 @@
   },
   {
     "group": "Blog",
-    "title": "seven security projects defenders start now",
-    "md_url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now.md",
-    "html_url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
-    "route": "blog/seven-security-projects-defenders-start-now",
+    "title": "claude 3d builds",
+    "md_url": "https://claude.com/resources/articles/claude-3d-builds.md",
+    "html_url": "https://claude.com/resources/articles/claude-3d-builds",
+    "route": "blog/claude-3d-builds",
     "kind": "blog"
   },
   {
@@ -1937,18 +1937,18 @@
   },
   {
     "group": "Blog",
-    "title": "claude for microsoft 365 enterprise",
-    "md_url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise.md",
-    "html_url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
-    "route": "blog/claude-for-microsoft-365-enterprise",
+    "title": "getting the most out of opus 5 6",
+    "md_url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6",
+    "html_url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6",
+    "route": "blog/getting-the-most-out-of-opus-5-6",
     "kind": "blog"
   },
   {
     "group": "Blog",
-    "title": "claude science easier to use and share",
-    "md_url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share.md",
-    "html_url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
-    "route": "blog/claude-science-easier-to-use-and-share",
+    "title": "seven security projects defenders start now",
+    "md_url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now.md",
+    "html_url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+    "route": "blog/seven-security-projects-defenders-start-now",
     "kind": "blog"
   },
   {
@@ -1973,14 +1973,6 @@
     "md_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts.md",
     "html_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
     "route": "blog/how-the-claude-code-team-uses-artifacts",
-    "kind": "blog"
-  },
-  {
-    "group": "Blog",
-    "title": "rethinking claude code best practices",
-    "md_url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
-    "html_url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
-    "route": "blog/rethinking-claude-code-best-practices",
     "kind": "blog"
   },
   {
@@ -2705,6 +2697,14 @@
   },
   {
     "group": "Blog",
+    "title": "claude for microsoft 365 enterprise",
+    "md_url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise.md",
+    "html_url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+    "route": "blog/claude-for-microsoft-365-enterprise",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
     "title": "claude for small business launches new workflows integrations and training programs",
     "md_url": "https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs.md",
     "html_url": "https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs",
@@ -2885,6 +2885,14 @@
     "md_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise.md",
     "html_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
     "route": "blog/claude-projects-beta-on-team-and-enterprise",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "claude science easier to use and share",
+    "md_url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share.md",
+    "html_url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+    "route": "blog/claude-science-easier-to-use-and-share",
     "kind": "blog"
   },
   {
@@ -4517,6 +4525,14 @@
     "md_url": "https://claude.com/resources/articles/zero-trust-for-ai-agents.md",
     "html_url": "https://claude.com/resources/articles/zero-trust-for-ai-agents",
     "route": "blog/zero-trust-for-ai-agents",
+    "kind": "blog"
+  },
+  {
+    "group": "Blog",
+    "title": "rethinking claude code best practices",
+    "md_url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
+    "html_url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
+    "route": "blog/rethinking-claude-code-best-practices",
     "kind": "blog"
   },
   {

@@ -1593,6 +1593,14 @@
   },
   {
     "group": "Cursor: Docs",
+    "title": "SDKs \u2014 Background commands",
+    "md_url": "https://docs.grok.com/build/agents-window/sdk/background-commands.md",
+    "html_url": "https://docs.grok.com/build/agents-window/sdk/background-commands",
+    "route": "docs/sdk/background-commands",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
     "title": "SDKs \u2014 Bridge",
     "md_url": "https://docs.grok.com/build/agents-window/sdk/bridge.md",
     "html_url": "https://docs.grok.com/build/agents-window/sdk/bridge",
@@ -1909,6 +1917,14 @@
     "md_url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/channels.md",
     "html_url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/channels",
     "route": "docs/agent-sdk/reference/channels",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Agent SDK \u2014 Reference \u2014 Hosted route results",
+    "md_url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/hosted-results.md",
+    "html_url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/hosted-results",
+    "route": "docs/agent-sdk/reference/hosted-results",
     "kind": "doc"
   },
   {
@@ -2617,18 +2633,18 @@
   },
   {
     "group": "Cursor: Docs",
-    "title": "Models and pricing \u2014 Claude Sonnet 5.5",
-    "md_url": "https://docs.grok.com/build/agents-window/models/claude-sonnet-5-5.md",
-    "html_url": "https://docs.grok.com/build/agents-window/models/claude-sonnet-5-5",
-    "route": "docs/models/claude-sonnet-5-5",
+    "title": "Models and pricing \u2014 Claude Sonnet 5.6",
+    "md_url": "https://docs.grok.com/build/agents-window/models/claude-sonnet-5-6.md",
+    "html_url": "https://docs.grok.com/build/agents-window/models/claude-sonnet-5-6",
+    "route": "docs/models/claude-sonnet-5-6",
     "kind": "doc"
   },
   {
     "group": "Cursor: Docs",
-    "title": "Models and pricing \u2014 Claude Opus 5.5",
-    "md_url": "https://docs.grok.com/build/agents-window/models/claude-opus-5-5.md",
-    "html_url": "https://docs.grok.com/build/agents-window/models/claude-opus-5-5",
-    "route": "docs/models/claude-opus-5-5",
+    "title": "Models and pricing \u2014 Claude Opus 5.6",
+    "md_url": "https://docs.grok.com/build/agents-window/models/claude-opus-5-6.md",
+    "html_url": "https://docs.grok.com/build/agents-window/models/claude-opus-5-6",
+    "route": "docs/models/claude-opus-5-6",
     "kind": "doc"
   },
   {
@@ -2841,6 +2857,14 @@
   },
   {
     "group": "Cursor: Docs",
+    "title": "Aws Bedrock Ergo 1 0",
+    "md_url": "https://docs.grok.com/build/agents-window/models/aws-bedrock-ergo-1-0.md",
+    "html_url": "https://docs.grok.com/build/agents-window/models/aws-bedrock-ergo-1-0",
+    "route": "docs/models/aws-bedrock-ergo-1-0",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
     "title": "Claude 4 5 Haiku",
     "md_url": "https://docs.grok.com/build/agents-window/models/claude-4-5-haiku.md",
     "html_url": "https://docs.grok.com/build/agents-window/models/claude-4-5-haiku",
@@ -2897,10 +2921,26 @@
   },
   {
     "group": "Cursor: Docs",
+    "title": "Claude Opus 5 5",
+    "md_url": "https://docs.grok.com/build/agents-window/models/claude-opus-5-5.md",
+    "html_url": "https://docs.grok.com/build/agents-window/models/claude-opus-5-5",
+    "route": "docs/models/claude-opus-5-5",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
     "title": "Claude Sonnet 5",
     "md_url": "https://docs.grok.com/build/agents-window/models/claude-sonnet-5.md",
     "html_url": "https://docs.grok.com/build/agents-window/models/claude-sonnet-5",
     "route": "docs/models/claude-sonnet-5",
+    "kind": "doc"
+  },
+  {
+    "group": "Cursor: Docs",
+    "title": "Claude Sonnet 5 5",
+    "md_url": "https://docs.grok.com/build/agents-window/models/claude-sonnet-5-5.md",
+    "html_url": "https://docs.grok.com/build/agents-window/models/claude-sonnet-5-5",
+    "route": "docs/models/claude-sonnet-5-5",
     "kind": "doc"
   },
   {
